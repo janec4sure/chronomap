@@ -239,10 +239,16 @@ private fun formatTime(minutes: Int): String {
 
 @Composable
 private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
+    var precomputedBands by remember(origin.id) { mutableStateOf("") }
+    LaunchedEffect(origin.id) {
+        precomputedBands = withContext(Dispatchers.Default) {
+            runCatching { Res.readBytes("files/isochrones/${origin.id}.json").decodeToString() }.getOrDefault("")
+        }
+    }
     val isochrones = remember(origin.id, reachable, limit) {
         isochroneGeoJson(reachable, limit)
     }
-    val html = remember(origin.id, isochrones) { mapLibreHtml(origin, isochrones) }
+    val html = remember(origin.id, isochrones, precomputedBands, limit) { mapLibreHtml(origin, isochrones, precomputedBands, limit) }
     Box(modifier.clip(RoundedCornerShape(22.dp)).background(Color(0xFFE8EFE9))) {
         // Always keep the bundled renderer underneath as an offline fallback;
         // a failed tile network must never turn the map into a blank panel.
@@ -407,20 +413,24 @@ private fun bufferedIsochroneGeoJson(reachable: List<Reachable>): String {
 }
 
 /** MapLibre renders the shared travel-time isochrones over the live basemap. */
-private fun mapLibreHtml(origin: Station, isochronesGeoJson: String): String {
+private fun mapLibreHtml(origin: Station, isochronesGeoJson: String, bandsGeoJson: String, cutoffMinutes: Int): String {
     val originFeature = "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${origin.lon},${origin.lat}]},\"properties\":{\"name\":${mapJsonString(origin.name)}}}"
     return """<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
 <style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const origin={"type":"FeatureCollection","features":[$originFeature]};
 const isochrones=${isochronesGeoJson};
+const bandsRaw=${bandsGeoJson.ifBlank { "{\"type\":\"FeatureCollection\",\"features\":[]}" }};
+const bands={type:'FeatureCollection',features:bandsRaw.features.filter(f=>f.properties.hour<=Math.floor(${cutoffMinutes}/60))};
 function sizeMap(){const el=document.getElementById('map');el.style.width=window.innerWidth+'px';el.style.height=window.innerHeight+'px';}
 sizeMap();window.addEventListener('resize',sizeMap);
 function start(){sizeMap();const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{
 // One reversed color step per travel hour. The same 12-step palette is used
 // by every isochrone line and its corresponding travel-time band.
 const hourColors=['#c92d38','#c92d38','#ed793b','#ed793b','#f1d14b','#f1d14b','#77c65b','#77c65b','#38b7ae','#38b7ae','#4b9bd1','#4b9bd1'];
-if(isochrones.features.length){const hourColor=['match',['get','hour'],1,hourColors[11],2,hourColors[10],3,hourColors[9],4,hourColors[8],5,hourColors[7],6,hourColors[6],7,hourColors[5],8,hourColors[4],9,hourColors[3],10,hourColors[2],11,hourColors[1],12,hourColors[0],hourColors[0]];map.addSource('isochrones',{type:'geojson',data:isochrones});map.addLayer({id:'isochrones',type:'line',source:'isochrones',paint:{'line-color':hourColor,'line-width':['interpolate',['linear'],['zoom'],4,1.5,8,2.4,12,3.2],'line-opacity':0.72,'line-blur':0.25}});}
+const hourColor=['match',['get','hour'],1,hourColors[11],2,hourColors[10],3,hourColors[9],4,hourColors[8],5,hourColors[7],6,hourColors[6],7,hourColors[5],8,hourColors[4],9,hourColors[3],10,hourColors[2],11,hourColors[1],12,hourColors[0],hourColors[0]];
+if(bands.features.length){map.addSource('isochrone-bands',{type:'geojson',data:bands});map.addLayer({id:'isochrone-bands',type:'fill',source:'isochrone-bands',paint:{'fill-color':hourColor,'fill-opacity':0.13}});}
+if(isochrones.features.length){map.addSource('isochrones',{type:'geojson',data:isochrones});map.addLayer({id:'isochrones',type:'line',source:'isochrones',paint:{'line-color':hourColor,'line-width':['interpolate',['linear'],['zoom'],4,1.5,8,2.4,12,3.2],'line-opacity':0.78,'line-blur':0.15}});}
 map.addSource('origin',{type:'geojson',data:origin});map.addLayer({id:'origin-halo',type:'circle',source:'origin',paint:{'circle-radius':18,'circle-color':'#226b52','circle-opacity':0.22}});map.addLayer({id:'origin-dot',type:'circle',source:'origin',paint:{'circle-radius':7,'circle-color':'#226b52','circle-stroke-width':3,'circle-stroke-color':'#fff'}});map.addLayer({id:'origin-label',type:'symbol',source:'origin',layout:{'text-field':['get','name'],'text-size':13,'text-offset':[1.4,0],'text-anchor':'left','text-font':['Noto Sans Bold']},paint:{'text-color':'#15251f','text-halo-color':'#fff','text-halo-width':2}});document.getElementById('status').className='ok';});map.on('error',()=>document.getElementById('status').textContent='Map tiles unavailable — reconnect to load the basemap.');}
 const script=document.createElement('script');script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';script.onload=start;script.onerror=()=>document.getElementById('status').textContent='Map engine unavailable — reconnect to load the basemap.';document.head.appendChild(script);setTimeout(()=>{const s=document.getElementById('status');if(!s.classList.contains('ok'))s.textContent='Basemap unavailable — check your connection.';},10000);
 </script></body></html>"""

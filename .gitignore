@@ -9,3 +9,4 @@ build/
 composeApp/build/
 iosApp/DerivedData/
 local.properties
+.codex-attachments/

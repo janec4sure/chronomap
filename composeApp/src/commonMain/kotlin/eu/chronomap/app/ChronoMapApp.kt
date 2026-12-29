@@ -282,8 +282,11 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
         drawCircle(Green, 6.dp.toPx(), originPoint)
         drawCircle(Color.White, 2.5.dp.toPx(), originPoint)
       }
-      val labelNames = listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm")
-      labelNames.mapNotNull { graph.findStation(it) }.filter { it.id == origin.id || it.id in reachIds }.forEach { station ->
+      val labelStations = remember(graph) {
+          listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm")
+              .mapNotNull { graph.findStation(it) }
+      }
+      labelStations.filter { it.id == origin.id || it.id in reachIds }.forEach { station ->
           val x = maxWidth * (.055f + ((station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)).toFloat() * .91f)
           val y = maxHeight * (.07f + ((MAP_MAX_LAT - station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat() * .84f)
           Text(station.name, Modifier.offset(x = x + 5.dp, y = y - 8.dp).clip(RoundedCornerShape(4.dp)).background(Color.White.copy(alpha = .8f)).padding(horizontal = 3.dp, vertical = 1.dp),

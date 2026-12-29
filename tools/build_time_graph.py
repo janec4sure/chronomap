@@ -15,6 +15,7 @@ import json
 import math
 import re
 import sqlite3
+import struct
 import sys
 import tempfile
 import zipfile
@@ -285,6 +286,41 @@ def main() -> int:
         file.write("# from|to|minimum scheduled minutes|night service|mode|bidirectional\n")
         for (a, b, mode, night), duration in sorted(edge_minutes.items()):
             file.write(f"{a}|{b}|{max(1, round(duration / 60))}|{1 if night else 0}|{mode}|0\n")
+
+    # Compact indexed resources are what the mobile app reads at startup. The
+    # CSV files remain human-readable attribution/debug artifacts, while these
+    # binaries avoid repeated split()/toInt()/string allocation for 190k edges.
+    station_rows = station_index.rows
+    station_number = {str(row["id"]): index for index, row in enumerate(station_rows)}
+
+    def write_string(stream, value: object) -> None:
+        encoded = str(value).encode("utf-8")
+        if len(encoded) > 65535:
+            raise ValueError("station text exceeds binary string limit")
+        stream.write(struct.pack("<H", len(encoded)))
+        stream.write(encoded)
+
+    with (OUTPUT / "stations.bin").open("wb") as file:
+        file.write(b"CMST1\0")
+        file.write(struct.pack("<I", len(station_rows)))
+        for station in station_rows:
+            write_string(file, station["id"])
+            write_string(file, station["name"])
+            write_string(file, station["country"])
+            file.write(struct.pack("<ff", float(station["lon"]), float(station["lat"])))
+
+    mode_number = {"rail": 0, "ferry": 1, "cable": 2, "bus": 3}
+    sorted_edges = sorted(edge_minutes.items())
+    with (OUTPUT / "edges.bin").open("wb") as file:
+        file.write(b"CMEG1\0")
+        file.write(struct.pack("<I", len(sorted_edges)))
+        for (source, target, mode, night), duration in sorted_edges:
+            file.write(struct.pack(
+                "<IIHBBB",
+                station_number[source], station_number[target],
+                min(65535, max(1, round(duration / 60))),
+                1 if night else 0, mode_number.get(mode, 0), 0,
+            ))
     credits = [
         "# Bundled timetable graph at a glance",
         "",

@@ -60,12 +60,46 @@ private class MinuteQueue {
     }
 }
 
+/** Tiny little-endian reader for the compact indexed graph resources. */
+private class GraphBinaryReader(private val bytes: ByteArray) {
+    private var position = 0
+
+    fun skip(count: Int) { position += count }
+
+    fun uint16(): Int {
+        val value = (bytes[position].toInt() and 0xFF) or ((bytes[position + 1].toInt() and 0xFF) shl 8)
+        position += 2
+        return value
+    }
+
+    fun uint32(): Int {
+        val value = (bytes[position].toInt() and 0xFF) or
+            ((bytes[position + 1].toInt() and 0xFF) shl 8) or
+            ((bytes[position + 2].toInt() and 0xFF) shl 16) or
+            ((bytes[position + 3].toInt() and 0xFF) shl 24)
+        position += 4
+        return value
+    }
+
+    fun byte(): Int = bytes[position++].toInt() and 0xFF
+
+    fun float32(): Float = Float.fromBits(uint32())
+
+    fun text(): String {
+        val length = uint16()
+        val value = bytes.copyOfRange(position, position + length).decodeToString()
+        position += length
+        return value
+    }
+}
+
 class RailGraph private constructor(val stations: List<Station>, private val edges: List<RailEdge>) {
     private val byId = stations.associateBy { it.id }
     // Normalization is relatively expensive (case folding, punctuation and
     // whitespace cleanup). Compute it once while the graph is loaded instead
     // of repeating it for every character typed into the station picker.
     private val searchRows = stations.map { station -> station to normalized(station.name) }
+    private val byNormalizedName = searchRows.groupBy({ it.second }, { it.first })
     private val links = buildMap<String, MutableList<RailEdge>> {
         stations.forEach { put(it.id, mutableListOf()) }
         edges.forEach { edge ->
@@ -98,9 +132,16 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
     fun findStation(text: String): Station? {
         val query = normalized(text)
         if (query.isBlank()) return null
-        return nearestCityCandidate(stations.filter { it.id.equals(text.trim(), true) }, query)
-            ?: nearestCityCandidate(stations.filter { normalized(it.name) == query }, query)
-            ?: nearestCityCandidate(stations.filter { normalized(it.name).startsWith(query) }, query)
+        val idMatch = byId.entries.firstOrNull { it.key.equals(text.trim(), true) }?.value
+        return idMatch
+            ?: nearestCityCandidate(byNormalizedName[query].orEmpty(), query)
+            ?: nearestCityCandidate(
+                searchRows.asSequence()
+                    .filter { it.second.startsWith(query) }
+                    .map { it.first }
+                    .toList(),
+                query,
+            )
     }
 
     /** Bounded search keeps the picker responsive even with the complete European stop set. */
@@ -159,16 +200,37 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
     companion object {
         @OptIn(ExperimentalResourceApi::class)
         suspend fun bundled(): RailGraph {
-            val stationsText = Res.readBytes("files/stations.csv").decodeToString()
-            val edgesText = Res.readBytes("files/rail_edges.csv").decodeToString()
-            val stations = stationsText.lineSequence().filter { it.isNotBlank() && !it.startsWith("#") }.map { row ->
-                val p = row.split('|')
-                Station(p[0], p[1], p[2], p[3].toDouble(), p[4].toDouble())
-            }.toList()
-            val edges = edgesText.lineSequence().filter { it.isNotBlank() && !it.startsWith("#") }.map { row ->
-                val p = row.split('|')
-                RailEdge(p[0], p[1], p[2].toInt(), p[3] == "1", p.getOrNull(4) ?: "rail", p.getOrNull(5) != "0")
-            }.toList()
+            val stationReader = GraphBinaryReader(Res.readBytes("files/stations.bin"))
+            stationReader.skip(6) // CMST1\0
+            val stationCount = stationReader.uint32()
+            val stations = ArrayList<Station>(stationCount)
+            repeat(stationCount) {
+                stations += Station(
+                    id = stationReader.text(),
+                    name = stationReader.text(),
+                    country = stationReader.text(),
+                    lon = stationReader.float32().toDouble(),
+                    lat = stationReader.float32().toDouble(),
+                )
+            }
+            val edgeReader = GraphBinaryReader(Res.readBytes("files/edges.bin"))
+            edgeReader.skip(6) // CMEG1\0
+            val edgeCount = edgeReader.uint32()
+            val edges = ArrayList<RailEdge>(edgeCount)
+            repeat(edgeCount) {
+                val from = stations[edgeReader.uint32()].id
+                val to = stations[edgeReader.uint32()].id
+                val minutes = edgeReader.uint16()
+                val night = edgeReader.byte() == 1
+                val mode = when (edgeReader.byte()) {
+                    1 -> "ferry"
+                    2 -> "cable"
+                    3 -> "bus"
+                    else -> "rail"
+                }
+                val bidirectional = edgeReader.byte() != 0
+                edges += RailEdge(from, to, minutes, night, mode, bidirectional)
+            }
             return RailGraph(stations, edges)
         }
     }

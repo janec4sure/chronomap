@@ -25,6 +25,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import kotlin.math.roundToInt
 
@@ -58,8 +59,20 @@ private fun MainScreen(graph: RailGraph) {
     var showPicker by remember { mutableStateOf(false) }
     var showAll by remember { mutableStateOf(false) }
     var results by remember(origin) { mutableStateOf(emptyList<Reachable>()) }
+    var suggestions by remember { mutableStateOf(emptyList<Station>()) }
     LaunchedEffect(origin, mode, hours) {
         results = withContext(Dispatchers.Default) { graph.search(origin, (hours * 60).roundToInt(), mode) }
+    }
+    // Never scan and normalize the full station set during text-field
+    // recomposition. Debounce keystrokes and run the bounded search on the
+    // background dispatcher so the input remains responsive on older phones.
+    LaunchedEffect(search) {
+        if (search.isBlank()) {
+            suggestions = emptyList()
+        } else {
+            delay(80)
+            suggestions = withContext(Dispatchers.Default) { graph.searchStations(search, 5) }
+        }
     }
     val filtered = remember(results) { results.take(10) }
 
@@ -91,7 +104,6 @@ private fun MainScreen(graph: RailGraph) {
                         })
                     Text("⌕", color = Green, fontSize = 21.sp, modifier = Modifier.clickable { showPicker = true })
                 }
-                val suggestions = graph.searchStations(search, 5)
                 if (showPicker && suggestions.isNotEmpty()) {
                     Column(Modifier.fillMaxWidth().padding(top = 52.dp).clip(RoundedCornerShape(12.dp)).background(Color.White).border(1.dp, Color(0xFFE0E7E0), RoundedCornerShape(12.dp))) {
                         suggestions.forEach { station ->

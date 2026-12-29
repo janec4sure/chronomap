@@ -249,6 +249,56 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
 
 private fun mapJsonString(value: String): String = "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", " ") + "\""
 
+/** Coarse travel-time raster used for equal-time (isochrone) lines. The graph
+ * already gives us a travel time at every reached stop; rasterising the minimum
+ * time per geographic cell and running marching-squares produces real level
+ * lines without asking the device to draw tens of thousands of markers. */
+private fun isochroneGeoJson(reachable: List<Reachable>): String {
+    if (reachable.size < 3) return ""
+    val cols = 72; val rows = 48
+    val unknown = 13 * 60.0
+    val grid = Array(rows + 1) { DoubleArray(cols + 1) { unknown } }
+    reachable.forEach { item ->
+        val x = (((item.station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)) * cols).roundToInt().coerceIn(0, cols)
+        val y = (((MAP_MAX_LAT - item.station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)) * rows).roundToInt().coerceIn(0, rows)
+        grid[y][x] = minOf(grid[y][x], item.minutes.toDouble())
+    }
+    // Propagate the nearest known travel-time cell through sparse areas. A hard
+    // sentinel around the sampled stations creates artificial parallel bands;
+    // nearest-value filling gives marching squares a continuous field instead.
+    repeat(cols + rows) {
+        val next = Array(rows + 1) { y -> grid[y].clone() }
+        for (y in 0..rows) for (x in 0..cols) if (grid[y][x] >= unknown) {
+            val neighbors = listOfNotNull(
+                grid.getOrNull(y - 1)?.getOrNull(x), grid.getOrNull(y + 1)?.getOrNull(x),
+                grid.getOrNull(y)?.getOrNull(x - 1), grid.getOrNull(y)?.getOrNull(x + 1)
+            ).filter { it < unknown }
+            if (neighbors.isNotEmpty()) next[y][x] = neighbors.minOrNull() ?: unknown
+        }
+        for (y in 0..rows) for (x in 0..cols) grid[y][x] = next[y][x]
+    }
+    fun xy(x: Double, y: Double) = "[${MAP_MIN_LON + x / cols * (MAP_MAX_LON - MAP_MIN_LON)},${MAP_MAX_LAT - y / rows * (MAP_MAX_LAT - MAP_MIN_LAT)}]"
+    fun crossing(a: Pair<Double, Double>, av: Double, b: Pair<Double, Double>, bv: Double, level: Double): String {
+        val t = if (bv == av) .5 else ((level - av) / (bv - av)).coerceIn(0.0, 1.0)
+        return xy(a.first + (b.first - a.first) * t, a.second + (b.second - a.second) * t)
+    }
+    val features = buildList {
+        for (hour in 1..12) {
+            val level = hour * 60.0
+            for (y in 0 until rows) for (x in 0 until cols) {
+                val v0 = grid[y][x]; val v1 = grid[y][x + 1]; val v2 = grid[y + 1][x + 1]; val v3 = grid[y + 1][x]
+                val edges = mutableListOf<String>()
+                if ((v0 < level) != (v1 < level)) edges += crossing(x.toDouble() to y.toDouble(), v0, (x + 1).toDouble() to y.toDouble(), v1, level)
+                if ((v1 < level) != (v2 < level)) edges += crossing((x + 1).toDouble() to y.toDouble(), v1, (x + 1).toDouble() to (y + 1).toDouble(), v2, level)
+                if ((v2 < level) != (v3 < level)) edges += crossing((x + 1).toDouble() to (y + 1).toDouble(), v2, x.toDouble() to (y + 1).toDouble(), v3, level)
+                if ((v3 < level) != (v0 < level)) edges += crossing(x.toDouble() to (y + 1).toDouble(), v3, x.toDouble() to y.toDouble(), v0, level)
+                if (edges.size >= 2) add("{\"type\":\"Feature\",\"properties\":{\"hour\":$hour},\"geometry\":{\"type\":\"LineString\",\"coordinates\":[${edges.take(2).joinToString(",")} ]}}")
+            }
+        }
+    }
+    return features.joinToString(",")
+}
+
 /** MapLibre's native heatmap layer performs kernel accumulation on the GPU.
  * We send at most 8k reachable stops; the map engine clusters/tiles the visual
  * layer, so the UI never draws one Compose node per station. */
@@ -257,15 +307,18 @@ private fun mapLibreHtml(origin: Station, reachable: List<Reachable>): String {
         "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${item.station.lon},${item.station.lat}]},\"properties\":{\"minutes\":${item.minutes}}}"
     }
     val originFeature = "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${origin.lon},${origin.lat}]},\"properties\":{\"name\":${mapJsonString(origin.name)}}}"
+    val isochrones = isochroneGeoJson(reachable)
     return """<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
 <style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
+const isochrones={"type":"FeatureCollection","features":[$isochrones]};
 function sizeMap(){const el=document.getElementById('map');el.style.width=window.innerWidth+'px';el.style.height=window.innerHeight+'px';}
 sizeMap();window.addEventListener('resize',sizeMap);
 function start(){sizeMap();const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{
-map.addSource('reach',{type:'geojson',data:heat});map.addLayer({id:'reach-heat',type:'heatmap',source:'reach',paint:{'heatmap-weight':['interpolate',['linear'],['get','minutes'],0,1,360,0.55,720,0.1],'heatmap-intensity':['interpolate',['linear'],['zoom'],3,0.35,6,0.75,10,1.2],'heatmap-radius':['interpolate',['linear'],['zoom'],3,28,6,38,10,52,14,64],'heatmap-opacity':0.52,'heatmap-color':['interpolate',['linear'],['heatmap-density'],0,'rgba(35,110,170,0)',0.08,'#4b9bd1',0.25,'#38b7ae',0.48,'#77c65b',0.70,'#f1d14b',0.88,'#ed793b',1,'#c92d38']}});
+map.addSource('reach',{type:'geojson',data:heat});map.addLayer({id:'reach-heat',type:'heatmap',source:'reach',paint:{'heatmap-weight':['interpolate',['linear'],['get','minutes'],0,1,360,0.55,720,0.1],'heatmap-intensity':['interpolate',['linear'],['zoom'],3,0.35,6,0.75,10,1.2],'heatmap-radius':['interpolate',['linear'],['zoom'],3,28,6,38,10,52,14,64],'heatmap-opacity':0.32,'heatmap-color':['interpolate',['linear'],['heatmap-density'],0,'rgba(35,110,170,0)',0.08,'#4b9bd1',0.25,'#38b7ae',0.48,'#77c65b',0.70,'#f1d14b',0.88,'#ed793b',1,'#c92d38']}});
+map.addSource('isochrones',{type:'geojson',data:isochrones});map.addLayer({id:'isochrones',type:'line',source:'isochrones',paint:{'line-color':'#277b59','line-width':['interpolate',['linear'],['zoom'],4,1.1,8,1.8,12,2.4],'line-opacity':0.68}});
 map.addSource('origin',{type:'geojson',data:origin});map.addLayer({id:'origin-halo',type:'circle',source:'origin',paint:{'circle-radius':18,'circle-color':'#226b52','circle-opacity':0.22}});map.addLayer({id:'origin-dot',type:'circle',source:'origin',paint:{'circle-radius':7,'circle-color':'#226b52','circle-stroke-width':3,'circle-stroke-color':'#fff'}});map.addLayer({id:'origin-label',type:'symbol',source:'origin',layout:{'text-field':['get','name'],'text-size':13,'text-offset':[1.4,0],'text-anchor':'left','text-font':['Noto Sans Bold']},paint:{'text-color':'#15251f','text-halo-color':'#fff','text-halo-width':2}});document.getElementById('status').className='ok';});map.on('error',()=>document.getElementById('status').textContent='Map tiles unavailable — reconnect to load the basemap.');}
 const script=document.createElement('script');script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';script.onload=start;script.onerror=()=>document.getElementById('status').textContent='Map engine unavailable — reconnect to load the basemap.';document.head.appendChild(script);setTimeout(()=>{const s=document.getElementById('status');if(!s.classList.contains('ok'))s.textContent='Basemap unavailable — check your connection.';},10000);
 </script></body></html>"""

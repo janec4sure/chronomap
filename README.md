@@ -25,6 +25,15 @@ The map renders reachable stops as a geographic heatmap (54 × 38 adaptive bins)
 
 To refresh the data, download approved GTFS archives under `data/feeds`, record each provider, local path, source URL, SPDX license, explicit redistribution permission, and validity dates in `tools/feeds.json`, then run `python3 tools/build_time_graph.py`. The generator accepts `CC0-1.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-SA-3.0`, and `ODbL-1.0`; source-specific attribution is emitted to the bundled `DATA_SOURCES.md`.
 
+The manifest can also download its approved archives reproducibly:
+
+```bash
+python3 tools/sync_feeds.py --country France --country Italy
+python3 tools/build_time_graph.py
+```
+
+Use `--force` to refresh existing archives, or `--provider` to select a provider substring. Downloaded ZIPs remain ignored by git; only the generated mobile resources are committed.
+
 ## Build
 
 The repository includes the Gradle wrapper. With a JDK 17+ and Android SDK installed:

@@ -239,13 +239,10 @@ private fun formatTime(minutes: Int): String {
 
 @Composable
 private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
-    var precomputed by remember(origin.id) { mutableStateOf("") }
-    LaunchedEffect(origin.id) {
-        precomputed = withContext(Dispatchers.Default) {
-            runCatching { Res.readBytes("files/isochrones/${origin.id}.json").decodeToString() }.getOrDefault("")
-        }
+    val isochrones = remember(origin.id, reachable, limit) {
+        isochroneGeoJson(reachable, limit)
     }
-    val html = remember(origin.id, reachable, precomputed, limit) { mapLibreHtml(origin, reachable, precomputed, limit) }
+    val html = remember(origin.id, isochrones) { mapLibreHtml(origin, isochrones) }
     Box(modifier.clip(RoundedCornerShape(22.dp)).background(Color(0xFFE8EFE9))) {
         // Always keep the bundled renderer underneath as an offline fallback;
         // a failed tile network must never turn the map into a blank panel.
@@ -260,26 +257,36 @@ private fun mapJsonString(value: String): String = "\"" + value.replace("\\", "\
  * already gives us a travel time at every reached stop; rasterising the minimum
  * time per geographic cell and running marching-squares produces real level
  * lines without asking the device to draw tens of thousands of markers. */
-private fun isochroneGeoJson(reachable: List<Reachable>): String {
-    if (reachable.size < 3) return ""
-    val cols = 72; val rows = 48
-    val unknown = 13 * 60.0
+private fun isochroneGeoJson(reachable: List<Reachable>, cutoffMinutes: Int): String {
+    if (reachable.size < 3) return "{\"type\":\"FeatureCollection\",\"features\":[]}"
+    val cols = 180; val rows = 108
+    val unknown = Double.POSITIVE_INFINITY
     val grid = Array(rows + 1) { DoubleArray(cols + 1) { unknown } }
     val buckets = mutableMapOf<Pair<Int, Int>, MutableList<Triple<Int, Int, Int>>>()
-    reachable.take(9000).forEach { item ->
+    val sampled = reachable.take(12000)
+    sampled.forEach { item ->
         val x = (((item.station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)) * cols).roundToInt().coerceIn(0, cols)
         val y = (((MAP_MAX_LAT - item.station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)) * rows).roundToInt().coerceIn(0, rows)
         buckets.getOrPut(x to y) { mutableListOf() }.add(Triple(x, y, item.minutes))
     }
+    val occupied = buckets.keys
+    val minX = (occupied.minOfOrNull { it.first } ?: 0) - 8
+    val maxX = (occupied.maxOfOrNull { it.first } ?: cols) + 8
+    val minY = (occupied.minOfOrNull { it.second } ?: 0) - 8
+    val maxY = (occupied.maxOfOrNull { it.second } ?: rows) + 8
     // Interpolate each raster node from nearby reached stops. IDW avoids the
     // artificial straight boundaries produced by filling empty cells with one
     // copied value, while the bucket search keeps this bounded on-device.
     for (y in 0..rows) for (x in 0..cols) {
+        if (x !in minX..maxX || y !in minY..maxY) continue
         val candidates = buildList {
             for (dy in -4..4) for (dx in -4..4) buckets[x + dx to y + dy]?.let { addAll(it) }
         }.sortedBy { (sx, sy, _) -> (sx - x) * (sx - x) + (sy - y) * (sy - y) }.take(10)
         val nearestDistance = candidates.firstOrNull()?.let { (sx, sy, _) -> hypot((sx - x).toDouble(), (sy - y).toDouble()) } ?: Double.POSITIVE_INFINITY
-        if (candidates.size >= 3 && nearestDistance <= 2.25) {
+        // Short cutoffs can contain only a handful of stations. A nearest
+        // reachable value still provides a useful local field; the distance
+        // cap prevents that value from inventing a continent-wide surface.
+        if (candidates.isNotEmpty() && nearestDistance <= 8.0) {
             var weighted = 0.0; var total = 0.0
             candidates.forEach { (sx, sy, minutes) ->
                 val d = ((sx - x) * (sx - x) + (sy - y) * (sy - y)).toDouble()
@@ -290,26 +297,69 @@ private fun isochroneGeoJson(reachable: List<Reachable>): String {
         }
     }
     fun xy(x: Double, y: Double) = "[${MAP_MIN_LON + x / cols * (MAP_MAX_LON - MAP_MIN_LON)},${MAP_MAX_LAT - y / rows * (MAP_MAX_LAT - MAP_MIN_LAT)}]"
-    fun crossing(a: Pair<Double, Double>, av: Double, b: Pair<Double, Double>, bv: Double, level: Double): String {
+    fun pointKey(x: Double, y: Double) = "${(x * 1_000_000).roundToInt()}:${(y * 1_000_000).roundToInt()}"
+    fun crossing(a: Pair<Double, Double>, av: Double, b: Pair<Double, Double>, bv: Double, level: Double): Pair<String, String> {
         val t = if (bv == av) .5 else ((level - av) / (bv - av)).coerceIn(0.0, 1.0)
-        return xy(a.first + (b.first - a.first) * t, a.second + (b.second - a.second) * t)
+        val x = a.first + (b.first - a.first) * t
+        val y = a.second + (b.second - a.second) * t
+        return pointKey(x, y) to xy(x, y)
     }
     val features = buildList {
-        for (hour in 1..12) {
+        for (hour in 1..(cutoffMinutes / 60).coerceAtMost(12)) {
             val level = hour * 60.0
-            for (y in 0 until rows) for (x in 0 until cols) {
+            val coordinates = mutableMapOf<String, String>()
+            val adjacency = mutableMapOf<String, MutableSet<String>>()
+            val segments = mutableSetOf<Pair<String, String>>()
+            // Do not contour against the global Europe frame. It is only a
+            // viewport, not an unreachable boundary in the travel-time field.
+            for (y in 8 until rows - 8) for (x in 8 until cols - 8) {
                 val v0 = grid[y][x]; val v1 = grid[y][x + 1]; val v2 = grid[y + 1][x + 1]; val v3 = grid[y + 1][x]
-                if (v0 >= unknown || v1 >= unknown || v2 >= unknown || v3 >= unknown) continue
-                val edges = mutableListOf<String>()
-                if ((v0 < level) != (v1 < level)) edges += crossing(x.toDouble() to y.toDouble(), v0, (x + 1).toDouble() to y.toDouble(), v1, level)
-                if ((v1 < level) != (v2 < level)) edges += crossing((x + 1).toDouble() to y.toDouble(), v1, (x + 1).toDouble() to (y + 1).toDouble(), v2, level)
-                if ((v2 < level) != (v3 < level)) edges += crossing((x + 1).toDouble() to (y + 1).toDouble(), v2, x.toDouble() to (y + 1).toDouble(), v3, level)
-                if ((v3 < level) != (v0 < level)) edges += crossing(x.toDouble() to (y + 1).toDouble(), v3, x.toDouble() to y.toDouble(), v0, level)
-                if (edges.size >= 2) add("{\"type\":\"Feature\",\"properties\":{\"hour\":$hour},\"geometry\":{\"type\":\"LineString\",\"coordinates\":[${edges.take(2).joinToString(",")} ]}}")
+                // Undefined cells stay outside the scalar field. They must not
+                // be treated as a synthetic cutoff value, which would create
+                // false lines along the global map frame for sparse cutoffs.
+                if (!v0.isFinite() || !v1.isFinite() || !v2.isFinite() || !v3.isFinite()) continue
+                val edges = buildList {
+                    if ((v0 < level) != (v1 < level)) add(crossing(x.toDouble() to y.toDouble(), v0, (x + 1).toDouble() to y.toDouble(), v1, level))
+                    if ((v1 < level) != (v2 < level)) add(crossing((x + 1).toDouble() to y.toDouble(), v1, (x + 1).toDouble() to (y + 1).toDouble(), v2, level))
+                    if ((v2 < level) != (v3 < level)) add(crossing((x + 1).toDouble() to (y + 1).toDouble(), v2, x.toDouble() to (y + 1).toDouble(), v3, level))
+                    if ((v3 < level) != (v0 < level)) add(crossing(x.toDouble() to (y + 1).toDouble(), v3, x.toDouble() to y.toDouble(), v0, level))
+                }
+                if (edges.size >= 2) {
+                    val pairs = if (edges.size == 4) listOf(edges[0] to edges[1], edges[2] to edges[3]) else listOf(edges[0] to edges[1])
+                    pairs.forEach { (a, b) ->
+                        coordinates[a.first] = a.second; coordinates[b.first] = b.second
+                        val segment = if (a.first < b.first) a.first to b.first else b.first to a.first
+                        segments += segment
+                        adjacency.getOrPut(a.first) { mutableSetOf() } += b.first
+                        adjacency.getOrPut(b.first) { mutableSetOf() } += a.first
+                    }
+                }
+            }
+            val lines = mutableListOf<List<String>>()
+            val remaining = segments.toMutableSet()
+            while (remaining.isNotEmpty()) {
+                val seed = remaining.first()
+                val start = listOf(seed.first, seed.second).firstOrNull { adjacency[it].orEmpty().size != 2 } ?: seed.first
+                val path = mutableListOf(start); var current = start; var previous: String? = null
+                while (true) {
+                    val next = adjacency[current].orEmpty().firstOrNull { candidate ->
+                        val edge = if (current < candidate) current to candidate else candidate to current
+                        edge in remaining && candidate != previous
+                    } ?: break
+                    val edge = if (current < next) current to next else next to current
+                    remaining.remove(edge); previous = current; current = next; path += current
+                    if (current == start) break
+                }
+                if (path.size >= 3) lines += path
+                else remaining.remove(seed)
+            }
+            if (lines.isNotEmpty()) {
+                val lineJson = lines.joinToString(",") { line -> "[${line.joinToString(",") { coordinates[it].orEmpty() }}]" }
+                add("{\"type\":\"Feature\",\"properties\":{\"hour\":$hour},\"geometry\":{\"type\":\"MultiLineString\",\"coordinates\":[$lineJson]}}")
             }
         }
     }
-    return features.joinToString(",")
+    return "{\"type\":\"FeatureCollection\",\"features\":[${features.joinToString(",") }]}"
 }
 
 /** ChronoTrains-style station buffers rasterised into one compact contour per
@@ -356,30 +406,21 @@ private fun bufferedIsochroneGeoJson(reachable: List<Reachable>): String {
     return features.joinToString(",")
 }
 
-/** MapLibre's native heatmap layer performs kernel accumulation on the GPU.
- * We send at most 8k reachable stops; the map engine clusters/tiles the visual
- * layer, so the UI never draws one Compose node per station. */
-private fun mapLibreHtml(origin: Station, reachable: List<Reachable>, precomputedIsochrones: String, cutoffMinutes: Int): String {
-    val features = reachable.take(8000).joinToString(",") { item ->
-        "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${item.station.lon},${item.station.lat}]},\"properties\":{\"minutes\":${item.minutes}}}"
-    }
+/** MapLibre renders the shared travel-time isochrones over the live basemap. */
+private fun mapLibreHtml(origin: Station, isochronesGeoJson: String): String {
     val originFeature = "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${origin.lon},${origin.lat}]},\"properties\":{\"name\":${mapJsonString(origin.name)}}}"
     return """<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
 <style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
-const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
-const isochronesRaw=${precomputedIsochrones.ifBlank { "{\"type\":\"FeatureCollection\",\"features\":[]}" }};
-const cutoffHour=Math.floor(${cutoffMinutes}/60);const isochrones={type:'FeatureCollection',features:isochronesRaw.features.filter(f=>f.properties.hour<=cutoffHour)};
+const isochrones=${isochronesGeoJson};
 function sizeMap(){const el=document.getElementById('map');el.style.width=window.innerWidth+'px';el.style.height=window.innerHeight+'px';}
 sizeMap();window.addEventListener('resize',sizeMap);
 function start(){sizeMap();const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{
 // One reversed color step per travel hour. The same 12-step palette is used
-// by both the density ramp and the hourly isochrone lines.
+// by every isochrone line and its corresponding travel-time band.
 const hourColors=['#c92d38','#c92d38','#ed793b','#ed793b','#f1d14b','#f1d14b','#77c65b','#77c65b','#38b7ae','#38b7ae','#4b9bd1','#4b9bd1'];
-const heatStops=[0,'rgba(0,0,0,0)'];for(let i=0;i<hourColors.length;i++)heatStops.push((i+1)/hourColors.length,hourColors[i]);
-map.addSource('reach',{type:'geojson',data:heat});map.addLayer({id:'reach-heat',type:'heatmap',source:'reach',paint:{'heatmap-weight':['interpolate',['linear'],['get','minutes'],0,1,360,0.55,720,0.1],'heatmap-intensity':['interpolate',['linear'],['zoom'],3,0.35,6,0.75,10,1.2],'heatmap-radius':['interpolate',['linear'],['zoom'],3,28,6,38,10,52,14,64],'heatmap-opacity':0.42,'heatmap-color':['interpolate',['linear'],['heatmap-density'],...heatStops]}});
-if(isochrones.features.length){const hourColor=['match',['get','hour'],1,hourColors[11],2,hourColors[10],3,hourColors[9],4,hourColors[8],5,hourColors[7],6,hourColors[6],7,hourColors[5],8,hourColors[4],9,hourColors[3],10,hourColors[2],11,hourColors[1],12,hourColors[0],hourColors[0]];map.addSource('isochrones',{type:'geojson',data:isochrones});map.addLayer({id:'isochrones-fill',type:'fill',source:'isochrones',paint:{'fill-color':hourColor,'fill-opacity':0.035}});map.addLayer({id:'isochrones',type:'line',source:'isochrones',paint:{'line-color':hourColor,'line-width':['interpolate',['linear'],['zoom'],4,1,8,1.6,12,2.2],'line-opacity':0.78}});}
+if(isochrones.features.length){const hourColor=['match',['get','hour'],1,hourColors[11],2,hourColors[10],3,hourColors[9],4,hourColors[8],5,hourColors[7],6,hourColors[6],7,hourColors[5],8,hourColors[4],9,hourColors[3],10,hourColors[2],11,hourColors[1],12,hourColors[0],hourColors[0]];map.addSource('isochrones',{type:'geojson',data:isochrones});map.addLayer({id:'isochrones',type:'line',source:'isochrones',paint:{'line-color':hourColor,'line-width':['interpolate',['linear'],['zoom'],4,1.5,8,2.4,12,3.2],'line-opacity':0.72,'line-blur':0.25}});}
 map.addSource('origin',{type:'geojson',data:origin});map.addLayer({id:'origin-halo',type:'circle',source:'origin',paint:{'circle-radius':18,'circle-color':'#226b52','circle-opacity':0.22}});map.addLayer({id:'origin-dot',type:'circle',source:'origin',paint:{'circle-radius':7,'circle-color':'#226b52','circle-stroke-width':3,'circle-stroke-color':'#fff'}});map.addLayer({id:'origin-label',type:'symbol',source:'origin',layout:{'text-field':['get','name'],'text-size':13,'text-offset':[1.4,0],'text-anchor':'left','text-font':['Noto Sans Bold']},paint:{'text-color':'#15251f','text-halo-color':'#fff','text-halo-width':2}});document.getElementById('status').className='ok';});map.on('error',()=>document.getElementById('status').textContent='Map tiles unavailable — reconnect to load the basemap.');}
 const script=document.createElement('script');script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';script.onload=start;script.onerror=()=>document.getElementById('status').textContent='Map engine unavailable — reconnect to load the basemap.';document.head.appendChild(script);setTimeout(()=>{const s=document.getElementById('status');if(!s.classList.contains('ok'))s.textContent='Basemap unavailable — check your connection.';},10000);
 </script></body></html>"""
@@ -388,10 +429,6 @@ const script=document.createElement('script');script.src='https://unpkg.com/mapl
 @Composable
 private fun EuropeMapCanvas(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
     val reachIds = remember(reachable) { reachable.map { it.station.id }.toSet() }
-    // Aggregate stops into a fixed geographic grid once per route calculation.
-    // The Canvas then draws ~1,500 translucent cells instead of tens of thousands
-    // of stop markers, keeping pan/recomposition smooth on low-end phones.
-    val heat = remember(reachable) { buildHeatmap(reachable) }
     var mapScale by remember { mutableFloatStateOf(1f) }
     var mapTranslation by remember { mutableStateOf(Offset.Zero) }
     BoxWithConstraints(
@@ -447,23 +484,6 @@ private fun EuropeMapCanvas(graph: RailGraph, origin: Station, reachable: List<R
             drawPath(p, Color(0xFFE1EADF))
             drawPath(p, Color(0xFFB9C9BA), style = Stroke(width = .65.dp.toPx()))
         }
-        // Reachable footprint: convex envelope over reached stations.
-        val reachablePoints = reachable.take(6000).map { point(it.station) }
-        val hull = convexHull(reachablePoints)
-        if (hull.size > 2) {
-            val p = Path().apply { moveTo(hull.first().x, hull.first().y); hull.drop(1).forEach { lineTo(it.x, it.y) }; close() }
-            drawPath(p, Color(0xFF88C99B).copy(alpha = .22f))
-            drawPath(p, Color(0xFF4B9D6B).copy(alpha = .55f), style = Stroke(width = 1.2.dp.toPx()))
-        }
-        // Heatmap-style reachability footprint. Cell intensity combines the
-        // number of reachable stops and their travel-time proximity to origin.
-        val cellWidth = (right - left) / HEAT_COLUMNS
-        val cellHeight = (bottom - top) / HEAT_ROWS
-        heat.forEach { cell ->
-            // A rasterized grid is a true continuous heat surface at this scale,
-            // and caps drawing at 2,052 rectangles regardless of station count.
-            drawRect(heatColor(cell.intensity), Offset(left + cell.x * cellWidth, top + cell.y * cellHeight), Size(cellWidth + 1f, cellHeight + 1f))
-        }
         val originPoint = point(origin)
         drawCircle(Color(0xFF277B59).copy(alpha = .18f), 13.dp.toPx(), originPoint)
         drawCircle(Green, 6.dp.toPx(), originPoint)
@@ -480,35 +500,6 @@ private fun EuropeMapCanvas(graph: RailGraph, origin: Station, reachable: List<R
               color = if (station.id == origin.id) Green else Color(0xFF415348), fontSize = 8.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Clip)
       }
     }
-}
-
-private const val HEAT_COLUMNS = 54
-private const val HEAT_ROWS = 38
-
-private data class HeatCell(val x: Int, val y: Int, val intensity: Float)
-
-private fun buildHeatmap(reachable: List<Reachable>): List<HeatCell> {
-    if (reachable.isEmpty()) return emptyList()
-    val maxMinutes = reachable.maxOf { it.minutes }.coerceAtLeast(1)
-    val buckets = mutableMapOf<Pair<Int, Int>, Float>()
-    reachable.forEach { item ->
-        val x = (((item.station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)) * HEAT_COLUMNS).toInt().coerceIn(0, HEAT_COLUMNS - 1)
-        val y = (((MAP_MAX_LAT - item.station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)) * HEAT_ROWS).toInt().coerceIn(0, HEAT_ROWS - 1)
-        val timeWeight = 0.35f + 0.65f * (1f - item.minutes.toFloat() / maxMinutes)
-        val key = x to y
-        buckets[key] = (buckets[key] ?: 0f) + timeWeight
-    }
-    val maxWeight = buckets.values.maxOrNull()?.coerceAtLeast(1f) ?: 1f
-    return buckets.map { (key, weight) -> HeatCell(key.first, key.second, (weight / maxWeight).coerceIn(0f, 1f)) }
-}
-
-private fun heatColor(intensity: Float): Color {
-    val t = intensity.coerceIn(0f, 1f)
-    // Mint/amber ramp reads like density without the visual noise of point clouds.
-    val red = (42f + 205f * t).toInt()
-    val green = (150f + 55f * (1f - t)).toInt()
-    val blue = (104f - 75f * t).toInt()
-    return Color(red / 255f, green / 255f, blue / 255f, alpha = .16f + .40f * t)
 }
 
 private fun convexHull(points: List<Offset>): List<Offset> {

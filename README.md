@@ -17,8 +17,13 @@ This checkout environment did not include a Java runtime or full Xcode, so the n
 
 The bundled snapshot is compiled from twenty-nine public GTFS sources covering Germany, Finland, Ireland, the Netherlands, Sweden, the Czech Republic, Belgium, Poland, Spain, the United Kingdom, France, Austria, Switzerland, Italy, Portugal, Norway, Denmark, Romania, Slovenia, Slovakia, Serbia, Montenegro, Bulgaria, Croatia, Greece, and the Europe-wide FlixBus/FlixTrain network. The mobile graph ships rail, ferry, and cable transit: **40,398 stations and 193,634 deduplicated directed edges** for the 2026-12-29 snapshot. This rail-first bundle keeps the app usable on phones while the raw source archives remain available for future regional bus bundles. The graph is embedded in `composeResources/files`, so the app works without network access. Multi-leg search adds a 20 minute interchange allowance; Direct mode restricts results to one edge; Night mode uses links marked as overnight services.
 
-The map renders reachable stops as a geographic heatmap (54 × 38 adaptive bins) rather than one composable per stop. Density and travel-time proximity are accumulated off the draw loop, so the Canvas paints a fixed number of translucent cells even when a country feed contributes tens of thousands of stops.
-The map surface supports pinch-to-zoom and drag-to-pan (up to 5×) without changing the underlying aggregated rendering budget.
+The map renders reachable travel time as a bounded 180 × 108 scalar grid and
+generates hourly isochrone lines with marching squares. It does not draw one
+visual element per station or use a density heatmap. The grid and GeoJSON
+generation run off the draw loop, so the rendering budget stays fixed even when
+a country feed contributes tens of thousands of stops.
+The map surface supports pinch-to-zoom and drag-to-pan without changing the
+underlying grid budget.
 
 ## Build a bundled graph from GTFS
 

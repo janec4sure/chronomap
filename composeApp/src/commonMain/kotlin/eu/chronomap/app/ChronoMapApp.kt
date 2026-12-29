@@ -306,6 +306,50 @@ private fun isochroneGeoJson(reachable: List<Reachable>): String {
     return features.joinToString(",")
 }
 
+/** ChronoTrains-style station buffers rasterised into one compact contour per
+ * hour. The raster is deliberately bounded so generation stays cheap on a
+ * phone; marching squares gives a continuous boundary instead of thousands of
+ * station circles. */
+private fun bufferedIsochroneGeoJson(reachable: List<Reachable>): String {
+    if (reachable.isEmpty()) return ""
+    val cols = 180; val rows = 108; val kmPerDegreeLat = 111.0; val kmPerDegreeLon = 71.0
+    fun coordinate(x: Double, y: Double) = "[${MAP_MIN_LON + x / cols * (MAP_MAX_LON - MAP_MIN_LON)},${MAP_MAX_LAT - y / rows * (MAP_MAX_LAT - MAP_MIN_LAT)}]"
+    val features = buildList {
+        for (hour in 1..12) {
+            val level = hour * 60
+            val covered = Array(rows + 1) { BooleanArray(cols + 1) }
+            reachable.take(9000).forEach { item ->
+                val remaining = level - item.minutes
+                if (remaining < 0) return@forEach
+                val radiusKm = maxOf(remaining * 0.15, 3.0)
+                val cx = ((item.station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON) * cols).roundToInt()
+                val cy = ((MAP_MAX_LAT - item.station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT) * rows).roundToInt()
+                val rx = maxOf(1, (radiusKm / kmPerDegreeLon / (MAP_MAX_LON - MAP_MIN_LON) * cols).roundToInt())
+                val ry = maxOf(1, (radiusKm / kmPerDegreeLat / (MAP_MAX_LAT - MAP_MIN_LAT) * rows).roundToInt())
+                for (y in (cy - ry).coerceAtLeast(0)..(cy + ry).coerceAtMost(rows)) {
+                    for (x in (cx - rx).coerceAtLeast(0)..(cx + rx).coerceAtMost(cols)) {
+                        val dx = (x - cx).toDouble() / rx; val dy = (y - cy).toDouble() / ry
+                        if (dx * dx + dy * dy <= 1.0) covered[y][x] = true
+                    }
+                }
+            }
+            val segments = mutableListOf<String>()
+            for (y in 0 until rows) for (x in 0 until cols) {
+                val a = covered[y][x]; val b = covered[y][x + 1]; val c = covered[y + 1][x + 1]; val d = covered[y + 1][x]
+                val edges = mutableListOf<String>()
+                if (a != b) edges += coordinate(x + .5, y.toDouble())
+                if (b != c) edges += coordinate(x + 1.0, y + .5)
+                if (c != d) edges += coordinate(x + .5, y + 1.0)
+                if (d != a) edges += coordinate(x.toDouble(), y + .5)
+                if (edges.size >= 2) segments += "[${edges.take(2).joinToString(",")}]"
+                if (edges.size == 4) segments += "[${edges.drop(2).joinToString(",")}]"
+            }
+            if (segments.isNotEmpty()) add("{\"type\":\"Feature\",\"properties\":{\"hour\":$hour},\"geometry\":{\"type\":\"MultiLineString\",\"coordinates\":[${segments.joinToString(",")}]}}")
+        }
+    }
+    return features.joinToString(",")
+}
+
 /** MapLibre's native heatmap layer performs kernel accumulation on the GPU.
  * We send at most 8k reachable stops; the map engine clusters/tiles the visual
  * layer, so the UI never draws one Compose node per station. */

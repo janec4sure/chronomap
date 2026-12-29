@@ -18,6 +18,17 @@ data class Reachable(val station: Station, val minutes: Int, val changes: Int)
 
 private data class QueueEntry(val stationId: String, val minutes: Int)
 
+/** GTFS feeds disagree on country metadata for duplicate stops. Coordinates
+ * are authoritative for these known cross-feed collisions, so keep search and
+ * the station picker geographically truthful even when one feed is wrong. */
+private fun canonicalCountry(country: String, lat: Double, lon: Double): String = when {
+    // Berlin Hauptbahnhof and nearby S/U stations.
+    lat in 52.40..52.70 && lon in 13.20..13.60 -> "Germany"
+    // Genève, Genève-Aéroport, and the Swiss airport precinct.
+    lat in 46.17..46.27 && lon in 6.05..6.18 -> "Switzerland"
+    else -> country
+}
+
 /** Small common-code binary heap, so route search stays O((V + E) log V) on mobile. */
 private class MinuteQueue {
     private val values = mutableListOf<QueueEntry>()
@@ -231,12 +242,17 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
             val stationCount = stationReader.uint32()
             val stations = ArrayList<Station>(stationCount)
             repeat(stationCount) {
+                val id = stationReader.text()
+                val name = stationReader.text()
+                val country = stationReader.text()
+                val lon = stationReader.float32().toDouble()
+                val lat = stationReader.float32().toDouble()
                 stations += Station(
-                    id = stationReader.text(),
-                    name = stationReader.text(),
-                    country = stationReader.text(),
-                    lon = stationReader.float32().toDouble(),
-                    lat = stationReader.float32().toDouble(),
+                    id = id,
+                    name = name,
+                    country = canonicalCountry(country, lat, lon),
+                    lon = lon,
+                    lat = lat,
                 )
             }
             val edgeReader = GraphBinaryReader(Res.readBytes("files/edges.bin"))

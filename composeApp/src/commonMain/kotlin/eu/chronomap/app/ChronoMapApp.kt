@@ -4,6 +4,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -15,6 +16,9 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
@@ -198,7 +202,24 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
     // The Canvas then draws ~1,500 translucent cells instead of tens of thousands
     // of stop markers, keeping pan/recomposition smooth on low-end phones.
     val heat = remember(reachable) { buildHeatmap(reachable) }
-    BoxWithConstraints(modifier) {
+    var mapScale by remember { mutableFloatStateOf(1f) }
+    var mapTranslation by remember { mutableStateOf(Offset.Zero) }
+    BoxWithConstraints(
+        modifier
+            .pointerInput(Unit) {
+                detectTransformGestures { _, pan, zoomChange, _ ->
+                    mapScale = (mapScale * zoomChange).coerceIn(1f, 5f)
+                    mapTranslation += pan
+                }
+            }
+            .graphicsLayer {
+                scaleX = mapScale
+                scaleY = mapScale
+                translationX = mapTranslation.x
+                translationY = mapTranslation.y
+                transformOrigin = TransformOrigin.Center
+            }
+    ) {
       Canvas(Modifier.fillMaxSize()) {
         val left = size.width * .055f; val right = size.width * .965f
         val top = size.height * .07f; val bottom = size.height * .91f

@@ -239,7 +239,13 @@ private fun formatTime(minutes: Int): String {
 
 @Composable
 private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
-    val html = remember(origin.id, reachable) { mapLibreHtml(origin, reachable) }
+    var precomputed by remember(origin.id) { mutableStateOf("") }
+    LaunchedEffect(origin.id) {
+        precomputed = withContext(Dispatchers.Default) {
+            runCatching { Res.readBytes("files/isochrones/${origin.id}.json").decodeToString() }.getOrDefault("")
+        }
+    }
+    val html = remember(origin.id, reachable, precomputed) { mapLibreHtml(origin, reachable, precomputed) }
     Box(modifier.clip(RoundedCornerShape(22.dp)).background(Color(0xFFE8EFE9))) {
         // Always keep the bundled renderer underneath as an offline fallback;
         // a failed tile network must never turn the map into a blank panel.
@@ -353,7 +359,7 @@ private fun bufferedIsochroneGeoJson(reachable: List<Reachable>): String {
 /** MapLibre's native heatmap layer performs kernel accumulation on the GPU.
  * We send at most 8k reachable stops; the map engine clusters/tiles the visual
  * layer, so the UI never draws one Compose node per station. */
-private fun mapLibreHtml(origin: Station, reachable: List<Reachable>): String {
+private fun mapLibreHtml(origin: Station, reachable: List<Reachable>, precomputedIsochrones: String): String {
     val features = reachable.take(8000).joinToString(",") { item ->
         "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${item.station.lon},${item.station.lat}]},\"properties\":{\"minutes\":${item.minutes}}}"
     }
@@ -363,10 +369,12 @@ private fun mapLibreHtml(origin: Station, reachable: List<Reachable>): String {
 <style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
+const isochrones=${precomputedIsochrones.ifBlank { "{\"type\":\"FeatureCollection\",\"features\":[]}" }};
 function sizeMap(){const el=document.getElementById('map');el.style.width=window.innerWidth+'px';el.style.height=window.innerHeight+'px';}
 sizeMap();window.addEventListener('resize',sizeMap);
 function start(){sizeMap();const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{
 map.addSource('reach',{type:'geojson',data:heat});map.addLayer({id:'reach-heat',type:'heatmap',source:'reach',paint:{'heatmap-weight':['interpolate',['linear'],['get','minutes'],0,1,360,0.55,720,0.1],'heatmap-intensity':['interpolate',['linear'],['zoom'],3,0.35,6,0.75,10,1.2],'heatmap-radius':['interpolate',['linear'],['zoom'],3,28,6,38,10,52,14,64],'heatmap-opacity':0.52,'heatmap-color':['interpolate',['linear'],['heatmap-density'],0,'rgba(35,110,170,0)',0.08,'#4b9bd1',0.25,'#38b7ae',0.48,'#77c65b',0.70,'#f1d14b',0.88,'#ed793b',1,'#c92d38']}});
+if(isochrones.features.length){map.addSource('isochrones',{type:'geojson',data:isochrones});map.addLayer({id:'isochrones-fill',type:'fill',source:'isochrones',paint:{'fill-color':'#277b59','fill-opacity':0.035}});map.addLayer({id:'isochrones',type:'line',source:'isochrones',paint:{'line-color':'#277b59','line-width':['interpolate',['linear'],['zoom'],4,1,8,1.6,12,2.2],'line-opacity':0.7}});}
 map.addSource('origin',{type:'geojson',data:origin});map.addLayer({id:'origin-halo',type:'circle',source:'origin',paint:{'circle-radius':18,'circle-color':'#226b52','circle-opacity':0.22}});map.addLayer({id:'origin-dot',type:'circle',source:'origin',paint:{'circle-radius':7,'circle-color':'#226b52','circle-stroke-width':3,'circle-stroke-color':'#fff'}});map.addLayer({id:'origin-label',type:'symbol',source:'origin',layout:{'text-field':['get','name'],'text-size':13,'text-offset':[1.4,0],'text-anchor':'left','text-font':['Noto Sans Bold']},paint:{'text-color':'#15251f','text-halo-color':'#fff','text-halo-width':2}});document.getElementById('status').className='ok';});map.on('error',()=>document.getElementById('status').textContent='Map tiles unavailable — reconnect to load the basemap.');}
 const script=document.createElement('script');script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';script.onload=start;script.onerror=()=>document.getElementById('status').textContent='Map engine unavailable — reconnect to load the basemap.';document.head.appendChild(script);setTimeout(()=>{const s=document.getElementById('status');if(!s.classList.contains('ok'))s.textContent='Basemap unavailable — check your connection.';},10000);
 </script></body></html>"""

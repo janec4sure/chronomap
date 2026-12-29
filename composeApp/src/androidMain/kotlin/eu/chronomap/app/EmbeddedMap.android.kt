@@ -23,6 +23,8 @@ actual fun EmbeddedMap(html: String) {
             settings.domStorageEnabled = true
             settings.allowFileAccess = false
             settings.mixedContentMode = android.webkit.WebSettings.MIXED_CONTENT_NEVER_ALLOW
+            settings.loadsImagesAutomatically = true
+            settings.blockNetworkLoads = false
             webViewClient = WebViewClient()
             tag = html
             loadDataWithBaseURL("https://maplibre.org/", html, "text/html", "UTF-8", null)

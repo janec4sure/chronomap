@@ -43,6 +43,26 @@ The repository includes the Gradle wrapper. With a JDK 17+ and Android SDK insta
 ./gradlew :composeApp:assembleDebug
 ```
 
+### Visual validation requirement
+
+Every visual or interaction change to the map must be validated on the Android
+emulator before it is considered complete. Build and install the debug APK,
+launch the app, and capture the screen for inspection:
+
+```bash
+./gradlew :composeApp:assembleDebug
+adb install -r composeApp/build/outputs/apk/debug/composeApp-debug.apk
+adb shell am force-stop eu.chronomap.app
+adb shell am start -n eu.chronomap.app/.MainActivity
+sleep 10
+adb exec-out screencap -p > /tmp/chronomap-emulator.png
+```
+
+The validation should include the live basemap, edge-to-edge layout, map drag
+and pinch gestures, controls around the system bars, and any changed heatmap or
+isochrone styling. A screenshot alone is not sufficient when the change affects
+gesture handling; perform the relevant gesture in the emulator as well.
+
 ### APK signing and Releases
 
 Debug APKs use the repository's stable debug certificate (`signing/chronomap-debug.keystore`) so local builds and CI builds can update the same installed app. It is intentionally a public debug key and must not be used for a production Play/App Store release. APKs are published to a GitHub Release whenever a version tag is pushed:

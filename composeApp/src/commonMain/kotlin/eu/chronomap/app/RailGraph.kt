@@ -60,6 +60,10 @@ private class MinuteQueue {
 
 class RailGraph private constructor(val stations: List<Station>, private val edges: List<RailEdge>) {
     private val byId = stations.associateBy { it.id }
+    // Normalization is relatively expensive (case folding, punctuation and
+    // whitespace cleanup). Compute it once while the graph is loaded instead
+    // of repeating it for every character typed into the station picker.
+    private val searchRows = stations.map { station -> station to normalized(station.name) }
     private val links = buildMap<String, MutableList<RailEdge>> {
         stations.forEach { put(it.id, mutableListOf()) }
         edges.forEach { edge ->
@@ -102,18 +106,19 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
         val query = normalized(text)
         if (query.isBlank()) return emptyList()
         val hint = cityHints[query]
-        return stations.asSequence()
-            .filter { normalized(it.name).contains(query) }
-            .sortedWith(compareBy<Station> {
-                val name = normalized(it.name)
+        return searchRows.asSequence()
+            .filter { (_, name) -> name.contains(query) }
+            .sortedWith(compareBy<Pair<Station, String>> { (_, name) ->
                 when {
                     name == query -> 0
                     name.startsWith(query) -> 1
                     else -> 2
                 }
             }.thenBy {
-                if (hint == null) 0.0 else (it.lat - hint.first) * (it.lat - hint.first) + (it.lon - hint.second) * (it.lon - hint.second)
-            }.thenBy { it.name })
+                val station = it.first
+                if (hint == null) 0.0 else (station.lat - hint.first) * (station.lat - hint.first) + (station.lon - hint.second) * (station.lon - hint.second)
+            }.thenBy { it.first.name })
+            .map { it.first }
             .take(limit)
             .toList()
     }

@@ -204,6 +204,91 @@
       "redistribution": true,
       "valid_from": "2026-08-03",
       "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Trenitalia national timetable (BusOne / Transitous snapshot)",
+      "country": "Italy",
+      "path": "data/feeds/it_trenitalia.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/it_trenitalia.gtfs.zip",
+      "license": "BUSONE-TERMS",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30",
+      "attribution": "Use and attribution are subject to the source terms at https://proxy.busone.app/#data-terms"
+    },
+    {
+      "provider": "Metro Lisboa (Transitous snapshot)",
+      "country": "Portugal",
+      "path": "data/feeds/pt_Metro-Lisboa.gtfs.zip",
+      "source_url": "https://www.metrolisboa.pt/google_transit/googleTransit.zip",
+      "license": "CC0-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Srbijavoz national rail (Transitous snapshot)",
+      "country": "Serbia",
+      "path": "data/feeds/rs_Srbijavoz.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/rs_Srbijavoz.gtfs.zip",
+      "license": "SRBIJAVOZ-TERMS",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30",
+      "attribution": "Source and attribution metadata are included in the feed's attributions.txt."
+    },
+    {
+      "provider": "Montenegro Railways (Transitous snapshot)",
+      "country": "Montenegro",
+      "path": "data/feeds/me_zpcg.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/me_zpcg.gtfs.zip",
+      "license": "ODbL-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Entur national public transport (Transitous snapshot)",
+      "country": "Norway",
+      "path": "data/feeds/no_Entur.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/no_Entur.gtfs.zip",
+      "license": "ENTUR-TERMS",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30",
+      "attribution": "Use and attribution are subject to Entur's open data terms."
+    },
+    {
+      "provider": "Rejseplanen Denmark national timetable (Transitous snapshot)",
+      "country": "Denmark",
+      "path": "data/feeds/dk_rejseplanen.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/dk_rejseplanen.gtfs.zip",
+      "license": "REJSEPLANEN-TERMS",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30",
+      "attribution": "Provided by Rejsekort & Rejseplan A/S via Transitous."
+    },
+    {
+      "provider": "CFR Romanian railway (Transitous snapshot)",
+      "country": "Romania",
+      "path": "data/feeds/ro_railway.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/ro_railway.gtfs.zip",
+      "license": "OGL-ROU-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30",
+      "attribution": "Open Government Licence Romania 1.0; see the source manifest."
+    },
+    {
+      "provider": "Slovenian national timetable (Transitous snapshot)",
+      "country": "Slovenia",
+      "path": "data/feeds/si_nap.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/si_nap.gtfs.zip",
+      "license": "CC-BY-SA-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
     }
   ]
 }

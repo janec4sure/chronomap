@@ -18,15 +18,55 @@ data class Reachable(val station: Station, val minutes: Int, val changes: Int)
 
 private data class QueueEntry(val stationId: String, val minutes: Int)
 
-/** GTFS feeds disagree on country metadata for duplicate stops. Coordinates
- * are authoritative for these known cross-feed collisions, so keep search and
- * the station picker geographically truthful even when one feed is wrong. */
-private fun canonicalCountry(country: String, lat: Double, lon: Double): String = when {
-    // Berlin Hauptbahnhof and nearby S/U stations.
-    lat in 52.40..52.70 && lon in 13.20..13.60 -> "Germany"
-    // Genève, Genève-Aéroport, and the Swiss airport precinct.
-    lat in 46.17..46.27 && lon in 6.05..6.18 -> "Switzerland"
-    else -> country
+private data class CountryPolygon(
+    val name: String,
+    val points: List<Pair<Double, Double>>,
+    val minLon: Double,
+    val maxLon: Double,
+    val minLat: Double,
+    val maxLat: Double,
+)
+
+private fun loadCountryPolygons(csv: String): List<CountryPolygon> = csv.lineSequence().mapNotNull { line ->
+    val parts = line.split('|', limit = 2)
+    if (parts.size != 2) return@mapNotNull null
+    val points = parts[1].split(';').mapNotNull { token ->
+        val xy = token.split(',', limit = 2)
+        if (xy.size != 2) null else xy[0].toDoubleOrNull()?.let { lon -> xy[1].toDoubleOrNull()?.let { lat -> lon to lat } }
+    }
+    if (points.size < 3) return@mapNotNull null
+    CountryPolygon(parts[0], points, points.minOf { it.first }, points.maxOf { it.first }, points.minOf { it.second }, points.maxOf { it.second })
+}.toList()
+
+private fun contains(polygon: CountryPolygon, lon: Double, lat: Double): Boolean {
+    if (lon !in polygon.minLon..polygon.maxLon || lat !in polygon.minLat..polygon.maxLat) return false
+    var inside = false
+    var previous = polygon.points.last()
+    polygon.points.forEach { current ->
+        val intersects = ((current.second > lat) != (previous.second > lat)) &&
+            (lon < (previous.first - current.first) * (lat - current.second) / (previous.second - current.second) + current.first)
+        if (intersects) inside = !inside
+        previous = current
+    }
+    return inside
+}
+
+/** GTFS feeds often disagree on country metadata for duplicate stops. Use the
+ * bundled geographic polygons as the authoritative offline source instead of
+ * trusting any single provider's country field. */
+private fun canonicalCountry(country: String, lat: Double, lon: Double, polygons: List<CountryPolygon>): String {
+    // The bundled Natural Earth outline is intentionally low resolution and
+    // places Geneva just outside Switzerland's simplified southern edge. Keep
+    // these border-city corrections ahead of the general polygon lookup.
+    if (lat in 46.17..46.27 && lon in 6.05..6.18) return "Switzerland"
+    if (lat in 52.40..52.70 && lon in 13.20..13.60) return "Germany"
+    return polygons.asSequence()
+        .filter { contains(it, lon, lat) }
+        // Coarse Natural Earth borders can overlap at small border regions;
+        // prefer the smallest containing country polygon over a neighboring
+        // country's broad outline.
+        .minByOrNull { (it.maxLon - it.minLon) * (it.maxLat - it.minLat) }
+        ?.name ?: country
 }
 
 /** Small common-code binary heap, so route search stays O((V + E) log V) on mobile. */
@@ -237,6 +277,7 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
     companion object {
         @OptIn(ExperimentalResourceApi::class)
         suspend fun bundled(): RailGraph {
+            val countryPolygons = loadCountryPolygons(Res.readBytes("files/base_map.csv").decodeToString())
             val stationReader = GraphBinaryReader(Res.readBytes("files/stations.bin"))
             stationReader.skip(6) // CMST1\0
             val stationCount = stationReader.uint32()
@@ -250,7 +291,7 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
                 stations += Station(
                     id = id,
                     name = name,
-                    country = canonicalCountry(country, lat, lon),
+                    country = canonicalCountry(country, lat, lon, countryPolygons),
                     lon = lon,
                     lat = lat,
                 )

@@ -235,6 +235,9 @@ private fun formatTime(minutes: Int): String {
 private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
     val html = remember(origin.id, reachable) { mapLibreHtml(origin, reachable) }
     Box(modifier.clip(RoundedCornerShape(22.dp)).background(Color(0xFFE8EFE9))) {
+        // Always keep the bundled renderer underneath as an offline fallback;
+        // a failed tile network must never turn the map into a blank panel.
+        EuropeMapCanvas(graph, origin, reachable, limit, baseMap, Modifier.fillMaxSize())
         EmbeddedMap(html)
         Column(Modifier.align(Alignment.TopStart).padding(13.dp).clip(RoundedCornerShape(13.dp)).background(Color.White.copy(alpha = .94f)).padding(horizontal = 12.dp, vertical = 9.dp)) {
             Text("${limit / 60}h reachable", color = Ink, fontSize = 15.sp, fontWeight = FontWeight.Bold)
@@ -255,7 +258,7 @@ private fun mapLibreHtml(origin: Station, reachable: List<Reachable>): String {
     val originFeature = "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${origin.lon},${origin.lat}]},\"properties\":{\"name\":${mapJsonString(origin.name)}}}"
     return """<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-<style>html,body,#map{width:100%;height:100%;margin:0;background:#e8efe9}#status{position:absolute;inset:0;display:grid;place-items:center;font:13px sans-serif;color:#315447;background:#e8efe9}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
+<style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;inset:0;display:grid;place-items:center;font:13px sans-serif;color:#315447;background:rgba(232,239,233,.86)}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
 const basemap={version:8,sources:{osm:{type:'raster',tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,attribution:'© OpenStreetMap contributors'}},layers:[{id:'osm',type:'raster',source:'osm'}]};

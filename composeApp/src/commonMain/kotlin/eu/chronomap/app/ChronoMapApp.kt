@@ -147,10 +147,6 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
 
         Box(Modifier.fillMaxSize().zIndex(0f).padding(horizontal = 12.dp, vertical = 10.dp).clip(RoundedCornerShape(22.dp)).background(Color(0xFFEAF0E8))) {
             EuropeMap(graph, origin, results, (hours * 60).roundToInt(), baseMap, Modifier.fillMaxSize())
-            Column(Modifier.align(Alignment.TopStart).padding(13.dp).clip(RoundedCornerShape(13.dp)).background(Color.White.copy(alpha = .94f)).padding(horizontal = 12.dp, vertical = 9.dp)) {
-                Text("REACHABLE IN", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
-                Text("${hours.roundToInt()} hours", color = Ink, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-            }
             Row(Modifier.align(Alignment.BottomStart).padding(12.dp).clip(RoundedCornerShape(10.dp)).background(Color.White.copy(alpha = .95f)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(8.dp).clip(CircleShape).background(Green)); Spacer(Modifier.width(6.dp))
                 Text("${results.size} destinations", color = Ink, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
@@ -161,8 +157,15 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
             Row(Modifier.align(Alignment.BottomEnd).padding(12.dp).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = .96f)).padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("${results.size} places", color = Green, fontSize = 11.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.width(6.dp))
-                Slider(value = hours, onValueChange = { hours = it }, valueRange = 1f..12f, steps = 10,
-                    colors = SliderDefaults.colors(thumbColor = Green, activeTrackColor = Green, inactiveTrackColor = Color(0xFFE5EBE5)), modifier = Modifier.width(115.dp).height(30.dp))
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Slider(value = hours, onValueChange = { hours = it }, valueRange = 1f..12f, steps = 10,
+                        colors = SliderDefaults.colors(thumbColor = Green, activeTrackColor = Green, inactiveTrackColor = Color(0xFFE5EBE5)), modifier = Modifier.width(125.dp).height(30.dp))
+                    Row(Modifier.width(125.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+                        Text("1h", color = Muted, fontSize = 8.sp)
+                        Text("6h", color = Muted, fontSize = 8.sp)
+                        Text("12h", color = Muted, fontSize = 8.sp)
+                    }
+                }
             }
         }
 
@@ -241,10 +244,6 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
         // a failed tile network must never turn the map into a blank panel.
         EuropeMapCanvas(graph, origin, reachable, limit, baseMap, Modifier.fillMaxSize())
         EmbeddedMap(html)
-        Column(Modifier.align(Alignment.TopStart).padding(13.dp).clip(RoundedCornerShape(13.dp)).background(Color.White.copy(alpha = .94f)).padding(horizontal = 12.dp, vertical = 9.dp)) {
-            Text("${limit / 60}h reachable", color = Ink, fontSize = 15.sp, fontWeight = FontWeight.Bold)
-            Text("${reachable.size} stations", color = Muted, fontSize = 10.sp)
-        }
     }
 }
 

@@ -24,7 +24,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "tools" / "feeds.json"
 OUTPUT = ROOT / "composeApp/src/commonMain/composeResources/files"
-ALLOWED_LICENSES = {"CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0", "ODbL-1.0"}
+ALLOWED_LICENSES = {
+    "CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0", "ODbL-1.0",
+    # The UK national rail feed is redistributed by gb-transit under the
+    # upstream RSP/DfT/National Rail terms documented in its manifest.
+    "RSP-DATA-LICENCE+OGL-3.0",
+}
 
 
 def clean(value: str) -> str:
@@ -135,7 +140,7 @@ def active_services(zf: zipfile.ZipFile, start_value: str, end_value: str) -> se
     return active
 
 
-def process_feed(feed: dict, station_index: StationIndex, edge_minutes: dict) -> tuple[int, int]:
+def process_feed(feed: dict, station_index: StationIndex, edge_minutes: dict, bundle_modes: set[str]) -> tuple[int, int]:
     archive_path = (ROOT / feed["path"]).resolve()
     if not archive_path.is_file():
         raise FileNotFoundError(f"{feed['provider']}: GTFS archive not found: {archive_path}")
@@ -180,7 +185,8 @@ def process_feed(feed: dict, station_index: StationIndex, edge_minutes: dict) ->
         trip_modes = {
             clean(row.get("trip_id", "")): routes.get(clean(row.get("route_id", "")))
             for row in read_csv(zf, "trips.txt")
-            if valid_services is None or clean(row.get("service_id", "")) in valid_services
+            if (valid_services is None or clean(row.get("service_id", "")) in valid_services)
+            and routes.get(clean(row.get("route_id", ""))) in bundle_modes
         }
         edge_count = 0
         # Stage stop_times in a temporary indexed database so a continent-scale
@@ -241,6 +247,7 @@ def main() -> int:
         print("No approved feeds configured. Add licensed GTFS archives and their metadata to tools/feeds.json.", file=sys.stderr)
         return 2
     station_index, edge_minutes = StationIndex(), {}
+    bundle_modes = set(config.get("bundle_modes", ["rail", "ferry", "cable"]))
     used_feeds = []
     for feed in feeds:
         for field in ("provider", "path", "source_url", "license", "redistribution", "valid_from", "valid_to"):
@@ -250,7 +257,7 @@ def main() -> int:
             raise ValueError(f"{feed['provider']}: license {feed['license']} is not approved by this generator")
         if feed["redistribution"] is not True:
             raise ValueError(f"{feed['provider']}: redistribution must be explicitly true")
-        stops, segments = process_feed(feed, station_index, edge_minutes)
+        stops, segments = process_feed(feed, station_index, edge_minutes, bundle_modes)
         used_feeds.append((feed, stops, segments))
         print(f"{feed['provider']}: read {stops} stops and {segments} scheduled segments")
 
@@ -258,7 +265,6 @@ def main() -> int:
     # long-distance rail network plus ferries and cable transit avoids loading
     # hundreds of thousands of urban bus stops into a phone's heap. The source
     # archives remain available for producing separate regional bus bundles.
-    bundle_modes = set(config.get("bundle_modes", ["rail", "ferry", "cable"]))
     edge_minutes = {key: value for key, value in edge_minutes.items() if key[2] in bundle_modes}
     used_station_ids = {endpoint for a, b, _, _ in edge_minutes for endpoint in (a, b)}
     station_index.rows = [row for row in station_index.rows if row["id"] in used_station_ids]
@@ -281,7 +287,9 @@ def main() -> int:
         "Sources and redistribution terms:",
     ]
     for feed, stops, segments in used_feeds:
-        credits.append(f"- {feed['provider']} — [{feed['source_url']}]({feed['source_url']}), {feed['license']}, valid {feed['valid_from']} to {feed['valid_to']}; imported {stops} stops and {segments} segments.")
+        attribution = feed.get("attribution", "")
+        suffix = f"; {attribution}" if attribution else ""
+        credits.append(f"- {feed['provider']} — [{feed['source_url']}]({feed['source_url']}), {feed['license']}, valid {feed['valid_from']} to {feed['valid_to']}; imported {stops} stops and {segments} segments{suffix}.")
     (OUTPUT / "DATA_SOURCES.md").write_text("\n".join(credits) + "\n", encoding="utf-8")
     print(f"Wrote {len(station_index.rows)} stations and {len(edge_minutes)} deduplicated graph edges to {OUTPUT}")
     return 0

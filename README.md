@@ -15,7 +15,9 @@ This checkout environment did not include a Java runtime or full Xcode, so the n
 - `stations.csv`: station id, display name, country, longitude, latitude
 - `rail_edges.csv`: from/to ids, estimated minutes, night-service flag, transit mode, and whether a curated edge is bidirectional
 
-The bundled snapshot is compiled from thirteen public GTFS sources covering Germany, Finland, Ireland, the Netherlands, Sweden, the Czech Republic, Belgium, Poland, Spain, and the Europe-wide FlixBus/FlixTrain network. The mobile graph ships rail, ferry, and cable transit: **23,879 stations and 111,622 deduplicated directed edges** for the 2026-12-29 snapshot. This rail-first bundle keeps the app usable on phones while the raw source archives remain available for future regional bus bundles. The graph is embedded in `composeResources/files`, so the app works without network access. Multi-leg search adds a 20 minute interchange allowance; Direct mode restricts results to one edge; Night mode uses links marked as overnight services.
+The bundled snapshot is compiled from seventeen public GTFS sources covering Germany, Finland, Ireland, the Netherlands, Sweden, the Czech Republic, Belgium, Poland, Spain, the United Kingdom, Bulgaria, Croatia, Greece, and the Europe-wide FlixBus/FlixTrain network. The mobile graph ships rail, ferry, and cable transit: **27,198 stations and 130,314 deduplicated directed edges** for the 2026-12-29 snapshot. This rail-first bundle keeps the app usable on phones while the raw source archives remain available for future regional bus bundles. The graph is embedded in `composeResources/files`, so the app works without network access. Multi-leg search adds a 20 minute interchange allowance; Direct mode restricts results to one edge; Night mode uses links marked as overnight services.
+
+The map renders reachable stops as a geographic heatmap (54 × 38 adaptive bins) rather than one composable per stop. Density and travel-time proximity are accumulated off the draw loop, so the Canvas paints a fixed number of translucent cells even when a country feed contributes tens of thousands of stops.
 
 ## Build a bundled graph from GTFS
 

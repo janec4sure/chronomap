@@ -177,6 +177,10 @@ private fun formatTime(minutes: Int): String {
 @Composable
 private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, modifier: Modifier = Modifier) {
     val reachIds = remember(reachable) { reachable.map { it.station.id }.toSet() }
+    // Aggregate stops into a fixed geographic grid once per route calculation.
+    // The Canvas then draws ~1,500 translucent cells instead of tens of thousands
+    // of stop markers, keeping pan/recomposition smooth on low-end phones.
+    val heat = remember(reachable) { buildHeatmap(reachable) }
     BoxWithConstraints(modifier) {
       Canvas(Modifier.fillMaxSize()) {
         val left = size.width * .055f; val right = size.width * .965f
@@ -223,17 +227,19 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
             drawPath(p, Color(0xFF88C99B).copy(alpha = .22f))
             drawPath(p, Color(0xFF4B9D6B).copy(alpha = .55f), style = Stroke(width = 1.2.dp.toPx()))
         }
-        // Plot only the computed isochrone. Drawing every raw stop would make a
-        // 379k-station European bundle unusable on a phone.
-        reachable.take(6000).forEach { item ->
-            val station = item.station
-            val p = point(station)
-            val isOrigin = station.id == origin.id
-            val r = if (isOrigin) 6.dp.toPx() else 2.5.dp.toPx()
-            if (isOrigin) drawCircle(Color(0xFF277B59).copy(alpha = .16f), r * 2.2f, p)
-            drawCircle(if (isOrigin) Green else Color(0xFF3A8E63), r, p)
-            if (isOrigin) drawCircle(Color.White, r * .44f, p)
+        // Heatmap-style reachability footprint. Cell intensity combines the
+        // number of reachable stops and their travel-time proximity to origin.
+        val cellWidth = (right - left) / HEAT_COLUMNS
+        val cellHeight = (bottom - top) / HEAT_ROWS
+        heat.forEach { cell ->
+            val center = Offset(left + (cell.x + .5f) * cellWidth, top + (cell.y + .5f) * cellHeight)
+            val radius = maxOf(cellWidth, cellHeight) * 1.35f
+            drawCircle(heatColor(cell.intensity), radius, center)
         }
+        val originPoint = point(origin)
+        drawCircle(Color(0xFF277B59).copy(alpha = .18f), 13.dp.toPx(), originPoint)
+        drawCircle(Green, 6.dp.toPx(), originPoint)
+        drawCircle(Color.White, 2.5.dp.toPx(), originPoint)
       }
       val labelNames = listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm")
       labelNames.mapNotNull { graph.findStation(it) }.filter { it.id == origin.id || it.id in reachIds }.forEach { station ->
@@ -243,6 +249,35 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
               color = if (station.id == origin.id) Green else Color(0xFF415348), fontSize = 8.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Clip)
       }
     }
+}
+
+private const val HEAT_COLUMNS = 54
+private const val HEAT_ROWS = 38
+
+private data class HeatCell(val x: Int, val y: Int, val intensity: Float)
+
+private fun buildHeatmap(reachable: List<Reachable>): List<HeatCell> {
+    if (reachable.isEmpty()) return emptyList()
+    val maxMinutes = reachable.maxOf { it.minutes }.coerceAtLeast(1)
+    val buckets = mutableMapOf<Pair<Int, Int>, Float>()
+    reachable.forEach { item ->
+        val x = (((item.station.lon + 11.0) / 36.0) * HEAT_COLUMNS).toInt().coerceIn(0, HEAT_COLUMNS - 1)
+        val y = (((62.0 - item.station.lat) / 27.0) * HEAT_ROWS).toInt().coerceIn(0, HEAT_ROWS - 1)
+        val timeWeight = 0.35f + 0.65f * (1f - item.minutes.toFloat() / maxMinutes)
+        val key = x to y
+        buckets[key] = (buckets[key] ?: 0f) + timeWeight
+    }
+    val maxWeight = buckets.values.maxOrNull()?.coerceAtLeast(1f) ?: 1f
+    return buckets.map { (key, weight) -> HeatCell(key.first, key.second, (weight / maxWeight).coerceIn(0f, 1f)) }
+}
+
+private fun heatColor(intensity: Float): Color {
+    val t = intensity.coerceIn(0f, 1f)
+    // Mint/amber ramp reads like density without the visual noise of point clouds.
+    val red = (42f + 205f * t).toInt()
+    val green = (150f + 55f * (1f - t)).toInt()
+    val blue = (104f - 75f * t).toInt()
+    return Color(red / 255f, green / 255f, blue / 255f, alpha = .16f + .40f * t)
 }
 
 private fun convexHull(points: List<Offset>): List<Offset> {

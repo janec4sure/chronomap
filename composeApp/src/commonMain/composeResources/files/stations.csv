@@ -13933,6 +13933,7 @@ s_d9e07a73ff|Arnemuiden|Netherlands|3.669847|51.501446
 s_c1b232247c|Arnhem Presikhaaf|Netherlands|5.943040|51.987680
 s_051ec54010|Arnhem Velperpoort|Netherlands|5.919689|51.985012
 s_06ef957070|Arnhem Zuid|Netherlands|5.851872|51.955177
+s_0ead055a9f|Ashford International|Netherlands|0.876360|51.143740
 s_42583c53b9|Assen|Netherlands|6.570951|52.992260
 s_52f9f3fd24|Assendelft, Assendelft|Netherlands|4.724865|52.434753
 s_7fd98048e7|Baarn|Netherlands|5.281720|52.208355
@@ -14218,6 +14219,7 @@ s_6a35af6c2b|Dronten|Netherlands|5.719993|52.534420
 s_36925df491|Duiven|Netherlands|6.014215|51.943436
 s_7e2d0ef49d|Duivendrecht|Netherlands|4.936455|52.323570
 s_7d1fad2d37|Duivendrecht, Station Duivendrecht|Netherlands|4.935993|52.322950
+s_6f61307ec6|Ebbsfleet International|Netherlands|0.316350|51.444010
 s_7cd3269c9d|Echt|Netherlands|5.878970|51.100513
 s_be2cc07142|Ede Centrum|Netherlands|5.668350|52.043392
 s_377a3b1594|Ede-Wageningen|Netherlands|5.671488|52.028160
@@ -14274,6 +14276,7 @@ s_06862adbf4|Haren|Netherlands|6.617755|53.175220
 s_0619e269c5|Harlingen|Netherlands|5.412217|53.176500
 s_bfcb895555|Harlingen|Netherlands|5.425074|53.170480
 s_826aaec427|Harlingen Haven|Netherlands|5.411341|53.174873
+s_fe3fe7d929|Harwich International|Netherlands|1.256039|51.947224
 s_4d2b9f35fc|Heemskerk|Netherlands|4.686305|52.494790
 s_06a4e3aa78|Heemstede-Aerdenhout|Netherlands|4.606790|52.359463
 s_7bf8b180d8|Heerenveen|Netherlands|5.915950|52.960526
@@ -16193,6 +16196,7 @@ s_9f28582ba5|Karlsruhe Central Station (FlixTrain)|Europe|8.401294|48.993280
 s_216a56f07c|Kassel-Wilhelmshöhe (FlixTrain)|Europe|9.446922|51.312748
 s_49c2a11442|Leipzig Central Station (FlixTrain)|Europe|12.382064|51.345474
 s_2ed9b1ecea|Magdeburg Central Station (FlixTrain)|Europe|11.626816|52.130657
+s_caaf5c6c4a|Manchester Airport|United Kingdom|-2.272523|53.365920
 s_635970f0b2|Międzyrzecz|Poland|15.592787|52.444607
 s_9511d5a9ed|Münster (Westf) Central Station (FlixTrain)|Europe|7.634739|51.956585
 s_5552b8a74f|Offenburg (FlixTrain)|Europe|7.946720|48.476650
@@ -23878,3 +23882,3318 @@ s_158520b3e7|Zanzabornín|Spain|-5.825312|43.568928
 s_c5f1de9eb5|Zarzaquemada|Spain|-3.748263|40.340850
 s_097a38addd|Zorrotza|Spain|-2.972119|43.277805
 s_efe31dc93b|Zurita|Spain|-3.991050|43.347670
+s_13aa68364d|Aberdare|United Kingdom|-3.443083|51.715058
+s_0a07dca305|Aberdour|United Kingdom|-3.300560|56.054592
+s_6e239df638|Aberdovey|United Kingdom|-4.057067|52.543957
+s_e6d9904e59|Aber|United Kingdom|-3.229828|51.574966
+s_4d1e09df1c|Abergele & Pensarn|United Kingdom|-3.582622|53.294573
+s_3613a74e22|Abercynon|United Kingdom|-3.328570|51.643450
+s_70d45aca0c|Aberdeen|United Kingdom|-2.098685|57.143704
+s_3bfddf7e62|Abererch|United Kingdom|-4.374175|52.898583
+s_a5350f3978|Abergavenny|United Kingdom|-3.009647|51.816690
+s_8de7a69eac|Aberystwyth|United Kingdom|-4.081894|52.414045
+s_dfc6fa5867|Abbey Wood (London)|United Kingdom|0.121394|51.491062
+s_517d453c65|Acton Bridge|United Kingdom|-2.603127|53.266507
+s_80b4d6721e|Achanalt|United Kingdom|-4.913851|57.609596
+s_484247f1ec|Achnashellach|United Kingdom|-5.333055|57.482074
+s_c458861498|Auchinleck|United Kingdom|-4.295349|55.470273
+s_8cf4d0c0e0|Achnasheen|United Kingdom|-5.072332|57.579290
+s_3f1cf6f66a|Acklington|United Kingdom|-1.651835|55.307098
+s_f338c0ba0a|Acle|United Kingdom|1.543915|52.634682
+s_bc400b84c5|Acocks Green|United Kingdom|-1.818975|52.449323
+s_a35b432eb8|Accrington|United Kingdom|-2.369548|53.752971
+s_84382a2e5c|Acton Central|United Kingdom|-0.262971|51.508716
+s_248cb7dad6|Acton Main Line|United Kingdom|-0.266756|51.517180
+s_340296640a|Adderley Park|United Kingdom|-1.855944|52.483086
+s_b4dbdc8de1|Addiewell|United Kingdom|-3.606526|55.843409
+s_8a34a174c1|Adisham|United Kingdom|1.199089|51.241202
+s_ac23b137dc|Adlington (Cheshire)|United Kingdom|-2.133562|53.319554
+s_2b44a7acdb|Addlestone|United Kingdom|-0.484457|51.373046
+s_a1eebe8bb3|Adlington (Lancs)|United Kingdom|-2.603071|53.613244
+s_2838fda049|Adwick|United Kingdom|-1.180356|53.572321
+s_a66ededcf4|Aughton Park|United Kingdom|-2.895221|53.554247
+s_30a8820646|Aigburth|United Kingdom|-2.927155|53.364565
+s_5bbd6b203d|Ainsdale|United Kingdom|-3.042652|53.602032
+s_91cacd42fa|Aintree|United Kingdom|-2.956280|53.473910
+s_f1cd8e8fed|Airbles|United Kingdom|-3.994192|55.782833
+s_13463dbcec|Airdrie|United Kingdom|-3.982912|55.863979
+s_05ce82e8ed|Albany Park|United Kingdom|0.125737|51.435453
+s_be135ae349|Albrighton|United Kingdom|-2.268900|52.637942
+s_5554deaf79|Alderley Edge|United Kingdom|-2.236799|53.303780
+s_42f2fded65|Aldermaston|United Kingdom|-1.137424|51.401962
+s_681992519d|Aldershot|United Kingdom|-0.759860|51.246418
+s_08952901c8|Aldrington|United Kingdom|-0.183821|50.836384
+s_f849fb54b2|Liverpool South Parkway|United Kingdom|-2.889143|53.357744
+s_fadd2b1097|Alexandra Palace|United Kingdom|-0.120235|51.597924
+s_927f1abef0|Alfreton|United Kingdom|-1.369696|53.100432
+s_0beb88aed7|Allens West|United Kingdom|-1.361117|54.524623
+s_34df4155fe|Alloa|United Kingdom|-3.790056|56.117789
+s_c8bb154668|Alness|United Kingdom|-4.249716|57.694394
+s_a500fee7f0|Alnmouth|United Kingdom|-1.636638|55.392778
+s_ec4de65dee|Alresford (Essex)|United Kingdom|0.997437|51.854001
+s_b8344d155e|Alsager|United Kingdom|-2.299058|53.093003
+s_053a04ba7a|Aylesham|United Kingdom|1.209453|51.227254
+s_391326ec95|Althorne|United Kingdom|0.752484|51.647870
+s_2a6b65c23b|Altnabreac|United Kingdom|-3.706280|58.388148
+s_a58adc9466|Alton|United Kingdom|-0.966913|51.151969
+s_a942d90aaa|Althorpe|United Kingdom|-0.733182|53.585501
+s_08679a2d78|Altrincham|United Kingdom|-2.346889|53.387717
+s_ed7ce6c7c5|Alvechurch|United Kingdom|-1.967660|52.346071
+s_a5e287f09a|Alexandria|United Kingdom|-4.577484|55.985083
+s_7920a1db94|Alexandra Parade|United Kingdom|-4.210648|55.863171
+s_e9445e3167|Ambergate|United Kingdom|-1.480697|53.060516
+s_3453c11158|Amersham|United Kingdom|-0.607596|51.674206
+s_d46aab86c0|Amberley|United Kingdom|-0.541992|50.896680
+s_f8768192cc|Ammanford|United Kingdom|-3.996735|51.795975
+s_3021225475|Ancaster|United Kingdom|-0.535624|52.987687
+s_a2e338a22a|Andover|United Kingdom|-1.492233|51.211547
+s_a10e07c5db|Anderston|United Kingdom|-4.270979|55.859897
+s_55ee187e58|Anerley|United Kingdom|-0.065886|51.412153
+s_6adc573ed2|Angmering|United Kingdom|-0.489394|50.816575
+s_472fbd7dd6|Annan|United Kingdom|-3.262580|54.983835
+s_450a626980|Ansdell & Fairhaven|United Kingdom|-2.993034|53.741462
+s_2d7865fb06|Anniesland|United Kingdom|-4.321957|55.889350
+s_793b887fcb|Appleby|United Kingdom|-2.486692|54.580346
+s_e436ea928a|Appledore (Kent)|United Kingdom|0.816342|51.033237
+s_69355a26a5|Apperley Bridge|United Kingdom|-1.705828|53.841749
+s_9623a2caab|Appley Bridge|United Kingdom|-2.719252|53.578671
+s_4dc60ece23|Appleford|United Kingdom|-1.242141|51.639641
+s_0f3c597624|Apsley|United Kingdom|-0.462935|51.732522
+s_16e74c563b|Arbroath|United Kingdom|-2.588931|56.559574
+s_682ca15a72|Arrochar & Tarbet|United Kingdom|-4.722770|56.203971
+s_45c7f92f7a|Ardgay|United Kingdom|-4.362089|57.881452
+s_8d6505f094|Ardlui|United Kingdom|-4.721657|56.301967
+s_e047b5e23e|Ardrossan Harbour|United Kingdom|-4.821110|55.639872
+s_aa2d0b8873|Ardrossan South Beach|United Kingdom|-4.801211|55.641416
+s_86be26c7d0|Ardrossan Town|United Kingdom|-4.812675|55.639706
+s_e2784b4bf8|Ardwick|United Kingdom|-2.214322|53.471550
+s_eddfe3a2bb|Argyle Street|United Kingdom|-4.250694|55.857304
+s_9dd1f191f7|Arisaig|United Kingdom|-5.839078|56.912546
+s_f754dcb20f|Arlesey|United Kingdom|-0.266320|52.026031
+s_7bbf0d1fe2|Armadale (W Lothian)|United Kingdom|-3.695413|55.885710
+s_b00ac72c5d|Armathwaite|United Kingdom|-2.772071|54.809465
+s_3f44276bc7|Arnside|United Kingdom|-2.828241|54.202729
+s_4aabc1d4c9|Arram|United Kingdom|-0.426570|53.884344
+s_c9a292cd41|Arundel|United Kingdom|-0.546174|50.848215
+s_7365acdf45|Ascot|United Kingdom|-0.675833|51.406244
+s_7b813ea519|Ascott-under-Wychwood|United Kingdom|-1.564053|51.867341
+s_ca670cd8a7|Ashford (Surrey)|United Kingdom|-0.468071|51.436507
+s_481ab5eb31|Ashfield|United Kingdom|-4.249214|55.888922
+s_02897c52cc|Ashburys|United Kingdom|-2.194436|53.471638
+s_ec4039e8f1|Ashchurch for Tewkesbury|United Kingdom|-2.108760|51.998904
+s_966141932d|Ashtead|United Kingdom|-0.307572|51.317874
+s_e8c81fef33|Ashington|United Kingdom|-1.572780|55.182240
+s_4fd2e9d169|Ash|United Kingdom|-0.712805|51.249597
+s_d16d9c8087|Ashley|United Kingdom|-2.341460|53.355724
+s_2deca00a1e|Ashton-under-Lyne|United Kingdom|-2.094312|53.491273
+s_59b7d49b03|Ashurst (Kent)|United Kingdom|0.152652|51.128663
+s_ad35fac5c1|Ash Vale|United Kingdom|-0.721649|51.272247
+s_b38278e51f|Ashwell & Morden|United Kingdom|-0.109789|52.030772
+s_6bdc1d118b|Ashley Down|United Kingdom|-2.576700|51.478750
+s_b83e8b6c26|Askam|United Kingdom|-3.204511|54.188930
+s_88093e16b3|Aslockton|United Kingdom|-0.898098|52.951550
+s_89b99001c7|Aspley Guise|United Kingdom|-0.632334|52.021237
+s_1f9d258a51|Aspatria|United Kingdom|-3.331874|54.758956
+s_3a396a0730|Aston|United Kingdom|-1.871934|52.504231
+s_1a98505f09|Attadale|United Kingdom|-5.455577|57.395037
+s_41759332e1|Atherton|United Kingdom|-2.478972|53.529144
+s_0860f50828|Atherstone|United Kingdom|-1.552811|52.578971
+s_e9fff03c2a|Attenborough|United Kingdom|-1.231415|52.906213
+s_fd6d233f1c|Attleborough|United Kingdom|1.022348|52.514548
+s_245e3927b2|Audley End|United Kingdom|0.207306|52.004440
+s_01625f7206|Aviemore|United Kingdom|-3.828867|57.188512
+s_67efca2d78|Avoncliff|United Kingdom|-2.281325|51.339651
+s_b0468b06b8|Avonmouth|United Kingdom|-2.699466|51.500362
+s_b06291e895|Axminster|United Kingdom|-3.004723|50.779271
+s_3876b1b20a|Aylesford|United Kingdom|0.466171|51.301318
+s_cc09b547e9|Aylesbury|United Kingdom|-0.815096|51.813891
+s_642ebbd7c9|Aylesbury Vale Parkway|United Kingdom|-0.860182|51.831159
+s_1f12ed4699|Ayr|United Kingdom|-4.625876|55.458142
+s_272905da55|Bache|United Kingdom|-2.891670|53.208786
+s_da962e64c0|Burnage|United Kingdom|-2.215678|53.421167
+s_a1e473d306|Bagshot|United Kingdom|-0.688662|51.364368
+s_012c8e5244|Baildon|United Kingdom|-1.753636|53.850224
+s_fe46ce2072|Balcombe|United Kingdom|-0.136934|51.055522
+s_107749fd3f|Baldock|United Kingdom|-0.187564|51.992871
+s_1f629eaffb|Balham|United Kingdom|-0.152424|51.443225
+s_30f2158e24|Baillieston|United Kingdom|-4.113698|55.844501
+s_410425e52c|Balloch|United Kingdom|-4.583485|56.002934
+s_9caaf537a5|Balmossie|United Kingdom|-2.838956|56.474566
+s_e32d3b4564|Bamford|United Kingdom|-1.689082|53.339000
+s_a8ecfbf79f|Banavie|United Kingdom|-5.095426|56.843308
+s_ded54dadef|Bangor (Gwynedd)|United Kingdom|-4.135880|53.222283
+s_b64a711f24|Banstead|United Kingdom|-0.213159|51.329349
+s_b9ba3c506f|Barassie|United Kingdom|-4.651138|55.561059
+s_9e6ee3db04|Bare Lane|United Kingdom|-2.835330|54.074541
+s_749cf1b779|Bargoed|United Kingdom|-3.229680|51.692309
+s_ff5031d5c6|Barking|United Kingdom|0.080903|51.539495
+s_ee7a5130cb|Barking Riverside|United Kingdom|0.114764|51.519108
+s_5aae194952|Barming|United Kingdom|0.478958|51.284895
+s_09c7660aaf|Barnes|United Kingdom|-0.242164|51.467086
+s_459c410c59|Barrow-in-Furness|United Kingdom|-3.226120|54.119000
+s_a58d714753|Barrow upon Soar|United Kingdom|-1.144843|52.749336
+s_6d63c1c359|Barry|United Kingdom|-3.284984|51.396783
+s_f9114f8b4c|Barry Docks|United Kingdom|-3.260703|51.402442
+s_103d25ff67|Barry Island|United Kingdom|-3.273363|51.392413
+s_18983fa31f|Barrow Haven|United Kingdom|-0.392955|53.697421
+s_2d4098da07|Basildon|United Kingdom|0.456789|51.568106
+s_83cdd9213b|Bat & Ball|United Kingdom|0.194228|51.289761
+s_8758a2cbad|Bath Spa|United Kingdom|-2.357018|51.377686
+s_769c77ee20|Batley|United Kingdom|-1.622952|53.709941
+s_56b617c489|Battersea Park|United Kingdom|-0.147533|51.476960
+s_e17275c30e|Battle|United Kingdom|0.494703|50.912916
+s_bc8c5fb21a|Bayford|United Kingdom|-0.095610|51.757716
+s_183caf6a4c|Birchgrove|United Kingdom|-3.201853|51.521556
+s_3bdc22bdde|Beckenham Hill|United Kingdom|-0.015951|51.424583
+s_6bb8c4dea8|Beckenham Junction|United Kingdom|-0.025813|51.411035
+s_69dedd753b|Blackwater|United Kingdom|-0.776741|51.331582
+s_a4bf81e298|Buckley|United Kingdom|-3.055926|53.163036
+s_8c33593676|Birchington-on-Sea|United Kingdom|1.301409|51.377493
+s_3e65a1d4bc|Beaconsfield|United Kingdom|-0.643822|51.611291
+s_91057bcf8d|Bicester North|United Kingdom|-1.150383|51.903483
+s_da2db1814d|Bicester Village|United Kingdom|-1.148764|51.893023
+s_990608ccdd|Bricket Wood|United Kingdom|-0.359115|51.705428
+s_3dc8420f14|Bedhampton|United Kingdom|-0.995828|50.853957
+s_e6e235df6b|Bedlington|United Kingdom|-1.568670|55.140510
+s_7d226dd7be|Bedminster|United Kingdom|-2.594149|51.440088
+s_d408cead55|Bidston|United Kingdom|-3.078561|53.409137
+s_a46df40b77|Bearley|United Kingdom|-1.750255|52.244410
+s_286f91caba|Beasdale|United Kingdom|-5.763801|56.899554
+s_c1ffa22a96|Beauly|United Kingdom|-4.469866|57.478283
+s_a564cbe8bc|Bebington|United Kingdom|-3.003635|53.357654
+s_80fc9d5c44|Beccles|United Kingdom|1.569494|52.458523
+s_f5708c5727|Bedford|United Kingdom|-0.479442|52.136187
+s_76b4393b16|Bedworth|United Kingdom|-1.467392|52.479297
+s_9671127a14|Bedwyn|United Kingdom|-1.598786|51.379640
+s_8694e5a48d|Bekesbourne|United Kingdom|1.136708|51.261358
+s_7a7ea41317|Belmont|United Kingdom|-0.198855|51.343815
+s_89cfb072fd|Bellingham|United Kingdom|-0.019331|51.432913
+s_e701ed9c33|Belper|United Kingdom|-1.482510|53.023758
+s_c7a7869478|Belvedere|United Kingdom|0.152286|51.492118
+s_25f909fc42|Bempton|United Kingdom|-0.180457|54.127659
+s_d78bed6699|Benfleet|United Kingdom|0.561713|51.543945
+s_a8a947ca40|Bere Alston|United Kingdom|-4.200354|50.485594
+s_0369f849e9|Bere Ferrers|United Kingdom|-4.181434|50.451277
+s_fdc02c6f9f|Berkhamsted|United Kingdom|-0.562013|51.763134
+s_afe1287c61|Bermuda Park|United Kingdom|-1.472178|52.501434
+s_3288763541|Berry Brow|United Kingdom|-1.793432|53.621041
+s_f16427c9e4|Berwick (Sussex)|United Kingdom|0.166018|50.840378
+s_4d6c2e6b1d|Bescar Lane|United Kingdom|-2.914611|53.623852
+s_59e46b6951|Bedford St Johns|United Kingdom|-0.467501|52.129478
+s_a95e2411c4|Beeston|United Kingdom|-1.207658|52.920755
+s_825154bb6c|Betws-y-Coed|United Kingdom|-3.800861|53.092066
+s_5891c6fecb|Beaulieu Park|United Kingdom|0.518336|51.758057
+s_b61b79b5a1|Beverley|United Kingdom|-0.422980|53.842274
+s_40c0991e0d|Bexhill|United Kingdom|0.477017|50.841042
+s_fbd425fdd0|Bexley|United Kingdom|0.147903|51.440219
+s_2c941f2993|Baglan|United Kingdom|-3.811136|51.615541
+s_53c2caabbb|Bridge of Allan|United Kingdom|-3.957229|56.156635
+s_54aa6a21b3|Barnt Green|United Kingdom|-1.992466|52.361088
+s_c47306eb47|Birmingham International|United Kingdom|-1.725857|52.450807
+s_0dcbe375cf|Jewellery Quarter|United Kingdom|-1.913213|52.489435
+s_78a4877830|Birmingham Moor Street|United Kingdom|-1.892473|52.479079
+s_74eed73176|Birmingham New Street|United Kingdom|-1.900205|52.477818
+s_c78f5798e4|Birmingham Snow Hill|United Kingdom|-1.899088|52.483355
+s_f278af5cc8|Bush Hill Park|United Kingdom|-0.069221|51.641519
+s_a14b5a43ae|Bickley|United Kingdom|0.045241|51.400104
+s_cf592be7fa|Biggleswade|United Kingdom|-0.261187|52.084680
+s_f3ed89ea00|Bilbrook|United Kingdom|-2.186088|52.623718
+s_8857b78551|Billericay|United Kingdom|0.418630|51.628884
+s_e15187ce35|Billingshurst|United Kingdom|-0.450302|51.015204
+s_a140597fac|Bingham|United Kingdom|-0.951543|52.954191
+s_8aa1189863|Birchwood|United Kingdom|-2.525308|53.412718
+s_c09c10a6f4|Birkbeck|United Kingdom|-0.055739|51.403892
+s_3adc8ef775|Bishopton|United Kingdom|-4.500486|55.902264
+s_10ed9ac69d|Burntisland|United Kingdom|-3.233198|56.057081
+s_a1e99a399e|Bitterne|United Kingdom|-1.376999|50.918221
+s_b8bcb600f0|Birkdale|United Kingdom|-3.014450|53.634050
+s_61ed66528d|Brockholes|United Kingdom|-1.769691|53.596972
+s_cb86574701|Bucknell|United Kingdom|-2.947378|52.357379
+s_2addcfef3c|Brockenhurst|United Kingdom|-1.573531|50.816841
+s_2208cb9794|Berkswell|United Kingdom|-1.642840|52.395881
+s_601cbb04f4|Blaenau Ffestiniog|United Kingdom|-3.938595|52.994548
+s_f3663ac93a|Blairhill|United Kingdom|-4.043290|55.866451
+s_8f7f88e221|Blakedown|United Kingdom|-2.176865|52.406401
+s_99fde4bb41|Blantyre|United Kingdom|-4.086971|55.797326
+s_7b0d4a78a6|Blair Atholl|United Kingdom|-3.850228|56.765546
+s_6088726c79|Blaydon|United Kingdom|-1.712581|54.965789
+s_d20909013c|Blackhorse Road|United Kingdom|-0.041236|51.586605
+s_3bb5eb62b1|Blackpool Pleasure Beach|United Kingdom|-3.053876|53.787952
+s_7a2f480620|Blackpool North|United Kingdom|-3.049275|53.821915
+s_6a8775a2e8|Blackpool South|United Kingdom|-3.048938|53.798701
+s_f02413a208|Bleasby|United Kingdom|-0.943687|53.041365
+s_44b954bde0|London Blackfriars|United Kingdom|-0.103332|51.511810
+s_3c31246062|Bellgrove|United Kingdom|-4.224374|55.856704
+s_3cb954a855|Balgray|United Kingdom|-4.381326|55.787299
+s_428b26709e|Beaulieu Road|United Kingdom|-1.504749|50.855049
+s_7d72d89dcb|Blackburn|United Kingdom|-2.479122|53.746516
+s_930e360b84|Blackheath|United Kingdom|0.008872|51.465796
+s_58dfc51c87|Blackridge|United Kingdom|-3.750797|55.884251
+s_381319db07|Blake Street|United Kingdom|-1.844914|52.604885
+s_3cca23f1cc|Belle Vue|United Kingdom|-2.180507|53.462375
+s_fadfb2d4d8|Blundellsands & Crosby|United Kingdom|-3.039860|53.487683
+s_8f9db98ddb|Billingham|United Kingdom|-1.279720|54.605606
+s_df7ae9671b|Bloxwich North|United Kingdom|-2.017684|52.625436
+s_fe1368eea7|Bloxwich|United Kingdom|-2.011478|52.618200
+s_bb57ea3dd6|Blackrod|United Kingdom|-2.569524|53.591522
+s_c6d5480258|Bellshill|United Kingdom|-4.024499|55.817063
+s_856564ab97|Bletchley|United Kingdom|-0.736320|51.995334
+s_2d0bf33b1c|Bolton-Upon-Dearne|United Kingdom|-1.311546|53.518947
+s_88a511a827|Beltring|United Kingdom|0.403496|51.204709
+s_fbec1d040f|Blythe Bridge|United Kingdom|-2.066961|52.968142
+s_9e765f0481|Bamber Bridge|United Kingdom|-2.660775|53.726867
+s_48aa873369|Bramhall|United Kingdom|-2.163593|53.360613
+s_f6f4a228ac|Bramley (Hants)|United Kingdom|-1.061003|51.330293
+s_6eafee4156|Banbury|United Kingdom|-1.328133|52.060308
+s_0e4bd97fb3|Brandon|United Kingdom|0.624732|52.454007
+s_326c5a363d|Bingley|United Kingdom|-1.837322|53.848614
+s_cc12534c73|Burnham (Berks)|United Kingdom|-0.646374|51.523506
+s_aecc05822c|Barnhill|United Kingdom|-4.223005|55.877490
+s_e881b6e505|Bank Hall|United Kingdom|-2.987511|53.437493
+s_e6107b4a95|Ben Rhydding|United Kingdom|-1.797430|53.925714
+s_9822138db8|Barnes Bridge|United Kingdom|-0.252630|51.472009
+s_ef0174ae07|Burneside (Cumbria)|United Kingdom|-2.766677|54.354980
+s_ed8bb11ae4|Barnsley|United Kingdom|-1.477165|53.554301
+s_d15feb3cf6|Barnetby|United Kingdom|-0.409680|53.575121
+s_332d068f10|Bentley (Hants)|United Kingdom|-0.868127|51.181233
+s_92440cbd42|Brentford|United Kingdom|-0.309651|51.487547
+s_5090a13863|Bentham|United Kingdom|-2.510676|54.115517
+s_5268704471|Brunswick|United Kingdom|-2.976077|53.383240
+s_859f3344aa|Bodmin Parkway|United Kingdom|-4.662928|50.445863
+s_111fccfbd3|Bodorgan|United Kingdom|-4.418003|53.204302
+s_6266ba9edc|Bognor Regis|United Kingdom|-0.676178|50.786559
+s_648ba71869|Bogston|United Kingdom|-4.711401|55.937042
+s_de16cf81e0|Bolton|United Kingdom|-2.425825|53.574143
+s_44a063c931|Bournemouth|United Kingdom|-1.864503|50.727273
+s_6f5dabd1cd|Bond Street (Elizabeth line)|United Kingdom|-0.150000|51.514000
+s_a409551ae1|Bookham|United Kingdom|-0.384021|51.288739
+s_9118d14242|Bridge of Orchy|United Kingdom|-4.762993|56.515867
+s_212e7f1cbb|Bootle (Cumbria)|United Kingdom|-3.393862|54.291302
+s_29103b2b64|Bootle New Strand|United Kingdom|-2.994747|53.453389
+s_9ac9c52450|Bootle Oriel Road|United Kingdom|-2.995733|53.446621
+s_af16db5796|Bourne End|United Kingdom|-0.710473|51.577118
+s_241fb65321|Borth|United Kingdom|-4.050176|52.491027
+s_382500eefc|Borough Green & Wrotham|United Kingdom|0.306245|51.293219
+s_f2bc8697b8|Bosham|United Kingdom|-0.847431|50.842748
+s_362e1e8709|Boston|United Kingdom|-0.031003|52.978090
+s_01bb4130ce|Bottesford|United Kingdom|-0.794843|52.944615
+s_f4534704b5|Botley|United Kingdom|-1.259236|50.916454
+s_eefecc2d9d|Bournville|United Kingdom|-1.926424|52.426963
+s_17d8cbc269|Bow Brickhill|United Kingdom|-0.696078|52.004301
+s_6d51eabc89|Bowes Park|United Kingdom|-0.120582|51.607012
+s_5340c0f43b|Bowling|United Kingdom|-4.493842|55.931079
+s_917482d7d1|Bow Street|United Kingdom|-4.030360|52.439914
+s_91a6aef11f|Box Hill & Westhumble|United Kingdom|-0.328490|51.254012
+s_b36501d7c7|Bracknell|United Kingdom|-0.751704|51.413092
+s_c70ae24dc6|Bradford Forster Square|United Kingdom|-1.752962|53.796924
+s_45744a107a|Bradford Interchange|United Kingdom|-1.749596|53.791075
+s_25637b83e8|Braintree Freeport|United Kingdom|0.568435|51.869416
+s_7b27b73b4f|Braintree|United Kingdom|0.556687|51.875392
+s_79c678ab10|Brampton (Suffolk)|United Kingdom|1.543811|52.395435
+s_3b2876092c|Branksome|United Kingdom|-1.919758|50.726965
+s_86e0189a33|Broadbottom|United Kingdom|-2.016521|53.440974
+s_56e108da4f|Brondesbury|United Kingdom|-0.202309|51.545166
+s_5c0873b26a|Brondesbury Park|United Kingdom|-0.210128|51.540699
+s_25cd6f7c93|Bradford-on-Avon|United Kingdom|-2.252327|51.344914
+s_abbaa49116|Bridgwater|United Kingdom|-2.990405|51.127856
+s_a0c25c3099|Brading|United Kingdom|-1.138722|50.678372
+s_3991d2d87a|Bridlington|United Kingdom|-0.198720|54.084131
+s_a82537f706|Bardon Mill|United Kingdom|-2.346504|54.974494
+s_be5d6cde61|Bordesley|United Kingdom|-1.877769|52.471873
+s_853ea4216e|Bredbury|United Kingdom|-2.110488|53.423153
+s_1cc4f71205|Breich|United Kingdom|-3.668125|55.827312
+s_49e08799f4|Brent Cross West|United Kingdom|-0.225488|51.568429
+s_c470909019|Broughty Ferry|United Kingdom|-2.873152|56.467160
+s_2abb494104|Broomfleet|United Kingdom|-0.671828|53.740208
+s_76370e5617|Bargeddie|United Kingdom|-4.073807|55.851291
+s_a78680a632|Bridgend|United Kingdom|-3.575276|51.506974
+s_b1fe1f45ba|Brigg|United Kingdom|-0.486125|53.549145
+s_967b27322b|London Road (Brighton)|United Kingdom|-0.136502|50.836663
+s_5859fa4a94|Brighton|United Kingdom|-0.141280|50.829005
+s_cb7b1f2728|Barrhead|United Kingdom|-4.397283|55.803753
+s_28959bbac6|Barnham|United Kingdom|-0.639680|50.830907
+s_a0cd005a0d|Brighouse|United Kingdom|-1.779439|53.698197
+s_418933faf0|Bridgeton|United Kingdom|-4.226056|55.848963
+s_a53dc3323b|Brierfield|United Kingdom|-2.236490|53.823980
+s_02859edd17|Brimsdown|United Kingdom|-0.030817|51.655583
+s_401db6205f|Briton Ferry|United Kingdom|-3.819252|51.637896
+s_67fb145627|Brithdir|United Kingdom|-3.228720|51.710302
+s_dd8adaf9af|Brixton|United Kingdom|-0.114183|51.463299
+s_bc2f48e53a|Brookmans Park|United Kingdom|-0.204549|51.721062
+s_95384e16ae|Conway Park|United Kingdom|-3.022671|53.393358
+s_ccbeb49521|Birkenhead Central|United Kingdom|-3.020821|53.388313
+s_fdbb83cfb7|Birkenhead North|United Kingdom|-3.057533|53.404435
+s_fc70113a71|Birkenhead Park|United Kingdom|-3.039101|53.397405
+s_d68e6e1e7b|Brookwood|United Kingdom|-0.635748|51.303758
+s_4a2deb555f|Berrylands|United Kingdom|-0.280714|51.399045
+s_576f1b8189|Burley Park|United Kingdom|-1.577768|53.812030
+s_d0ec869968|Bromborough|United Kingdom|-2.986895|53.321846
+s_b2373dd74d|Bromborough Rake|United Kingdom|-2.989469|53.329906
+s_fd324a7212|Bromley Cross|United Kingdom|-2.410899|53.614041
+s_16d7c41bde|Bramley (West Yorks)|United Kingdom|-1.637206|53.805349
+s_cc5c640517|Barmouth|United Kingdom|-4.056596|52.722891
+s_f43eb78910|Brampton (Cumbria)|United Kingdom|-2.702947|54.932390
+s_3f492b5cca|Bromsgrove|United Kingdom|-2.049779|52.320604
+s_fa31162c0b|Branchton|United Kingdom|-4.803548|55.940596
+s_5caebedea0|Brinnington|United Kingdom|-2.135120|53.432116
+s_93a76844c6|Barnehurst|United Kingdom|0.159646|51.464959
+s_1b416e6b22|Burnham-on-Crouch|United Kingdom|0.814028|51.633658
+s_a06227b849|Barnstaple|United Kingdom|-4.063117|51.073970
+s_e8c9e21d17|Berney Arms|United Kingdom|1.630376|52.589787
+s_c8d330a182|Broad Green|United Kingdom|-2.893484|53.406503
+s_5cf5523ead|Brockley|United Kingdom|-0.037537|51.464649
+s_ab6f04c30e|Bromley North|United Kingdom|0.016993|51.408328
+s_592d3af041|Bromley South|United Kingdom|0.017344|51.399976
+s_59e9382f1e|Broome|United Kingdom|-2.885207|52.422772
+s_c046fd9339|Brora|United Kingdom|-3.852283|58.012950
+s_318f23500e|Brough|United Kingdom|-0.578724|53.726960
+s_f95361fab4|Broxbourne|United Kingdom|-0.011087|51.746910
+s_3a2552e017|Barrhill|United Kingdom|-4.781781|55.097005
+s_e80ec204a3|Barry Links|United Kingdom|-2.745442|56.493149
+s_1bb4d54a09|Burscough Bridge|United Kingdom|-2.840880|53.605257
+s_a0429f9391|Burscough Junction|United Kingdom|-2.840605|53.597519
+s_f9995aa39f|Burnside (Strathclyde)|United Kingdom|-4.202389|55.816926
+s_0dba6895af|Broadstairs|United Kingdom|1.433561|51.360675
+s_445a637d7a|Bristol Temple Meads|United Kingdom|-2.581315|51.449144
+s_e441ae8845|Bristol Parkway|United Kingdom|-2.542163|51.513801
+s_0b3f649377|Barton-on-Humber|United Kingdom|-0.443437|53.688919
+s_2eb5626cd7|Burton Joyce|United Kingdom|-1.040878|52.983442
+s_10281b7828|Brentwood|United Kingdom|0.299586|51.613605
+s_1c36d8ad4c|Bruce Grove|United Kingdom|-0.069867|51.593959
+s_eefeb99476|Brundall|United Kingdom|1.439299|52.619484
+s_6721a96efd|Brundall Gardens|United Kingdom|1.418416|52.623443
+s_85e4e20a3f|Brunstane|United Kingdom|-3.100986|55.942511
+s_31d5249122|Bruton|United Kingdom|-2.447073|51.111639
+s_9bba6492f4|Berwick-upon-Tweed|United Kingdom|-2.010973|55.774337
+s_66c89fb320|Bryn|United Kingdom|-2.647214|53.499867
+s_bd203a3566|Braystones|United Kingdom|-3.541826|54.439360
+s_51c7d842bf|Bishop Auckland|United Kingdom|-1.677715|54.657195
+s_74e996fc80|Bescot Stadium|United Kingdom|-1.991105|52.563093
+s_7e2f69c241|Bearsden|United Kingdom|-4.332020|55.917129
+s_81bcb488b4|Bishopbriggs|United Kingdom|-4.224915|55.903878
+s_bef4b89417|Bishops Stortford|United Kingdom|0.164894|51.866691
+s_e28f0e014c|Basingstoke|United Kingdom|-1.087264|51.268357
+s_e5c754ff04|Bishopstone|United Kingdom|0.082757|50.780144
+s_e57619117b|Bearsted|United Kingdom|0.577580|51.275821
+s_7efd9b0c80|Bury St Edmunds|United Kingdom|0.713307|52.253763
+s_c5f00ba770|Betchworth|United Kingdom|-0.266973|51.248189
+s_c6be969a47|Bathgate|United Kingdom|-3.636096|55.897152
+s_624c10f6e1|Bethnal Green|United Kingdom|-0.059568|51.523917
+s_d0ff37c515|Butlers Lane|United Kingdom|-1.838020|52.592470
+s_3a702d3814|Battlesbridge|United Kingdom|0.565286|51.624825
+s_25ee420a7b|Bentley (S Yorks)|United Kingdom|-1.150948|53.543936
+s_b3e7dca306|Battersby|United Kingdom|-1.092972|54.457680
+s_f3a2ab67b4|Buckenham|United Kingdom|1.470326|52.597738
+s_5c03a62211|Bugle|United Kingdom|-4.792100|50.400349
+s_be81f2d53c|Builth Road|United Kingdom|-3.427033|52.169322
+s_0f92565ce8|Bulwell|United Kingdom|-1.196230|52.999695
+s_c856cfa620|Bures|United Kingdom|0.769144|51.971162
+s_9e631ee198|Burgess Hill|United Kingdom|-0.127413|50.953656
+s_c1ec9f463b|Burley-in-Wharfedale|United Kingdom|-1.753372|53.908150
+s_1b0dbd0864|Burnley Barracks|United Kingdom|-2.258086|53.790878
+s_fc615390de|Burnley Central|United Kingdom|-2.244971|53.793512
+s_b5fc03a6d3|Burnley Manchester Road|United Kingdom|-2.248867|53.784966
+s_326fb6ac86|Bursledon|United Kingdom|-1.305032|50.883688
+s_cb69eef63c|Burton-on-Trent|United Kingdom|-1.642460|52.805815
+s_a3e2dbc14d|Busby|United Kingdom|-4.262201|55.780339
+s_23dc0683e1|Bushey|United Kingdom|-0.384749|51.645582
+s_9f168b52db|Butetown|United Kingdom|-3.170684|51.473040
+s_6dce5be65a|Buxton|United Kingdom|-1.912863|53.260721
+s_934f4b01d6|Bexleyheath|United Kingdom|0.133735|51.463500
+s_82b69d92e5|Buxted|United Kingdom|0.131439|50.990013
+s_06fde57ea3|Blyth Bebside|United Kingdom|-1.557110|55.124860
+s_833175b49d|Byfleet & New Haw|United Kingdom|-0.481390|51.349797
+s_59ac887176|Bynea|United Kingdom|-4.098881|51.672032
+s_9e527bf8af|Cadoxton|United Kingdom|-3.248895|51.412280
+s_4303974765|Caergwrle|United Kingdom|-3.032913|53.107863
+s_0b2509de4b|Calstock|United Kingdom|-4.208988|50.497797
+s_502dbbfbcd|Cambridge|United Kingdom|0.137457|52.194067
+s_d40d48d392|Cambridge North|United Kingdom|0.158479|52.224482
+s_9d999b2d31|Cambridge South|United Kingdom|0.131544|52.174231
+s_534b3121cd|Camelon|United Kingdom|-3.817605|56.006092
+s_ddbee4ded3|Cambridge Heath (London)|United Kingdom|-0.057279|51.531973
+s_bd9778b400|Canley|United Kingdom|-1.547575|52.399241
+s_17c3807041|London Cannon Street|United Kingdom|-0.090293|51.511382
+s_9bf86631eb|Canary Wharf (Elizabeth line)|United Kingdom|-0.015780|51.506100
+s_85016ae2b0|Carbis Bay|United Kingdom|-5.463263|50.197050
+s_52932f9ad2|Cardiff Bay|United Kingdom|-3.166403|51.467109
+s_b2d4577a6c|Cardiff Queen Street|United Kingdom|-3.170181|51.481962
+s_816330fb21|Carfin|United Kingdom|-3.956254|55.807339
+s_9f6a132b85|Cark|United Kingdom|-2.974064|54.177955
+s_c9119a9c23|Carlisle|United Kingdom|-2.933192|54.890652
+s_7d670e0087|Carmyle|United Kingdom|-4.158180|55.834337
+s_434d4d90a2|Carrbridge|United Kingdom|-3.828203|57.279501
+s_d8b7ee7a3b|Caersws|United Kingdom|-3.432498|52.516124
+s_a37f69a006|Castleford|United Kingdom|-1.354653|53.724077
+s_4239cb3320|Caterham|United Kingdom|-0.078307|51.282141
+s_e55f0c0f44|Catford Bridge|United Kingdom|-0.024791|51.444741
+s_8ab9ff674a|Catford|United Kingdom|-0.026317|51.444407
+s_62fa0232f2|Cathays|United Kingdom|-3.178683|51.488899
+s_15dad8e34f|Cattal|United Kingdom|-1.320535|53.997440
+s_fb4a991470|GWR TEST DESTINATION|United Kingdom|-6.612404|55.805997
+s_f80b66b6bf|GWR TEST ORIGIN|United Kingdom|-6.612404|55.805997
+s_a2949d6d01|Causeland|United Kingdom|-4.466448|50.405690
+s_6de8f46070|Castle Bar Park|United Kingdom|-0.331549|51.522931
+s_588dd8f77f|Colwyn Bay|United Kingdom|-3.725417|53.296359
+s_2ed3efd40d|Crowborough|United Kingdom|0.188013|51.046382
+s_a38b1c4b97|Cobham & Stoke d'Abernon|United Kingdom|-0.389346|51.318101
+s_6a9a8599f3|Camborne|United Kingdom|-5.297411|50.210436
+s_e6901ba777|Cranbrook|United Kingdom|-3.420415|50.750091
+s_84045d7005|Castle Cary|United Kingdom|-2.522794|51.099815
+s_920b361900|Cathcart|United Kingdom|-4.260536|55.817668
+s_b1543b7c52|Caldicot|United Kingdom|-2.760573|51.584790
+s_e834362423|Cardenden|United Kingdom|-3.261642|56.141255
+s_e962988c0e|Cardonald|United Kingdom|-4.340692|55.852568
+s_ca41100cf0|Cardross|United Kingdom|-4.653073|55.960379
+s_80ab7ba466|Cefn-y-Bedd|United Kingdom|-3.031053|53.098800
+s_be82f14528|Croftfoot|United Kingdom|-4.228325|55.818256
+s_c803cdcf39|Crossflatts|United Kingdom|-1.844886|53.858466
+s_4de1865a73|Crofton Park|United Kingdom|-0.036503|51.455189
+s_f802acf8e5|Chafford Hundred|United Kingdom|0.287447|51.485557
+s_98d9bd7017|Chapelton (Devon)|United Kingdom|-4.024722|51.016535
+s_fb8c60d0ac|Chartham|United Kingdom|1.018039|51.257266
+s_3aab78ecdb|Chassen Road|United Kingdom|-2.368233|53.446159
+s_cdd0523bfa|Chatham|United Kingdom|0.521151|51.380379
+s_672b573ba4|Charlbury|United Kingdom|-1.489694|51.872428
+s_a3f9a9ff21|Chichester|United Kingdom|-0.781749|50.832053
+s_4b16bac41c|Cheadle Hulme|United Kingdom|-2.188303|53.375929
+s_30446b6721|Cheddington|United Kingdom|-0.662152|51.857918
+s_c180c88e09|Chadwell Heath|United Kingdom|0.128958|51.568039
+s_b50b0f11a8|Cheam|United Kingdom|-0.214167|51.355479
+s_0d0ef22fef|Chapel-en-le-Frith|United Kingdom|-1.918762|53.312231
+s_a5ac346b48|Chelford|United Kingdom|-2.280577|53.270310
+s_2ec902de6b|Chepstow|United Kingdom|-2.671905|51.640179
+s_848f593307|Cheshunt|United Kingdom|-0.023960|51.702876
+s_cea8a8d469|Chetnole|United Kingdom|-2.572926|50.866363
+s_2eb1add518|Chesterfield|United Kingdom|-1.420116|53.238220
+s_a5d4b4eec4|CHARFIELD|United Kingdom|-2.400125|51.627932
+s_b223fc9cd0|Church Fenton|United Kingdom|-1.227589|53.826601
+s_31efae51c2|Chathill|United Kingdom|-1.706375|55.536733
+s_ea8e3c894e|Chingford|United Kingdom|0.009897|51.633087
+s_8e57bff093|Chippenham|United Kingdom|-2.115394|51.462488
+s_6f5ca94f5f|Chirk|United Kingdom|-3.065643|52.933087
+s_4b13ce749e|Chiswick|United Kingdom|-0.267835|51.481137
+s_508f68871d|Chalfont & Latimer|United Kingdom|-0.560526|51.668108
+s_e6a3d8ce70|Chalkwell|United Kingdom|0.670593|51.538719
+s_e84fd03750|Chelmsford|United Kingdom|0.468572|51.736373
+s_3f04275668|Chelsfield|United Kingdom|0.109070|51.356256
+s_914cbdeeca|Cheltenham Spa|United Kingdom|-2.099620|51.897397
+s_db997826e1|Chilworth|United Kingdom|-0.524824|51.215213
+s_1c5cbd7069|Chinley|United Kingdom|-1.943941|53.340290
+s_b7d76b8644|Cholsey|United Kingdom|-1.158023|51.570202
+s_ddbe1cec14|Buckshaw Parkway|United Kingdom|-2.660830|53.673341
+s_b936f4d135|Chorley|United Kingdom|-2.626841|53.652536
+s_2bc655f194|Church & Oswaldtwistle|United Kingdom|-2.391212|53.750521
+s_57ff0de880|Chapeltown|United Kingdom|-1.466275|53.462336
+s_32e24f6cb1|Chappel & Wakes Colne|United Kingdom|0.758501|51.925906
+s_d9f632e18d|Christchurch|United Kingdom|-1.784546|50.738214
+s_a28212fe8a|Charing Cross (Glasgow)|United Kingdom|-4.269820|55.864682
+s_99dcb664ec|Christs Hospital|United Kingdom|-0.363556|51.050686
+s_1369598249|Chorleywood|United Kingdom|-0.518320|51.654249
+s_d2a2c75aaf|London Charing Cross|United Kingdom|-0.124802|51.508027
+s_376a130075|Chipstead|United Kingdom|-0.169503|51.309277
+s_48289f6ee7|Chislehurst|United Kingdom|0.057418|51.405557
+s_2327d3995a|Chester Road|United Kingdom|-1.832479|52.535646
+s_1c07662803|Chessington North|United Kingdom|-0.300699|51.364041
+s_3dcb7ecbf5|Chessington South|United Kingdom|-0.308157|51.356550
+s_d4a097d137|Chester|United Kingdom|-2.879594|53.196695
+s_4d5a2d614f|Chestfield & Swalecliffe|United Kingdom|1.066931|51.360241
+s_8edfbda483|Chatelherault|United Kingdom|-4.004674|55.765219
+s_101ef82d12|Cherry Tree|United Kingdom|-2.518379|53.732870
+s_e751d603c6|Chertsey|United Kingdom|-0.509317|51.387069
+s_f79c6a5f33|Cilmeri|United Kingdom|-3.456541|52.150530
+s_1f117fa252|Corkerhill|United Kingdom|-4.334293|55.837501
+s_cfaf806303|Clacton-on-Sea|United Kingdom|1.154092|51.794003
+s_bfa61c70d4|Clandon|United Kingdom|-0.502766|51.264005
+s_ad3c13db4b|Clapton|United Kingdom|-0.057025|51.561644
+s_b5a30c5a28|Clarbeston Road|United Kingdom|-4.883548|51.851665
+s_ead7c36b40|Claverdon|United Kingdom|-1.696560|52.277090
+s_5fdd849a00|Hythe (Essex)|United Kingdom|0.927528|51.885640
+s_221a89285b|Colchester Town|United Kingdom|0.904763|51.886456
+s_fd1f8b2c87|Colchester|United Kingdom|0.892598|51.900714
+s_04a6ea21e5|Caledonian Road & Barnsbury|United Kingdom|-0.116729|51.543041
+s_6299fe57dd|Caldercruix|United Kingdom|-3.887711|55.887943
+s_bd014f5058|Cleland|United Kingdom|-3.910244|55.804648
+s_df3ec75e8a|Clifton Down|United Kingdom|-2.611741|51.464545
+s_865dfe213e|Collingham|United Kingdom|-0.750394|53.144086
+s_a696f47fcc|Clitheroe|United Kingdom|-2.394336|53.873466
+s_d4bd314106|Chilham|United Kingdom|0.975896|51.244611
+s_b36a91858b|Clock House|United Kingdom|-0.040657|51.408586
+s_abffa28ddd|Clapham High Street|United Kingdom|-0.132522|51.465481
+s_1b24ab2779|Clapham Junction|United Kingdom|-0.170279|51.464188
+s_4a1a09cfa4|Clapham (N Yorks)|United Kingdom|-2.410376|54.105386
+s_79f55e5f44|Clarkston|United Kingdom|-4.275644|55.789348
+s_2a6fa58478|Chester-le-Street|United Kingdom|-1.578015|54.854594
+s_7c2833b9b7|Cleethorpes|United Kingdom|-0.029221|53.561906
+s_f51c99719f|Clifton (Manchester)|United Kingdom|-2.314746|53.522490
+s_0cf0636c36|Colwall|United Kingdom|-2.356950|52.079868
+s_10d2c37ace|Clydebank|United Kingdom|-4.404414|55.900691
+s_04fb9720f5|Claygate|United Kingdom|-0.348248|51.361214
+s_5339a8a10f|Clunderwen|United Kingdom|-4.731842|51.840540
+s_3453850446|Cwmbach|United Kingdom|-3.413723|51.701927
+s_8a565d5437|Camberley|United Kingdom|-0.744272|51.336328
+s_bfc912d26b|Cumbernauld|United Kingdom|-3.980334|55.942026
+s_067a0b62b3|Cambuslang|United Kingdom|-4.173008|55.819606
+s_7ea992a791|Camden Road|United Kingdom|-0.138701|51.541791
+s_6b4d0f5b94|Cromer|United Kingdom|1.292825|52.930084
+s_5bd77527a9|Cameron Bridge|United Kingdom|-3.047291|56.190296
+s_eaf867f26a|Carmarthen|United Kingdom|-4.305961|51.853353
+s_65d454aaf1|Cannock|United Kingdom|-2.022147|52.686161
+s_9b47c7b199|Canada Water|United Kingdom|-0.049720|51.497990
+s_ac78e638d5|Canonbury|United Kingdom|-0.092191|51.548732
+s_8678a6b3cb|Carnoustie|United Kingdom|-2.706600|56.500563
+s_8a72e21794|Canterbury East|United Kingdom|1.075969|51.274268
+s_d2be7c6b43|Canterbury West|United Kingdom|1.075303|51.284269
+s_5041c34721|Cantley|United Kingdom|1.513412|52.578748
+s_ca4b470a06|Carntyne|United Kingdom|-4.178572|55.854873
+s_0a7ef037b4|Coatbridge Central|United Kingdom|-4.031897|55.862506
+s_1b9afb3442|Coatbridge Sunnyside|United Kingdom|-4.028287|55.866834
+s_1efffa7c15|Coatdyke|United Kingdom|-4.004984|55.864340
+s_1d90231422|Cooden Beach|United Kingdom|0.426859|50.833372
+s_7c941acf31|Codsall|United Kingdom|-2.201763|52.627288
+s_e011751472|Cogan|United Kingdom|-3.189090|51.445992
+s_fdcabac9df|Cooksbridge|United Kingdom|-0.009203|50.903756
+s_28ec6b33e7|Coleshill Parkway|United Kingdom|-1.708177|52.516526
+s_1382ecd9fc|Colne|United Kingdom|-2.181859|53.854743
+s_e619b0cb92|Coulsdon South|United Kingdom|-0.137887|51.315838
+s_1dfa24afed|Coulsdon Town|United Kingdom|-0.134464|51.322043
+s_851f91aacc|Combe (Oxon)|United Kingdom|-1.394073|51.832593
+s_54d24ea8c8|Commondale|United Kingdom|-0.975148|54.481274
+s_9020086fbc|Conisbrough|United Kingdom|-1.234331|53.489309
+s_3aa12f1b2d|Congleton|United Kingdom|-2.192580|53.157854
+s_80b2f7aea7|Connel Ferry|United Kingdom|-5.385441|56.452353
+s_9e9e8dbbf4|Conon Bridge|United Kingdom|-4.440405|57.561751
+s_160020b7c8|Cononley|United Kingdom|-2.012068|53.917570
+s_a3e4398f92|Conwy|United Kingdom|-3.830524|53.280102
+s_3fb19b5f1c|Cookham|United Kingdom|-0.722079|51.557463
+s_c4ffc33a4f|Coombe Junction Halt|United Kingdom|-4.481851|50.445920
+s_084cd53f71|Copplestone|United Kingdom|-3.751572|50.814467
+s_385d3af124|Corby|United Kingdom|-0.688335|52.488851
+s_7b7a3f24b7|Corpach|United Kingdom|-5.121956|56.842827
+s_ba3b79de78|Corrour|United Kingdom|-4.690600|56.760214
+s_712e24cd53|Coryton|United Kingdom|-3.231818|51.520436
+s_98ef46f29d|Coseley|United Kingdom|-2.085777|52.545082
+s_e6d68e51a6|Cosford|United Kingdom|-2.300275|52.644834
+s_faa5a8262a|Cosham|United Kingdom|-1.067329|50.841924
+s_1278010c37|Cottingley|United Kingdom|-1.587708|53.767817
+s_25193f020e|Coventry Arena|United Kingdom|-1.494125|52.447733
+s_9ca46581e3|Coventry|United Kingdom|-1.513460|52.400814
+s_d74f99336d|Cowden|United Kingdom|0.110033|51.155637
+s_e961cc7fde|Capenhurst|United Kingdom|-2.942285|53.260174
+s_d0fd7cb69f|Cradley Heath|United Kingdom|-2.090488|52.469654
+s_b7e4f1d1ed|Craven Arms|United Kingdom|-2.837422|52.442539
+s_0a9f3586bf|Crawley|United Kingdom|-0.186673|51.112214
+s_eb3357e385|Corbridge|United Kingdom|-2.018400|54.966261
+s_18ebca924c|Corkickle|United Kingdom|-3.582164|54.541679
+s_3cddc437a7|Cardiff Central|United Kingdom|-3.179302|51.476025
+s_9a4b80e57a|Crediton|United Kingdom|-3.646778|50.783303
+s_e26f97014c|Cressing|United Kingdom|0.577961|51.852337
+s_d7e20b32f1|Crewe|United Kingdom|-2.432969|53.089625
+s_70de725a36|Crayford|United Kingdom|0.178936|51.448280
+s_c16ceec8c8|Craigendoran|United Kingdom|-4.711244|55.994796
+s_3bc2d78cfe|Crews Hill|United Kingdom|-0.106887|51.684486
+s_1926af349d|Criccieth|United Kingdom|-4.237512|52.918410
+s_d730d7da9b|Cricklewood|United Kingdom|-0.212677|51.558453
+s_5a55935bee|Crewkerne|United Kingdom|-2.778496|50.873536
+s_c92ceee11e|Carluke|United Kingdom|-3.848925|55.731265
+s_437750c65b|Charlton|United Kingdom|0.031258|51.486813
+s_3c729b7a80|Cramlington|United Kingdom|-1.598595|55.087768
+s_df1e709802|Carnforth|United Kingdom|-2.771232|54.129678
+s_f6f4352e0a|Charing (Kent)|United Kingdom|0.790331|51.208099
+s_5139ffc6c6|Crianlarich|United Kingdom|-4.618434|56.390476
+s_72e90eb498|Crookston|United Kingdom|-4.364675|55.842313
+s_875d506644|Cromford|United Kingdom|-1.549162|53.112932
+s_218f17f1e5|Crosshill|United Kingdom|-4.256811|55.833285
+s_0f0b4444bc|Croston|United Kingdom|-2.777750|53.667560
+s_c521648b67|Crouch Hill|United Kingdom|-0.117149|51.571302
+s_0dabbc2c28|Crowle|United Kingdom|-0.817359|53.589733
+s_0e33176c82|Croy|United Kingdom|-4.035976|55.955677
+s_4b479c4153|Caerphilly|United Kingdom|-3.218482|51.571577
+s_9da6867906|Carpenders Park|United Kingdom|-0.385939|51.628351
+s_de2b22e9e4|Carshalton Beeches|United Kingdom|-0.169797|51.357411
+s_7183fae57e|Carshalton|United Kingdom|-0.166368|51.368454
+s_f41107ff45|Crosskeys|United Kingdom|-3.126170|51.620902
+s_5c3256eeb3|Crossmyloof|United Kingdom|-4.284317|55.833946
+s_c2a469725d|Cressington|United Kingdom|-2.912003|53.358749
+s_d9cf9c90f4|Carstairs|United Kingdom|-3.668473|55.691046
+s_b508d8144d|Carlton|United Kingdom|-1.078655|52.965087
+s_c974b482c2|Cartsdyke|United Kingdom|-4.731591|55.942213
+s_a8c69bc6f0|Crowhurst|United Kingdom|0.501337|50.888579
+s_64eef13261|Creswell (Derbys)|United Kingdom|-1.216395|53.264112
+s_4742d1c02a|Crowthorne|United Kingdom|-0.819273|51.366728
+s_2ecade3de9|Crystal Palace|United Kingdom|-0.072610|51.418109
+s_8dafcc8581|Imperial Wharf|United Kingdom|-0.182823|51.474949
+s_9ea603786b|Chandlers Ford|United Kingdom|-1.385170|50.983684
+s_088f6aa251|Cross Gates|United Kingdom|-1.451580|53.804914
+s_91ea0590a0|Castleton (Manchester)|United Kingdom|-2.178234|53.591847
+s_f381a9bf47|Church Stretton|United Kingdom|-2.803694|52.537421
+s_59b528ed61|City Thameslink|United Kingdom|-0.103590|51.513936
+s_7fc58e41d4|Collington|United Kingdom|0.457862|50.839289
+s_87851e095c|Castleton Moor|United Kingdom|-0.946648|54.467144
+s_b803e9cdca|Cottingham|United Kingdom|-0.406434|53.781649
+s_505bfbec36|Cuddington|United Kingdom|-2.599306|53.239919
+s_c02584182d|Cuffley|United Kingdom|-0.109783|51.708722
+s_85aef59348|Culham|United Kingdom|-1.236514|51.653793
+s_274d7ffb4b|Culrain|United Kingdom|-4.404271|57.919513
+s_0ea73c6246|Cupar|United Kingdom|-3.008756|56.316987
+s_466df75b9b|Curriehill|United Kingdom|-3.318751|55.900565
+s_bcc8aa9737|Custom House (Elizabeth line)|United Kingdom|0.025894|51.509639
+s_cece0ce1db|Cowdenbeath|United Kingdom|-3.343186|56.112092
+s_1fd292091f|Cwmbran|United Kingdom|-3.016203|51.656586
+s_8b1092d987|Cuxton|United Kingdom|0.461709|51.373927
+s_7212a104c1|Cynghordy|United Kingdom|-3.748211|52.051498
+s_7b887b221a|Daisy Hill|United Kingdom|-2.515861|53.539453
+s_46a2a328de|Dalgety Bay|United Kingdom|-3.367721|56.042095
+s_275e19e898|Dalmuir|United Kingdom|-4.426681|55.911929
+s_2531a86f64|Dalry|United Kingdom|-4.711080|55.706220
+s_f998c27889|Dalston Junction|United Kingdom|-0.075137|51.546116
+s_d733b883cd|Dalston Kingsland|United Kingdom|-0.075701|51.548148
+s_14c8adce94|Dalston (Cumbria)|United Kingdom|-2.988852|54.846176
+s_f359dd8629|Dalton|United Kingdom|-3.179003|54.154237
+s_0c0bda80c1|Dalwhinnie|United Kingdom|-4.246198|56.935170
+s_195a61bad0|Danby|United Kingdom|-0.910956|54.466153
+s_39c6117994|Danescourt|United Kingdom|-3.233917|51.500506
+s_10fd27101b|Danzey|United Kingdom|-1.820877|52.324813
+s_b524831352|Darnall|United Kingdom|-1.412567|53.384584
+s_f4d82d22b0|Darsham|United Kingdom|1.523470|52.272999
+s_e683a68b31|Dartford|United Kingdom|0.219248|51.447371
+s_55c82c59f6|Darwen|United Kingdom|-2.464940|53.698036
+s_65dfcc8839|Datchet|United Kingdom|-0.579422|51.483077
+s_804575bfcd|Davenport|United Kingdom|-2.152958|53.390900
+s_ea6879e4b8|Dawlish|United Kingdom|-3.464625|50.580820
+s_131fda567c|Dawlish Warren|United Kingdom|-3.443561|50.598711
+s_4254a0d8b2|Kelvindale|United Kingdom|-4.309573|55.893556
+s_88ef45df8d|Deal|United Kingdom|1.398847|51.223045
+s_4697a1a055|Dean|United Kingdom|-1.634867|51.042461
+s_d9cfeeefa1|Deganwy|United Kingdom|-3.833386|53.294747
+s_a5a3931b9f|Deighton|United Kingdom|-1.751896|53.668483
+s_039f20a85e|Delamere|United Kingdom|-2.666560|53.228775
+s_1d590e85fe|Denham|United Kingdom|-0.497437|51.578837
+s_1e66c299e1|Denham Golf Club|United Kingdom|-0.517787|51.580598
+s_f7106c2d31|Denmark Hill|United Kingdom|-0.089361|51.468203
+s_0bd3f7a4da|Dent|United Kingdom|-2.363599|54.282409
+s_a363a93a4e|Dorking Deepdene|United Kingdom|-0.324643|51.238804
+s_0b96484aaa|Deptford|United Kingdom|-0.026270|51.478848
+s_188a08aba3|Derby Road (Ipswich)|United Kingdom|1.182643|52.050555
+s_a8d447137b|Devonport|United Kingdom|-4.170710|50.378533
+s_4a60855b97|Dingle Road|United Kingdom|-3.180591|51.440054
+s_72677d825b|Dagenham Dock|United Kingdom|0.146103|51.526090
+s_a6b6f40e5e|Didcot Parkway|United Kingdom|-1.242893|51.610954
+s_e97305edf5|Digby & Sowton|United Kingdom|-3.473560|50.713989
+s_59f13b164c|Dilton Marsh|United Kingdom|-2.207915|51.248987
+s_6858311b75|Dinas Powys|United Kingdom|-3.218352|51.431664
+s_a618d8edb1|Dinas (Rhondda)|United Kingdom|-3.437541|51.617834
+s_889f0f55dd|Dingwall|United Kingdom|-4.422199|57.594235
+s_6f41768d46|Dinsdale|United Kingdom|-1.467065|54.514729
+s_d7650b22ef|Disley|United Kingdom|-2.042482|53.358183
+s_21a726d5c5|Diss|United Kingdom|1.123698|52.373658
+s_e7ac6ace20|Dalmally|United Kingdom|-4.983552|56.401189
+s_8df373df92|Dalmarnock|United Kingdom|-4.217709|55.842085
+s_d07b9a8ed6|Dalmeny|United Kingdom|-3.381620|55.986319
+s_4290dc3847|Dalreoch|United Kingdom|-4.577863|55.947415
+s_8c6b642e18|Darlington|United Kingdom|-1.547324|54.520448
+s_46042d5723|Dolwyddelan|United Kingdom|-3.885132|53.052012
+s_4d381dd325|Dumbarton Central|United Kingdom|-4.566921|55.946655
+s_adf0695af3|Dumbarton East|United Kingdom|-4.554137|55.942247
+s_4df5a4d707|Denby Dale|United Kingdom|-1.663210|53.572631
+s_e29a94fccf|Dunfermline Town|United Kingdom|-3.452529|56.068190
+s_f4d6b3c4f5|Dunfermline Queen Margaret|United Kingdom|-3.421468|56.080574
+s_ee90c8194a|Dunlop|United Kingdom|-4.532389|55.711880
+s_bd416e05d3|Dunston|United Kingdom|-1.642044|54.950055
+s_f2538b85c9|Dinting|United Kingdom|-1.970299|53.449331
+s_b06bf1eada|Denton|United Kingdom|-2.131660|53.456866
+s_0954dc5fe4|Dockyard (Plymouth)|United Kingdom|-4.175898|50.382169
+s_a8b705c1da|Dodworth|United Kingdom|-1.531691|53.544325
+s_b72b7cdde7|Dolau|United Kingdom|-3.263620|52.295350
+s_281c7ef54b|Doleham|United Kingdom|0.609975|50.918588
+s_063b858911|Dolgarrog|United Kingdom|-3.822636|53.186348
+s_cd46d73ee0|Doncaster|United Kingdom|-1.139845|53.522149
+s_b0f276faaf|Dore & Totley|United Kingdom|-1.515298|53.327634
+s_c992201396|Dorridge|United Kingdom|-1.752900|52.372068
+s_78792a46ee|Dorking|United Kingdom|-0.324251|51.240930
+s_d6ee80e709|Dormans|United Kingdom|-0.004308|51.155792
+s_047abefe77|Dover Priory|United Kingdom|1.305294|51.125701
+s_5d20bb9603|Dovercourt|United Kingdom|1.280611|51.938738
+s_6f547778be|Dovey Junction|United Kingdom|-3.923902|52.564359
+s_9348db2e1c|Downham Market|United Kingdom|0.365681|52.604109
+s_795cd5aa51|Drayton Green|United Kingdom|-0.330194|51.516617
+s_3e278d8c2d|Derby|United Kingdom|-1.463355|52.916548
+s_94b77d2a6e|Dorchester South|United Kingdom|-2.437243|50.709292
+s_f074fa90a9|Dorchester West|United Kingdom|-2.442541|50.710954
+s_418e8a8041|Drem|United Kingdom|-2.786048|56.005123
+s_afa46e81e3|Durham|United Kingdom|-1.581752|54.779390
+s_7a901c9a9d|Driffield|United Kingdom|-0.434665|54.001528
+s_3264045c3c|Drigg|United Kingdom|-3.443413|54.376959
+s_501bddd4e2|Dorking West|United Kingdom|-0.339978|51.236226
+s_3f765a67f6|Darlaston|United Kingdom|-2.020506|52.575910
+s_acf6c0f1e7|Drumchapel|United Kingdom|-4.362879|55.904812
+s_93d50ba2c7|Drumfrochar|United Kingdom|-4.774766|55.941248
+s_233a9153ac|Drumgelloch|United Kingdom|-3.948882|55.867353
+s_172707bce7|Durrington-on-Sea|United Kingdom|-0.411469|50.817528
+s_24cc1c6df9|Dronfield|United Kingdom|-1.468779|53.301369
+s_0014294090|Darton|United Kingdom|-1.531657|53.588368
+s_6234befb25|Droitwich Spa|United Kingdom|-2.158363|52.268203
+s_b3bcfe2961|Drumry|United Kingdom|-4.385472|55.904592
+s_90123ac041|Drayton Park|United Kingdom|-0.105509|51.552770
+s_88d7749537|Dunton Green|United Kingdom|0.170937|51.296490
+s_2cec79db78|Duddeston|United Kingdom|-1.871390|52.488363
+s_78d0f86061|Dudley Port|United Kingdom|-2.049480|52.524651
+s_3ad431b8a6|Duffield|United Kingdom|-1.485972|52.988401
+s_f0538a0415|Duirinish|United Kingdom|-5.691316|57.319976
+s_4b4e0fe92a|Duke Street|United Kingdom|-4.213048|55.858436
+s_b9952e7a5c|Dullingham|United Kingdom|0.366664|52.201651
+s_a96c8124cc|Dumbreck|United Kingdom|-4.301239|55.844649
+s_bc4972b2b4|Dumfries|United Kingdom|-3.604303|55.072556
+s_c23d9b3707|Dumpton Park|United Kingdom|1.425819|51.345700
+s_8b94ce0744|Dunblane|United Kingdom|-3.965486|56.185890
+s_16f8b7b72e|Dunbar|United Kingdom|-2.513346|55.998294
+s_9ab5e45304|Duncraig|United Kingdom|-5.637131|57.337002
+s_24dc2038a7|Dundee|United Kingdom|-2.971205|56.456486
+s_9418328b6f|Dunkeld & Birnam|United Kingdom|-3.578399|56.557057
+s_0dfca79323|Cam & Dursley|United Kingdom|-2.359083|51.717619
+s_064f843d0c|Dove Holes|United Kingdom|-1.889752|53.300028
+s_c0b219e340|Dewsbury|United Kingdom|-1.633106|53.692131
+s_e5dac955cb|Dyce|United Kingdom|-2.192322|57.205650
+s_f391f7ee68|Dyffryn Ardudwy|United Kingdom|-4.104644|52.788851
+s_761a405a7e|Ealing Broadway|United Kingdom|-0.301752|51.514841
+s_21b37826d1|Earlswood (Surrey)|United Kingdom|-0.170823|51.227328
+s_10a7808967|Eastbrook|United Kingdom|-3.206137|51.437635
+s_37d0b1f349|Eastbourne|United Kingdom|0.281247|50.769378
+s_804fd2d890|Ebbw Vale Parkway|United Kingdom|-3.196103|51.757143
+s_d75c27d60f|Ebbw Vale Town|United Kingdom|-3.202577|51.776688
+s_cfa23b110c|Eccles|United Kingdom|-2.334514|53.485359
+s_47f4798f33|Eccles Road|United Kingdom|0.969917|52.470884
+s_cf7f34f73b|Eccleston Park|United Kingdom|-2.780042|53.430786
+s_6aec9796da|East Croydon|United Kingdom|-0.092780|51.375454
+s_a529917dd1|Edale|United Kingdom|-1.816626|53.364971
+s_448f581f62|Edge Hill|United Kingdom|-2.946483|53.402616
+s_af4231530b|East Didsbury|United Kingdom|-2.221996|53.409308
+s_d7bebdf445|Edinburgh|United Kingdom|-3.188228|55.952393
+s_519dce85cb|Edinburgh Gateway|United Kingdom|-3.320251|55.940940
+s_cebcac2c97|Edinburgh Park|United Kingdom|-3.307664|55.927551
+s_5d4c55cd5a|Edmonton Green|United Kingdom|-0.061112|51.624929
+s_43ca82525c|Edenbridge|United Kingdom|0.060646|51.208436
+s_0e541bf50b|Edenbridge Town|United Kingdom|0.067173|51.200083
+s_50d8b6744f|Eden Park|United Kingdom|-0.026355|51.390091
+s_3213ef4cc9|East Dulwich|United Kingdom|-0.080572|51.461494
+s_fd4f46fdac|East Farleigh|United Kingdom|0.484729|51.255238
+s_c42beb36f3|Effingham Junction|United Kingdom|-0.419965|51.291495
+s_97d15a3044|Eggesford|United Kingdom|-3.874745|50.887737
+s_5213ff9526|Egham|United Kingdom|-0.546512|51.429647
+s_3a984e325c|Eaglescliffe|United Kingdom|-1.349437|54.529432
+s_13377edca2|East Garforth|United Kingdom|-1.370537|53.791977
+s_826f3e412a|East Grinstead|United Kingdom|-0.017900|51.126274
+s_096a06f310|Egton|United Kingdom|-0.761465|54.437481
+s_6a2016fd05|East Kilbride|United Kingdom|-4.180227|55.766003
+s_58ed5f47bf|Eastleigh|United Kingdom|-1.350084|50.969250
+s_774bb2da7e|Elgin|United Kingdom|-3.311246|57.642909
+s_d559aff3cc|East Linton|United Kingdom|-2.657900|55.985600
+s_e3c9c8e9b5|Elmers End|United Kingdom|-0.049570|51.398492
+s_b798e88a30|Elmswell|United Kingdom|0.912590|52.238040
+s_4be8d344ee|Elmstead Woods|United Kingdom|0.044274|51.417118
+s_e517e98245|Elephant & Castle|United Kingdom|-0.098725|51.494029
+s_5c637220ee|Elsecar|United Kingdom|-1.427424|53.498659
+s_ba22023d6f|Elsenham|United Kingdom|0.228070|51.920546
+s_abf4e69d44|Ellesmere Port|United Kingdom|-2.896423|53.282191
+s_5f8e083cc0|Eltham|United Kingdom|0.052472|51.455644
+s_2a53544e4c|Elton & Orston|United Kingdom|-0.855512|52.952136
+s_23eb36728c|Elstree & Borehamwood|United Kingdom|-0.280081|51.653069
+s_bd7e1371d3|Earlswood (West Midlands)|United Kingdom|-1.861169|52.366581
+s_107fd026db|Ely|United Kingdom|0.266828|52.391230
+s_2673458a4c|East Malling|United Kingdom|0.439280|51.285810
+s_49aa00bf56|East Midlands Parkway|United Kingdom|-1.263232|52.862501
+s_4f4401697c|Emerson Park|United Kingdom|0.220113|51.568642
+s_eb1302e546|Emsworth|United Kingdom|-0.938430|50.851614
+s_56959d0276|Enfield Chase|United Kingdom|-0.090696|51.653254
+s_9964697983|Enfield Lock|United Kingdom|-0.028532|51.670922
+s_f3e731dde5|Enfield Town|United Kingdom|-0.079328|51.652026
+s_0d01a9081c|Entwistle|United Kingdom|-2.414545|53.655976
+s_8887b1fb0e|Epsom Downs|United Kingdom|-0.238955|51.323688
+s_588f04a2b2|Epsom|United Kingdom|-0.268778|51.334393
+s_605e8a573e|Erdington|United Kingdom|-1.839509|52.528284
+s_083847c8dd|Energlyn & Churchill Park|United Kingdom|-3.228795|51.583213
+s_32f3bfe89b|Eridge|United Kingdom|0.201432|51.088966
+s_e4941fa045|Erith|United Kingdom|0.175055|51.481671
+s_c068efe607|Earlsfield|United Kingdom|-0.187715|51.442337
+s_af6c7d817c|Earlestown|United Kingdom|-2.637663|53.451137
+s_b5e3992de0|Earley|United Kingdom|-0.917988|51.441100
+s_24f7086048|Esher|United Kingdom|-0.353338|51.379891
+s_aa05e377cf|Easterhouse|United Kingdom|-4.107176|55.859756
+s_c57455b11c|Eskbank|United Kingdom|-3.083073|55.881802
+s_2c60cc21a6|Essex Road|United Kingdom|-0.096276|51.540705
+s_8e13c7fbdf|Mitcham Eastfields|United Kingdom|-0.154646|51.407739
+s_7de048bbf1|Eastham Rake|United Kingdom|-2.981132|53.307538
+s_c37bbcbb85|Eastrington|United Kingdom|-0.787630|53.755161
+s_a661922ad2|Etchingham|United Kingdom|0.442356|51.010546
+s_3c8ed675ac|East Tilbury|United Kingdom|0.412928|51.484831
+s_a8cb08bf36|London Euston|United Kingdom|-0.133924|51.528136
+s_8728276179|Euxton Balshaw Lane|United Kingdom|-2.672023|53.660479
+s_cd61e02120|Evesham|United Kingdom|-1.947313|52.098397
+s_de3f115a80|Ewell East|United Kingdom|-0.241530|51.345300
+s_5135473d63|Ewell West|United Kingdom|-0.256987|51.350045
+s_b6f681feab|East Worthing|United Kingdom|-0.354894|50.821645
+s_ccd60e9e05|Exeter Central|United Kingdom|-3.533276|50.726484
+s_6787a05299|Exeter St Davids|United Kingdom|-3.543286|50.729275
+s_9c0ec17125|Exeter St Thomas|United Kingdom|-3.538836|50.717148
+s_51e04453c0|Exhibition Centre (Glasgow)|United Kingdom|-4.283589|55.861551
+s_3eba2bffd8|Exmouth|United Kingdom|-3.414972|50.621635
+s_0ddfa5ed1d|Exton|United Kingdom|-3.444096|50.668304
+s_80ffc12dc8|Eynsford|United Kingdom|0.204393|51.362720
+s_c9c43680ad|Fairlie|United Kingdom|-4.853267|55.751942
+s_50994f196b|Falconwood|United Kingdom|0.079305|51.459154
+s_c9a4b98948|Falkirk Grahamston|United Kingdom|-3.785046|56.002613
+s_b1fb7fda2f|Falkirk High|United Kingdom|-3.792244|55.991815
+s_b4d7654797|Falmouth Docks|United Kingdom|-5.056028|50.150708
+s_c36ad474bf|Falmouth Town|United Kingdom|-5.064935|50.148341
+s_151b21aa1f|North Fambridge|United Kingdom|0.681659|51.648584
+s_df43fcc892|Falmer|United Kingdom|-0.087385|50.862129
+s_788e2a5446|Fareham|United Kingdom|-1.192037|50.853034
+s_c5eb467dbe|Farnham|United Kingdom|-0.792427|51.211905
+s_1360f0d3c6|Fauldhouse|United Kingdom|-3.719319|55.822473
+s_a7151ba2a8|Faversham|United Kingdom|0.891045|51.311714
+s_95c3637c31|Faygate|United Kingdom|-0.263019|51.095891
+s_39bd0935f7|Fazakerley|United Kingdom|-2.936723|53.469085
+s_ea292d43eb|Fearn|United Kingdom|-3.993936|57.778142
+s_965bb4ee2f|Feltham|United Kingdom|-0.409838|51.447898
+s_ef39398e5a|London Fenchurch Street|United Kingdom|-0.078897|51.511646
+s_0deb174004|Feniton|United Kingdom|-3.285418|50.786677
+s_5363f7ee52|Fernhill|United Kingdom|-3.395883|51.686495
+s_c4706f616c|Ferriby|United Kingdom|-0.507830|53.717155
+s_6f01a0d6ef|Ffairfach|United Kingdom|-3.992859|51.872474
+s_88f55bc09b|Fishguard Harbour|United Kingdom|-4.985642|52.011543
+s_d683147663|Fishguard & Goodwick|United Kingdom|-4.994838|52.004114
+s_cd17d2fda2|Filey|United Kingdom|-0.293849|54.209858
+s_f4ebdc62d6|Filton Abbey Wood|United Kingdom|-2.562431|51.504939
+s_f576f7c1e8|Finstock|United Kingdom|-1.469343|51.852782
+s_42eb1bd064|Fiskerton|United Kingdom|-0.912188|53.060274
+s_73e2288344|Fitzwilliam|United Kingdom|-1.374273|53.632501
+s_0bdb305814|Five Ways|United Kingdom|-1.912954|52.471095
+s_8cf6f56444|Fleet|United Kingdom|-0.830806|51.290635
+s_812f5a87db|Flimby|United Kingdom|-3.520740|54.689687
+s_fccfa3ef40|Flint|United Kingdom|-3.132993|53.249524
+s_c704e0d8ec|Flitwick|United Kingdom|-0.495258|52.003642
+s_a44f45afcc|Flixton|United Kingdom|-2.384246|53.443808
+s_12872396d5|Folkestone Central|United Kingdom|1.169482|51.082888
+s_e9f2a03388|Folkestone West|United Kingdom|1.153904|51.084587
+s_dc4bff3af1|Falls of Cruachan|United Kingdom|-5.112478|56.393883
+s_f308fae5e8|Flowery Field|United Kingdom|-2.081053|53.461854
+s_50f93c70d4|Felixstowe|United Kingdom|1.350435|51.967072
+s_c36e43005c|Finchley Road & Frognal|United Kingdom|-0.183141|51.550266
+s_58006c8c43|Finsbury Park|United Kingdom|-0.106285|51.564302
+s_897556311d|Ford|United Kingdom|-0.578410|50.829394
+s_7b391a06e3|Forest Hill|United Kingdom|-0.053157|51.439280
+s_cf66a27ce1|Formby|United Kingdom|-3.070908|53.553477
+s_c950f0fd19|Forres|United Kingdom|-3.624873|57.611184
+s_16cabd41d7|Forsinard|United Kingdom|-3.896880|58.356899
+s_4cdf109306|Four Oaks|United Kingdom|-1.828032|52.579780
+s_97537f5996|Foxfield|United Kingdom|-3.216062|54.258668
+s_05f0ecff2e|Foxton|United Kingdom|0.056308|52.119214
+s_8cbea9326a|Frant|United Kingdom|0.294543|51.104029
+s_155c78f3a1|Fratton|United Kingdom|-1.073983|50.796339
+s_e7aaeac1c3|Fairbourne|United Kingdom|-4.049413|52.696042
+s_12f16303b2|Farnborough (Main)|United Kingdom|-0.755436|51.296692
+s_b3f7a92e16|Farnborough North|United Kingdom|-0.743027|51.302045
+s_bc5d44aed1|Frodsham|United Kingdom|-2.723567|53.295815
+s_c7ebb7986c|Freshford|United Kingdom|-2.301008|51.342030
+s_bd9417de08|Fairfield|United Kingdom|-2.145775|53.471294
+s_49b5c78a4e|Frimley|United Kingdom|-0.746991|51.311862
+s_6f2d5e56cb|Frinton-on-Sea|United Kingdom|1.243171|51.837683
+s_69333fba2d|Farncombe|United Kingdom|-0.604549|51.197154
+s_5ac15ec5ac|Farringdon|United Kingdom|-0.105205|51.520167
+s_17c2e1b72e|Farningham Road|United Kingdom|0.235452|51.401666
+s_e4f0854dbe|Farnworth|United Kingdom|-2.387850|53.550004
+s_85de480553|Frome|United Kingdom|-2.309997|51.227271
+s_05533bba9d|Freshfield|United Kingdom|-3.071829|53.566053
+s_a40235e4a8|Forest Gate|United Kingdom|0.024353|51.549432
+s_831084e518|Fort Matilda|United Kingdom|-4.795267|55.959031
+s_e2087fcb74|Fort William|United Kingdom|-5.106143|56.820444
+s_8415992ddf|Fairwater|United Kingdom|-3.233839|51.493907
+s_c6c27dc235|Frizinghall|United Kingdom|-1.769001|53.820370
+s_741eca248d|Fishbourne|United Kingdom|-0.815084|50.839051
+s_a60e2aa3f9|Fishersgate|United Kingdom|-0.219423|50.834235
+s_018a686141|Fenny Stratford|United Kingdom|-0.715997|52.000069
+s_5037d7b21d|Featherstone|United Kingdom|-1.358444|53.679066
+s_1736661207|Fulwell|United Kingdom|-0.349468|51.433935
+s_3ad48e85c6|Furness Vale|United Kingdom|-1.988845|53.348752
+s_a895220745|Furze Platt|United Kingdom|-0.728473|51.533020
+s_bb9401ae4c|Ferryside|United Kingdom|-4.369458|51.768367
+s_750f9fd044|Galashiels|United Kingdom|-2.805954|55.617899
+s_1795189ce1|Smethwick Galton Bridge|United Kingdom|-1.980511|52.501781
+s_b4b0399266|Garforth|United Kingdom|-1.382310|53.796578
+s_fd252ca73e|Garrowhill|United Kingdom|-4.129460|55.855238
+s_e9b1a3dfcc|Garsdale|United Kingdom|-2.326354|54.321430
+s_41a68dc264|Garth (Powys)|United Kingdom|-3.529907|52.133236
+s_206d459034|Garve|United Kingdom|-4.688395|57.613041
+s_c222769636|Garswood|United Kingdom|-2.672135|53.488520
+s_f9480caa48|Gathurst|United Kingdom|-2.694393|53.559403
+s_dd216d364a|Gatley|United Kingdom|-2.231234|53.392905
+s_bf9d8cf364|Gainsborough Lea Road|United Kingdom|-0.768580|53.386089
+s_3ee70f25e0|Greenbank|United Kingdom|-2.534271|53.251465
+s_7818c11e91|Gainsborough Central|United Kingdom|-0.769694|53.399584
+s_084885cf9b|Godalming|United Kingdom|-0.618862|51.186587
+s_561b983196|Gerrards Cross|United Kingdom|-0.555275|51.589023
+s_aa47fa5f28|Greenfield|United Kingdom|-2.013843|53.538858
+s_f40ddd32b6|Greenford|United Kingdom|-0.345837|51.542331
+s_27e83d78dd|Giggleswick|United Kingdom|-2.302848|54.061800
+s_01eff74f9f|Guide Bridge|United Kingdom|-2.113711|53.474627
+s_0729ebd05e|Gidea Park|United Kingdom|0.205964|51.581904
+s_437a394af9|Giffnock|United Kingdom|-4.293014|55.803990
+s_a6f0bfff40|Gipsy Hill|United Kingdom|-0.083836|51.424453
+s_218292441f|Girvan|United Kingdom|-4.848381|55.246313
+s_dddebb155e|Glaisdale|United Kingdom|-0.793788|54.439381
+s_9d33a60ba4|Glasshoughton|United Kingdom|-1.342005|53.709043
+s_3e2e4033d1|Glazebrook|United Kingdom|-2.459657|53.428360
+s_69b4b3514f|Gilberdyke|United Kingdom|-0.732243|53.747964
+s_b52accc5c9|Goldthorpe|United Kingdom|-1.312808|53.534189
+s_59a60e624a|Gilfach Fargoed|United Kingdom|-3.226568|51.684249
+s_097c336112|Glasgow Central|United Kingdom|-4.257643|55.859756
+s_48042df1a7|High Street (Glasgow)|United Kingdom|-4.240118|55.859564
+s_7e17332a9f|Glengarnock|United Kingdom|-4.674502|55.738888
+s_259b0b5fe8|Glasgow Queen Street|United Kingdom|-4.251456|55.862188
+s_c3b5473b6e|Gillingham (Dorset)|United Kingdom|-2.272624|51.034034
+s_b0b81ca148|Glan Conwy|United Kingdom|-3.797727|53.267421
+s_c3318ab8a2|Gleneagles|United Kingdom|-3.731168|56.274850
+s_6ca9805fc0|Glenfinnan|United Kingdom|-5.449620|56.872402
+s_a06a699ce0|Gillingham (Kent)|United Kingdom|0.549850|51.386565
+s_ec4a6f95ba|Glenrothes with Thornton|United Kingdom|-3.143015|56.162357
+s_e209bac0af|Gloucester|United Kingdom|-2.238488|51.865559
+s_113f85836d|Glossop|United Kingdom|-1.949074|53.444470
+s_e34e5adf62|Glynde|United Kingdom|0.070077|50.859172
+s_e2b0d40ca9|Greenhithe for Bluewater|United Kingdom|0.280290|51.450372
+s_7da006a1f4|Green Lane|United Kingdom|-3.016415|53.383254
+s_02d2453a91|Gunnersbury|United Kingdom|-0.275286|51.491678
+s_b1983b5333|Grangetown (Cardiff)|United Kingdom|-3.189724|51.467612
+s_8a7b756cb2|Greenwich|United Kingdom|-0.013340|51.478135
+s_5bf9457d4d|Gobowen|United Kingdom|-3.037173|52.893515
+s_beca75529b|Godley|United Kingdom|-2.054772|53.451704
+s_6359796c6c|Goodmayes|United Kingdom|0.110807|51.565579
+s_28f3eba229|Godstone|United Kingdom|-0.050085|51.218157
+s_3e8e078339|Golf Street|United Kingdom|-2.719544|56.497794
+s_977ebe2bf9|Golspie|United Kingdom|-3.987215|57.971465
+s_396f54e9b1|Gomshall|United Kingdom|-0.441852|51.219399
+s_0137dcaf08|Goole|United Kingdom|-0.874213|53.704914
+s_38d3f639d9|Goostrey|United Kingdom|-2.326470|53.222552
+s_f73080dd2e|Goring & Streatley|United Kingdom|-1.133049|51.521493
+s_e727637d1b|Gordon Hill|United Kingdom|-0.094610|51.663335
+s_ec1c873423|Gorebridge|United Kingdom|-3.046515|55.840274
+s_8ad5647eb3|Goring-by-Sea|United Kingdom|-0.433083|50.817721
+s_c6876356c7|Gorton|United Kingdom|-2.166209|53.469074
+s_177de46394|Gospel Oak|United Kingdom|-0.150770|51.555335
+s_17081ec37f|Gourock|United Kingdom|-4.816658|55.962319
+s_77b825e7a2|Grange-over-Sands|United Kingdom|-2.902747|54.195722
+s_3f8fa100dd|Gowerton|United Kingdom|-4.035935|51.648725
+s_9c371f7a1c|Goxhill|United Kingdom|-0.337120|53.676703
+s_762ee4aca9|Grateley|United Kingdom|-1.620774|51.170059
+s_5f5bf367ca|Gravelly Hill|United Kingdom|-1.852598|52.514996
+s_67e9586937|Grays|United Kingdom|0.321832|51.476248
+s_6160f40ecd|Green Road|United Kingdom|-3.245571|54.244525
+s_9aeded3f67|Greenock Central|United Kingdom|-4.752634|55.945340
+s_35afa7c2b2|Greenock West|United Kingdom|-4.767833|55.947336
+s_65f6efbfeb|Gretna Green|United Kingdom|-3.065198|55.001047
+s_be0d161379|Georgemas Junction|United Kingdom|-3.452120|58.513623
+s_48a93fc863|Gargrave|United Kingdom|-2.105170|53.978416
+s_38aee1bb33|Garelochhead|United Kingdom|-4.825716|56.079864
+s_93b98f2ea3|Grimsby Docks|United Kingdom|-0.075617|53.574321
+s_b98e4abf2c|Grimsby Town|United Kingdom|-0.086984|53.563428
+s_e64c78e160|Grindleford|United Kingdom|-1.626297|53.305561
+s_f3058c3756|Greenfaulds|United Kingdom|-3.993100|55.935233
+s_019393e0cd|Grosmont|United Kingdom|-0.724966|54.436113
+s_5c47fbe939|Grange Park|United Kingdom|-0.097358|51.642607
+s_fbe859ed07|Garston (Herts)|United Kingdom|-0.381741|51.686616
+s_6cbb18cb51|Gartcosh|United Kingdom|-4.079494|55.885661
+s_4b919a0bbf|Garth (Bridgend)|United Kingdom|-3.641450|51.596456
+s_6bf2cbc6dc|Grove Park|United Kingdom|0.021726|51.430863
+s_40b8f75490|Gravesend|United Kingdom|0.366643|51.441348
+s_b8b3f52f75|Garscadden|United Kingdom|-4.365005|55.887695
+s_9f40a03cc5|Great Ayton|United Kingdom|-1.115345|54.489571
+s_0bd6c1083a|Great Bentley|United Kingdom|1.065154|51.851760
+s_70239be358|Great Chesterford|United Kingdom|0.193521|52.059811
+s_66d40ece19|Great Coates|United Kingdom|-0.130230|53.575754
+s_1938b1c0e8|Grantham|United Kingdom|-0.642450|52.906472
+s_f4816c881a|Great Malvern|United Kingdom|-2.318271|52.109199
+s_a767c3b9ec|Great Missenden|United Kingdom|-0.709141|51.703519
+s_6ff117b9e7|Metrocentre|United Kingdom|-1.665626|54.958749
+s_371ab704f0|Gatwick Airport|United Kingdom|-0.161041|51.156491
+s_3444334ee8|Guildford|United Kingdom|-0.580425|51.236970
+s_b96900ef3c|Guiseley|United Kingdom|-1.715080|53.875934
+s_af7778344c|Gunnislake|United Kingdom|-4.219406|50.516082
+s_e0a714ebf2|Gunton|United Kingdom|1.349116|52.866347
+s_ae0a5a00d8|Gwersyllt|United Kingdom|-3.017888|53.072574
+s_75768ce3ac|Gypsy Lane|United Kingdom|-1.179392|54.532891
+s_2e59ee2202|Habrough|United Kingdom|-0.269461|53.606076
+s_f3d984ae52|Hackney Central|United Kingdom|-0.056058|51.547105
+s_a303777fde|Hackney Wick|United Kingdom|-0.024920|51.543410
+s_f9eb2f6547|Hadfield|United Kingdom|-1.965320|53.460745
+s_6932efe059|Haddiscoe|United Kingdom|1.623007|52.528787
+s_49535470ec|Hadley Wood|United Kingdom|-0.176172|51.668497
+s_654a98728f|Haddenham & Thame Parkway|United Kingdom|-0.942137|51.770855
+s_70659f255a|Hag Fold|United Kingdom|-2.494822|53.533852
+s_3c04bc65e6|Haggerston|United Kingdom|-0.075666|51.538705
+s_6b2e401a69|Hagley|United Kingdom|-2.146417|52.422490
+s_c500d2c2f5|Harrogate|United Kingdom|-1.537608|53.993177
+s_d367fa0b8d|Hackney Downs|United Kingdom|-0.060819|51.548757
+s_670664e2bb|Hale|United Kingdom|-2.347357|53.378718
+s_b427e26ab8|Halling|United Kingdom|0.444932|51.352478
+s_cc76bac5bb|Hall Road|United Kingdom|-3.049627|53.497486
+s_4adea21edf|Halesworth|United Kingdom|1.505668|52.346817
+s_3baed1a547|Halewood|United Kingdom|-2.830134|53.364479
+s_9db7b4a38d|Hammerton|United Kingdom|-1.284096|53.996330
+s_6a3580fc5f|Hamilton Central|United Kingdom|-4.038885|55.773194
+s_711a873b3d|Hamilton West|United Kingdom|-4.054808|55.778860
+s_1c64d8bc5e|Hampton (London)|United Kingdom|-0.372119|51.415934
+s_f31252d22d|Hamstead (Birmingham)|United Kingdom|-1.928978|52.531068
+s_6d7b3b0ff2|Birkenhead Hamilton Square|United Kingdom|-3.013680|53.394694
+s_8c98121851|Hampton Wick|United Kingdom|-0.312489|51.414524
+s_bee528b7d3|Hanborough|United Kingdom|-1.373525|51.825158
+s_558c57014a|Hanwell|United Kingdom|-0.338583|51.511835
+s_2bda0c7dbf|Hapton|United Kingdom|-2.316911|53.781614
+s_0d48e38b2b|Harlesden|United Kingdom|-0.257667|51.536289
+s_8c783c59b4|Hairmyres|United Kingdom|-4.220011|55.761966
+s_bd20db1b2e|Harrow-on-the-Hill|United Kingdom|-0.337225|51.579186
+s_a88c8341ff|Hartford|United Kingdom|-2.553629|53.241758
+s_60c6dbe2bb|Harwich Town|United Kingdom|1.286682|51.944145
+s_d6059b396b|Haslemere|United Kingdom|-0.719163|51.088648
+s_00e3c52393|Hassocks|United Kingdom|-0.145953|50.924616
+s_fc330a06a3|Hastings|United Kingdom|0.576742|50.857896
+s_f340116638|Hatfield (Herts)|United Kingdom|-0.215589|51.763879
+s_ada72752e0|Hathersage|United Kingdom|-1.651719|53.325773
+s_fde111d269|Hattersley|United Kingdom|-2.040311|53.445283
+s_c4fd8abe3a|Hatton (Warks)|United Kingdom|-1.672975|52.295278
+s_880692f905|Havant|United Kingdom|-0.981611|50.854427
+s_efdca57ead|Havenhouse|United Kingdom|0.273168|53.114468
+s_8b16715052|Haverfordwest|United Kingdom|-4.960203|51.802632
+s_6269c92932|Hawarden|United Kingdom|-3.032081|53.185359
+s_cacc8b661b|Hawarden Bridge|United Kingdom|-3.032717|53.218074
+s_948017aa7c|Hayes & Harlington|United Kingdom|-0.420683|51.503096
+s_91b6c7f355|Hayle|United Kingdom|-5.419836|50.185563
+s_f3b8505a5f|Haymarket|United Kingdom|-3.218449|55.945808
+s_06b97ed502|Hayes (Kent)|United Kingdom|0.010557|51.376334
+s_a7a3daa36f|Pineapple Road|United Kingdom|-1.908407|52.430029
+s_a0caad1b38|Hazel Grove|United Kingdom|-2.122019|53.377543
+s_3a64a6cd09|Hebden Bridge|United Kingdom|-2.009059|53.737587
+s_127202baf5|Headbolt Lane|United Kingdom|-2.885591|53.491136
+s_a725240ac5|Hollingbourne|United Kingdom|0.627848|51.265179
+s_fb5513ab46|High Brooms|United Kingdom|0.277332|51.149405
+s_e0c2f90580|Hubberts Bridge|United Kingdom|-0.110529|52.975353
+s_69eb37c43b|Hartlebury|United Kingdom|-2.221119|52.334495
+s_f14eae5490|Holmes Chapel|United Kingdom|-2.351140|53.198931
+s_3abe6834d7|Heckington|United Kingdom|-0.293944|52.977318
+s_7bf516e1ed|Hampton Court|United Kingdom|-0.342748|51.402556
+s_8325faa8a1|Hednesford|United Kingdom|-2.001778|52.710111
+s_c612d610f5|Hendon|United Kingdom|-0.238674|51.580068
+s_9d5c3e7536|Huddersfield|United Kingdom|-1.784690|53.648502
+s_ee6e193f14|Headcorn|United Kingdom|0.627482|51.165714
+s_b846c2bb1f|Healing|United Kingdom|-0.160630|53.581799
+s_cf9631540a|Heath High Level|United Kingdom|-3.181541|51.516430
+s_859c4c45d8|Heath Low Level|United Kingdom|-3.181968|51.515662
+s_110f88f41b|Hedge End|United Kingdom|-1.294503|50.932320
+s_7be9e4474a|Headingley|United Kingdom|-1.594188|53.817974
+s_4d366e14d5|Headstone Lane|United Kingdom|-0.357220|51.602649
+s_4ac01b58a1|Hellifield|United Kingdom|-2.227845|54.010862
+s_bf490359c4|Helmsdale|United Kingdom|-3.658688|58.117439
+s_c9b971c42d|Helsby|United Kingdom|-2.771207|53.275201
+s_7283364575|Hemel Hempstead|United Kingdom|-0.490774|51.742333
+s_24722d2407|Hengoed|United Kingdom|-3.224128|51.647409
+s_83eaf48bf9|Henley-in-Arden|United Kingdom|-1.783991|52.291487
+s_d226539be4|Hensall|United Kingdom|-1.114519|53.698545
+s_c1b23797d8|Hereford|United Kingdom|-2.708210|52.061162
+s_1b11ee0b97|Herne Hill|United Kingdom|-0.102289|51.453305
+s_c17b857da0|Hersham|United Kingdom|-0.389959|51.376812
+s_de834e783e|Hertford East|United Kingdom|-0.072941|51.799035
+s_4a0461ba5d|Hessle|United Kingdom|-0.441823|53.717438
+s_3d7311f45a|Heswall|United Kingdom|-3.073703|53.329717
+s_f06639ccd9|Hever|United Kingdom|0.095069|51.181411
+s_e48e18ea1f|Heworth|United Kingdom|-1.555766|54.951568
+s_6e9850670f|Hexham|United Kingdom|-2.094795|54.973459
+s_3da47162f8|Heyford|United Kingdom|-1.299270|51.919190
+s_d7c0c560d5|Heysham Port|United Kingdom|-2.913114|54.033144
+s_465dab8e31|Hertford North|United Kingdom|-0.091788|51.798857
+s_f18144e5f0|Hatfield Peverel|United Kingdom|0.592124|51.779864
+s_92db089c2f|Highbridge & Burnham-on-Sea|United Kingdom|-2.972153|51.218157
+s_8dbbba4d07|Highbury & Islington|United Kingdom|-0.103764|51.546177
+s_2abb55690d|Highams Park|United Kingdom|-0.000222|51.608350
+s_aca6cd81f8|Heighington|United Kingdom|-1.581765|54.596960
+s_b9bb9765f6|Higham|United Kingdom|0.466278|51.426559
+s_4713e29b98|Hillside|United Kingdom|-3.024716|53.622106
+s_d0516b16e5|Hilsea|United Kingdom|-1.058797|50.828277
+s_6b054c64f1|Hinckley|United Kingdom|-1.371923|52.534998
+s_21bd986faf|Hindley|United Kingdom|-2.575502|53.542237
+s_4cc8ee5c75|Hinton Admiral|United Kingdom|-1.714127|50.752640
+s_77c4cb0486|Hitchin|United Kingdom|-0.263481|51.953283
+s_31f1eef2d3|Hightown|United Kingdom|-3.057068|53.525106
+s_42ecc8c6c7|Hall i' th' Wood|United Kingdom|-2.413110|53.597423
+s_f5619a03cf|Hackbridge|United Kingdom|-0.153907|51.377872
+s_f09f6ea437|Heald Green|United Kingdom|-2.236667|53.369416
+s_b83acb37bb|Hildenborough|United Kingdom|0.227590|51.214486
+s_60a028db56|Hillfoot|United Kingdom|-4.320274|55.920092
+s_2c5f99df1c|Halifax|United Kingdom|-1.853575|53.720961
+s_71f7b3161a|Hall Green|United Kingdom|-1.845651|52.436909
+s_d4a199b1cc|Holmwood|United Kingdom|-0.320809|51.181196
+s_412feee36f|Hillington East|United Kingdom|-4.355010|55.854183
+s_54b4d91abe|Hillington West|United Kingdom|-4.371580|55.856021
+s_c5b61ef6a1|Helensburgh Central|United Kingdom|-4.732758|56.004208
+s_6699de8a14|Helensburgh Upper|United Kingdom|-4.729804|56.012363
+s_d956fcf0ef|Haltwhistle|United Kingdom|-2.463565|54.967849
+s_80cbf9ba9d|Holyhead|United Kingdom|-4.631002|53.307684
+s_a9eaa1ce7b|Hamble|United Kingdom|-1.329162|50.871375
+s_fddee43663|Hampden Park (Sussex)|United Kingdom|0.279356|50.796406
+s_b4a295afe8|Humphrey Park|United Kingdom|-2.327538|53.452228
+s_770cbd553d|Hampstead Heath|United Kingdom|-0.165705|51.555210
+s_c0f1817e04|Hampton-in-Arden|United Kingdom|-1.699931|52.429033
+s_ccb4cec39d|Ham Street|United Kingdom|0.854506|51.068379
+s_2325d7fc26|Hamworthy|United Kingdom|-2.019357|50.725192
+s_030c8b4229|Hinchley Wood|United Kingdom|-0.340524|51.374998
+s_1c9d69e04b|Handforth|United Kingdom|-2.213633|53.346493
+s_495e5b68f5|The Hawthorns|United Kingdom|-1.964009|52.505373
+s_f60d1bad2c|Harrington|United Kingdom|-3.565515|54.613484
+s_51f4cdab41|Henley-on-Thames|United Kingdom|-0.900212|51.534180
+s_0cc27f661e|Huntly|United Kingdom|-2.775740|57.444488
+s_8fea483ff1|Huntingdon|United Kingdom|-0.192068|52.328649
+s_0aafc1f837|Hockley|United Kingdom|0.659001|51.603556
+s_10582028c1|Holton Heath|United Kingdom|-2.077845|50.711409
+s_f2bf7371dc|Holytown|United Kingdom|-3.973929|55.812898
+s_61d7260b74|Homerton|United Kingdom|-0.042360|51.547012
+s_be8b5d6e57|Honiton|United Kingdom|-3.186718|50.796581
+s_0737c6d29b|Honley|United Kingdom|-1.780965|53.608228
+s_f7396476e5|Honor Oak Park|United Kingdom|-0.045505|51.449989
+s_dbff93b3c1|Honeybourne|United Kingdom|-1.833743|52.101600
+s_1c86bb4116|Hook|United Kingdom|-0.961636|51.279998
+s_5d7d1d8ad5|Hooton|United Kingdom|-2.977009|53.297199
+s_821cf5f3e3|Hope (Flintshire)|United Kingdom|-3.036876|53.117357
+s_dc2b4d1eb2|Hope (Derbyshire)|United Kingdom|-1.729887|53.346110
+s_1ed0e8770a|Hopton Heath|United Kingdom|-2.912060|52.391416
+s_bd9a0826fa|Horden|United Kingdom|-1.307347|54.763879
+s_e4c15afe1b|Horley|United Kingdom|-0.161054|51.168775
+s_867b9256da|Horsham|United Kingdom|-0.319269|51.066065
+s_578d9d4ebf|Horwich Parkway|United Kingdom|-2.539666|53.578106
+s_d97c0bb6e4|Hoscar|United Kingdom|-2.804421|53.597768
+s_43be758477|Hough Green|United Kingdom|-2.775066|53.372391
+s_685113e45e|Hounslow|United Kingdom|-0.362277|51.461946
+s_f121cc30a6|Hove|United Kingdom|-0.170687|50.835216
+s_746a503145|Howden|United Kingdom|-0.860463|53.764711
+s_3fa26e820a|Howwood (Renfrewshire)|United Kingdom|-4.563058|55.810564
+s_d6cbf85906|How Wood (Herts)|United Kingdom|-0.344670|51.717742
+s_3ba0c0a4c0|Hoxton|United Kingdom|-0.075681|51.531512
+s_242d3af963|Hoylake|United Kingdom|-3.178831|53.390210
+s_1eda27d4ef|Harringay|United Kingdom|-0.105136|51.577358
+s_4adffb4495|Harringay Green Lanes|United Kingdom|-0.098144|51.577182
+s_169ac7b30b|Harlech|United Kingdom|-4.109190|52.861329
+s_183916447c|Harold Wood|United Kingdom|0.233129|51.592766
+s_d48410716e|Harlington (Beds)|United Kingdom|-0.495690|51.962062
+s_fa911c174c|Harling Road|United Kingdom|0.909142|52.453690
+s_c4c7bed6c8|Harlow Mill|United Kingdom|0.132308|51.790365
+s_17e0ccf637|Harlow Town|United Kingdom|0.095132|51.781070
+s_d861a399ff|Hornbeam Park|United Kingdom|-1.526822|53.979869
+s_8ab303daf8|Herne Bay|United Kingdom|1.117726|51.364593
+s_6c1c510285|Hornsey|United Kingdom|-0.111975|51.586461
+s_e83750008b|Harrow & Wealdstone|United Kingdom|-0.334571|51.592169
+s_fff21fd8bc|Harpenden|United Kingdom|-0.351480|51.814645
+s_3d3f339734|Horsley|United Kingdom|-0.435409|51.279347
+s_c520b5b6de|Harrietsham|United Kingdom|0.672399|51.244833
+s_0d0c539660|Hurst Green|United Kingdom|0.003939|51.244431
+s_22242e8340|Hartlepool|United Kingdom|-1.207316|54.686755
+s_9edc93fdd1|Hartwood|United Kingdom|-3.839322|55.811481
+s_e7502af752|Horsforth|United Kingdom|-1.630228|53.847706
+s_6215e08703|Hatch End|United Kingdom|-0.368601|51.609417
+s_88e1931d71|Heaton Chapel|United Kingdom|-2.179042|53.425560
+s_ffaa2ce02d|Hatfield & Stainforth|United Kingdom|-1.023377|53.588715
+s_de561bd1e4|Hither Green|United Kingdom|-0.000944|51.452025
+s_e9acdef944|Hutton Cranswick|United Kingdom|-0.433862|53.955855
+s_3f3a7e2cbc|Horton-in-Ribblesdale|United Kingdom|-2.302033|54.149386
+s_c33b4bd545|Heathrow Terminals 2 & 3|United Kingdom|-0.454102|51.471852
+s_5b23e251bb|Heathrow Terminal 4|United Kingdom|-0.445463|51.458268
+s_b366ebc03a|Heathrow Terminal 5|United Kingdom|-0.490589|51.470053
+s_c18b3adec9|Hucknall|United Kingdom|-1.195811|53.038284
+s_8225e97a0b|Hull|United Kingdom|-0.345680|53.744150
+s_01abecba64|Huncoat|United Kingdom|-2.347561|53.771777
+s_d476444317|Hungerford|United Kingdom|-1.512287|51.414910
+s_33c69bf493|Hunmanby|United Kingdom|-0.314557|54.173926
+s_0fc5d940fd|Hunts Cross|United Kingdom|-2.855861|53.360711
+s_9e254e6ee4|Huyton|United Kingdom|-2.842989|53.409684
+s_2896d343cf|Hawkhead|United Kingdom|-4.398851|55.842190
+s_72bc6391e0|High Wycombe|United Kingdom|-0.745410|51.629586
+s_d0c1dc0ca7|Haydon Bridge|United Kingdom|-2.247588|54.975176
+s_66ff56367c|Hyde Central|United Kingdom|-2.085250|53.451883
+s_55a20152f7|Hyde North|United Kingdom|-2.085457|53.464800
+s_3516f1715d|Haydons Road|United Kingdom|-0.188815|51.425448
+s_ed17a5f299|Hykeham|United Kingdom|-0.600196|53.195005
+s_030399b9df|Hyndland|United Kingdom|-4.314668|55.879754
+s_0bebcfa4c5|Haywards Heath|United Kingdom|-0.105078|51.005682
+s_a97af7ec53|Ifield|United Kingdom|-0.214772|51.115623
+s_cb32974128|Ilford|United Kingdom|0.069680|51.559118
+s_b102efd8d5|Ilkeston|United Kingdom|-1.294932|52.979592
+s_5fd4ddfddf|Ilkley|United Kingdom|-1.822027|53.924764
+s_7cfd0faa9c|Ince (Manchester)|United Kingdom|-2.611520|53.538912
+s_527a50fd42|Ince & Elton|United Kingdom|-2.816522|53.276607
+s_664106a171|Ingatestone|United Kingdom|0.384247|51.667043
+s_06a1deefe8|Insch|United Kingdom|-2.617112|57.337499
+s_ecc0df7bac|Inverkip|United Kingdom|-4.872586|55.906104
+s_b255a8a10e|Invergowrie|United Kingdom|-3.057398|56.456473
+s_6e3d451190|Invershin|United Kingdom|-4.399478|57.924869
+s_7f76c2c5c3|Inverurie|United Kingdom|-2.373560|57.286267
+s_6a3ecd6637|Ipswich|United Kingdom|1.144426|52.050592
+s_24285aa2ea|Irlam|United Kingdom|-2.433230|53.434310
+s_c81bdf16f9|Irvine|United Kingdom|-4.675145|55.610874
+s_299300cf77|Isleworth|United Kingdom|-0.336907|51.474763
+s_c9f1a7bb22|Islip|United Kingdom|-1.238182|51.825753
+s_9c3eca9ad1|Iver|United Kingdom|-0.506726|51.508503
+s_04a20368f2|Invergordon|United Kingdom|-4.174840|57.689019
+s_750cb6b69c|Inverkeithing|United Kingdom|-3.396187|56.034677
+s_c9d326f688|Inverness Airport|United Kingdom|-4.055200|57.533500
+s_976c00f1e8|Inverness|United Kingdom|-4.223361|57.479870
+s_260c3bd65a|Ivybridge|United Kingdom|-3.904204|50.393412
+s_3d287d6406|James Cook|United Kingdom|-1.208569|54.552031
+s_c582f76ba7|Liverpool James Street|United Kingdom|-2.991958|53.404764
+s_bb4cf49e8a|Johnston (Pembrokeshire)|United Kingdom|-4.996328|51.756747
+s_5b4bebaaec|Johnstone|United Kingdom|-4.503637|55.834709
+s_069c11487d|Jordanhill|United Kingdom|-4.324918|55.882706
+s_4133435ca7|Kirkcaldy|United Kingdom|-3.167028|56.112058
+s_fd328c569f|Kidderminster|United Kingdom|-2.238471|52.384482
+s_ed04204004|Kearsley|United Kingdom|-2.375120|53.544139
+s_6637b9a8e2|Keighley|United Kingdom|-1.901649|53.867963
+s_5f98ae9a26|Keith|United Kingdom|-2.954069|57.550899
+s_5e4af8ed37|Kelvedon|United Kingdom|0.702386|51.840702
+s_236fbb235e|Kemble|United Kingdom|-2.022817|51.676996
+s_cd104c3fa4|Kemsing|United Kingdom|0.247428|51.297187
+s_f17d24dffe|Kendal|United Kingdom|-2.739647|54.332096
+s_2257c594f0|Kennishead|United Kingdom|-4.325246|55.813316
+s_433965dc70|Kenilworth|United Kingdom|-1.572738|52.342705
+s_ee4d9bc2b8|Kennett|United Kingdom|0.490465|52.277264
+s_4c3e77e912|Kensington (Olympia)|United Kingdom|-0.210364|51.497899
+s_9ebd558b23|Kensal Rise|United Kingdom|-0.219957|51.534554
+s_70b7f23120|Kensal Green|United Kingdom|-0.225088|51.530540
+s_bc5a1fce56|Kent House|United Kingdom|-0.045247|51.412215
+s_5d1d64ff4f|Kettering|United Kingdom|-0.731562|52.393555
+s_8dd13b84e2|Kew Bridge|United Kingdom|-0.287108|51.489513
+s_585ce1cb84|Kew Gardens|United Kingdom|-0.285054|51.477073
+s_e64d4a005f|Keyham|United Kingdom|-4.179599|50.389880
+s_292101d133|Keynsham|United Kingdom|-2.495629|51.417977
+s_2d7f3934b1|Kinghorn|United Kingdom|-3.174154|56.069338
+s_123d8653b7|Kings Park|United Kingdom|-4.246517|55.819543
+s_11a605e204|Kingston|United Kingdom|-0.301166|51.412751
+s_436d4434df|Kingussie|United Kingdom|-4.052192|57.077782
+s_e5e58808f6|Kingswood|United Kingdom|-0.211247|51.294725
+s_d9a2d350e6|Kidbrooke|United Kingdom|0.027498|51.462121
+s_fee29bb1e7|Kidsgrove|United Kingdom|-2.244816|53.086565
+s_8fc9c15df3|Kidwelly|United Kingdom|-4.316985|51.734342
+s_588c00a520|Kings Heath|United Kingdom|-1.892724|52.439197
+s_aad1e0e521|Kildonan|United Kingdom|-3.869106|58.170809
+s_342e1e9a74|Kilgetty|United Kingdom|-4.715156|51.732106
+s_581da4c5fd|Kilmarnock|United Kingdom|-4.498685|55.612118
+s_470586e4d2|Kilwinning|United Kingdom|-4.710019|55.655951
+s_8d66d8f5e0|Kinbrace|United Kingdom|-3.941208|58.258313
+s_14048d93f7|Kingham|United Kingdom|-1.628786|51.902250
+s_c37c42e8de|Kings Sutton|United Kingdom|-1.280931|52.021351
+s_0278bf985e|Kintore|United Kingdom|-2.350244|57.243513
+s_ecd306fa4e|Kirby Cross|United Kingdom|1.214993|51.841398
+s_8fe7714e56|Kirkham & Wesham|United Kingdom|-2.882941|53.786915
+s_118e803ee2|Kirkby|United Kingdom|-2.902829|53.486191
+s_2103781bb0|Kirk Sandall|United Kingdom|-1.074061|53.563878
+s_6f1218efe9|Kilburn High Road|United Kingdom|-0.192237|51.537277
+s_332ebc08bd|Kildale|United Kingdom|-1.068143|54.477758
+s_e46facd7dd|Kings Langley|United Kingdom|-0.438422|51.706356
+s_472035caeb|Kilmaurs|United Kingdom|-4.530490|55.637208
+s_b19401a61e|Kilpatrick|United Kingdom|-4.453412|55.924701
+s_48b04f2728|Kings Lynn|United Kingdom|0.403447|52.753924
+s_2c12c9f441|Kempston Hardwick|United Kingdom|-0.503914|52.092218
+s_982cc3ce46|Kempton Park|United Kingdom|-0.409751|51.420983
+s_e4fc495d48|Kemsley|United Kingdom|0.735358|51.362440
+s_c2cf1822c2|Knockholt|United Kingdom|0.130847|51.345790
+s_c721dbe0bc|Knebworth|United Kingdom|-0.187289|51.866855
+s_353435a4ed|Kingsknowe|United Kingdom|-3.264966|55.918813
+s_4283450ce8|London Kings Cross|United Kingdom|-0.122926|51.530883
+s_c1f3ddd74b|Knighton|United Kingdom|-3.042196|52.345073
+s_2fe92917e1|Kenley|United Kingdom|-0.100925|51.324777
+s_68c8c199b8|Kings Norton|United Kingdom|-1.932326|52.414291
+s_74a2b33b71|Knaresborough|United Kingdom|-1.470416|54.009024
+s_291fd5aa4b|Kintbury|United Kingdom|-1.445989|51.402522
+s_625e1a6ba3|Knottingley|United Kingdom|-1.259178|53.706537
+s_5345171c94|Kentish Town|United Kingdom|-0.140365|51.550495
+s_dcc3b76323|Kentish Town West|United Kingdom|-0.146655|51.546548
+s_2bb505585f|Knucklas|United Kingdom|-3.096877|52.359861
+s_618c0f8373|Knutsford|United Kingdom|-2.371791|53.301791
+s_991de0ef72|Kings Nympton|United Kingdom|-3.905411|50.936074
+s_4510b8afff|Kirkby-in-Furness|United Kingdom|-3.187376|54.232709
+s_16abde88a4|Kirkconnel|United Kingdom|-3.998500|55.388303
+s_c416cd05b6|Kirkdale|United Kingdom|-2.981117|53.440899
+s_84f43580a6|Kirkhill|United Kingdom|-4.167105|55.813913
+s_ea21eab077|Kirknewton|United Kingdom|-3.432512|55.888691
+s_d78e7a69d3|Kirkstall Forge|United Kingdom|-1.622479|53.823720
+s_539767e327|Kirkwood|United Kingdom|-4.048398|55.854188
+s_007e03734f|Kirkby in Ashfield|United Kingdom|-1.253057|53.100099
+s_ad8621d59c|Kirton Lindsey|United Kingdom|-0.593913|53.484840
+s_de17286eba|Kearsney|United Kingdom|1.272061|51.149376
+s_c0888c9770|Kirkby Stephen|United Kingdom|-2.368597|54.454857
+s_3468a0edc6|Kents Bank|United Kingdom|-2.925229|54.172902
+s_20cd411ad6|Kenton|United Kingdom|-0.316981|51.581802
+s_35d80e2147|Kiveton Bridge|United Kingdom|-1.267179|53.340958
+s_4c98f10df9|Kiveton Park|United Kingdom|-1.239845|53.336715
+s_bf72cfdd86|Kyle of Lochalsh|United Kingdom|-5.713813|57.279772
+s_3237f3f4e1|Ladybank|United Kingdom|-3.122275|56.273782
+s_15896e5bbd|Laindon|United Kingdom|0.424289|51.567524
+s_84da43aedb|Lairg|United Kingdom|-4.399889|58.001829
+s_8fea64c05b|Lake (Isle of Wight)|United Kingdom|-1.166348|50.646477
+s_f735a40f35|Lakenheath|United Kingdom|0.535198|52.447401
+s_a963524c9c|Gilshochill|United Kingdom|-4.282684|55.897338
+s_e7d4c8875a|Lamphey|United Kingdom|-4.873256|51.667187
+s_7e617071d4|Lanark|United Kingdom|-3.773290|55.673607
+s_5c69686bf4|Lancaster|United Kingdom|-2.807458|54.048730
+s_07542861ac|Llandudno Junction|United Kingdom|-3.809102|53.283944
+s_52d1af5c37|Llanfairfechan|United Kingdom|-3.983203|53.257287
+s_966ce3b472|Langley (Berks)|United Kingdom|-0.541756|51.508062
+s_ecbc57b755|Lapford|United Kingdom|-3.810639|50.857003
+s_849afc1ac6|Lapworth|United Kingdom|-1.725691|52.342251
+s_7c33c9d1bf|Larbert|United Kingdom|-3.830581|56.022704
+s_03426f0264|Largs|United Kingdom|-4.867198|55.792743
+s_c6dce9bc6f|Larkhall|United Kingdom|-3.975512|55.738595
+s_72a03d4afe|Lawrence Hill|United Kingdom|-2.564430|51.458011
+s_ebabf90f56|Layton (Lancs)|United Kingdom|-3.029990|53.835268
+s_086400e9a9|Lazonby & Kirkoswald|United Kingdom|-2.703209|54.750437
+s_c06f7cb81a|Llanbedr|United Kingdom|-4.110197|52.820851
+s_fa29db9f3e|Loughborough Junction|United Kingdom|-0.102182|51.466298
+s_733802cb12|Loch Eil Outward Bound|United Kingdom|-5.191577|56.855268
+s_725cd70683|Lochailort|United Kingdom|-5.663395|56.880963
+s_0f75d5b437|Lichfield City|United Kingdom|-1.825420|52.680147
+s_7b9c8cf998|Locheilside|United Kingdom|-5.290036|56.855407
+s_f8be434a84|Lochgelly|United Kingdom|-3.312940|56.135330
+s_481e17707f|Lochluichart|United Kingdom|-4.809049|57.621757
+s_d9464aad5d|Lichfield Trent Valley|United Kingdom|-1.800229|52.686894
+s_d05de9ec71|Lochwinnoch|United Kingdom|-4.616075|55.787156
+s_f17277d863|Lockerbie|United Kingdom|-3.353533|55.123053
+s_a7bd338c32|Ledbury|United Kingdom|-2.425860|52.045250
+s_15406d07a0|Lidlington|United Kingdom|-0.558928|52.041536
+s_7cc0ea1e01|Ladywell|United Kingdom|-0.019041|51.456244
+s_f6bad846bc|Lea Bridge|United Kingdom|-0.036673|51.566548
+s_cc2c5cf6c8|Leagrave|United Kingdom|-0.458503|51.905159
+s_dbde31422b|Lea Hall|United Kingdom|-1.786012|52.480643
+s_6b0e2a3ccf|Lealholm|United Kingdom|-0.825715|54.460592
+s_06535f1f98|Leasowe|United Kingdom|-3.099594|53.408046
+s_e7a64d55ac|Leeds|United Kingdom|-1.548026|53.795627
+s_bcc5d9a0bd|Lee|United Kingdom|0.013493|51.449755
+s_563475bb02|Lea Green|United Kingdom|-2.724977|53.426810
+s_96ca329141|Leigh (Kent)|United Kingdom|0.210495|51.193901
+s_e7589c7da0|Lelant|United Kingdom|-5.436547|50.184124
+s_5a75404d75|Lelant Saltings|United Kingdom|-5.440926|50.178777
+s_2660626bec|Lenham|United Kingdom|0.707759|51.234486
+s_52c9fee295|Lenzie|United Kingdom|-4.153890|55.921318
+s_f8e8e4f746|Leominster|United Kingdom|-2.730341|52.225682
+s_00534445ee|Leicester|United Kingdom|-1.125275|52.631425
+s_113c15897b|Leatherhead|United Kingdom|-0.333232|51.298818
+s_eeb805a4a9|Leuchars|United Kingdom|-2.893713|56.375103
+s_5800d3b937|Leven|United Kingdom|-3.001894|56.192386
+s_ce8e7dbaaf|Lewes|United Kingdom|0.011331|50.870632
+s_74cd8098d9|Lewisham|United Kingdom|-0.014024|51.465692
+s_e28023a3d8|Leyland|United Kingdom|-2.687145|53.698854
+s_b89f92f435|Leyton Midland Road|United Kingdom|-0.008051|51.569725
+s_f6211fcda5|Llanfairpwll|United Kingdom|-4.209215|53.220945
+s_c7ca3d2a25|Langbank|United Kingdom|-4.585275|55.924520
+s_9ea9a65002|Longfield|United Kingdom|0.300364|51.396155
+s_4cf567af76|Langho|United Kingdom|-2.448659|53.804832
+s_0f853c2ae5|Langley Mill|United Kingdom|-1.331244|53.018060
+s_33eb4de6e4|Langley Green|United Kingdom|-2.004964|52.493871
+s_8512124f5b|Langwith - Whaley Thorns|United Kingdom|-1.209259|53.232379
+s_b092516d73|Lingwood|United Kingdom|1.489945|52.622102
+s_609ec49f73|Leigh-on-Sea|United Kingdom|0.640411|51.541273
+s_550f2df890|Littlehaven|United Kingdom|-0.307980|51.079751
+s_ad80a107bb|Limehouse|United Kingdom|-0.039803|51.512537
+s_cf4f27ff1e|Lincoln Central|United Kingdom|-0.539922|53.226087
+s_0303fa11e0|Lingfield|United Kingdom|-0.007165|51.176453
+s_47de9c50cc|Liphook|United Kingdom|-0.800228|51.071316
+s_be0f931b04|Liskeard|United Kingdom|-4.469575|50.446865
+s_a2e169942e|Liss|United Kingdom|-0.892867|51.043571
+s_3ba5681024|Littleborough|United Kingdom|-2.094651|53.642995
+s_e009344c5f|London Liverpool Street|United Kingdom|-0.081426|51.517991
+s_392a4f3782|Lockwood|United Kingdom|-1.800791|53.634733
+s_c3dee4320f|Llandaf|United Kingdom|-3.228612|51.508438
+s_610c3fd78a|Llanbradach|United Kingdom|-3.233048|51.603256
+s_0ac54bbc50|Llanbister Road|United Kingdom|-3.213421|52.336425
+s_4b0da50ffc|Llandeilo|United Kingdom|-3.986890|51.885344
+s_6d7d26684f|Llandrindod|United Kingdom|-3.379138|52.242360
+s_9acab2f125|Llandovery|United Kingdom|-3.802829|51.995312
+s_443af54b01|Llandybie|United Kingdom|-4.003647|51.821035
+s_c61559424b|Llangadog|United Kingdom|-3.893147|51.940213
+s_71949ec458|Llangammarch|United Kingdom|-3.554817|52.114298
+s_7b68e6d58a|Llangennech|United Kingdom|-4.078929|51.691136
+s_43d17ea1c9|Llangynllo|United Kingdom|-3.161369|52.349625
+s_f097327416|Llanharan|United Kingdom|-3.440778|51.537586
+s_ab5302d344|Llanhilleth|United Kingdom|-3.135188|51.700301
+s_3fce45b425|Llanishen|United Kingdom|-3.181978|51.532746
+s_44cd5dc768|Llanelli|United Kingdom|-4.161303|51.673867
+s_3b4edc9cc8|Llansamlet|United Kingdom|-3.884685|51.661503
+s_6ab81e8501|Llantwit Major|United Kingdom|-3.481617|51.409748
+s_6d24fc2c94|Llanwrda|United Kingdom|-3.871674|51.962587
+s_764a89574d|Llanwrtyd|United Kingdom|-3.632163|52.104711
+s_3965fe2b47|Llwynypia|United Kingdom|-3.453513|51.634003
+s_14b7947eb8|Leamington Spa|United Kingdom|-1.536210|52.284490
+s_f08370a434|Lymington Pier|United Kingdom|-1.529447|50.758300
+s_e49cf386be|Lymington Town|United Kingdom|-1.537162|50.760912
+s_f2f4504a59|Llanaber|United Kingdom|-4.077176|52.741503
+s_ecfc780f16|Lancing|United Kingdom|-0.323109|50.827083
+s_8b387951bf|Llandecwyn|United Kingdom|-4.057035|52.920685
+s_0605b74532|London Bridge|United Kingdom|-0.086088|51.505109
+s_e0f7c59910|Llandanwg|United Kingdom|-4.123857|52.836162
+s_9bb3af04b0|Landywood|United Kingdom|-2.020728|52.656540
+s_10d950fe85|Long Buckby|United Kingdom|-1.086467|52.294716
+s_cd1dc8e799|Longcross|United Kingdom|-0.594570|51.385173
+s_e9248b01d8|Long Eaton|United Kingdom|-1.287521|52.884988
+s_d4fba46aa5|Longniddry|United Kingdom|-2.888343|55.976484
+s_1ae4da803b|Longport|United Kingdom|-2.216448|53.041882
+s_b1ad5f8fd1|Linlithgow|United Kingdom|-3.595852|55.976452
+s_4ea2c25dfb|Llanrwst|United Kingdom|-3.794401|53.138850
+s_4b31603021|Langside|United Kingdom|-4.277340|55.821133
+s_8f366f024c|Longton|United Kingdom|-2.137011|52.989953
+s_fba5d67acc|Loch Awe|United Kingdom|-5.041975|56.402016
+s_5f870d0f42|Loughborough (Leics)|United Kingdom|-1.195928|52.778955
+s_26df7141fd|Longbridge|United Kingdom|-1.981292|52.396418
+s_720d1a0da8|London Fields|United Kingdom|-0.057753|51.541153
+s_844bfa49de|Longbeck|United Kingdom|-1.030473|54.589218
+s_d7840fbacc|Looe|United Kingdom|-4.456164|50.359225
+s_ca79472ea5|Lostock|United Kingdom|-2.494266|53.572927
+s_751cfd44d4|Lowdham|United Kingdom|-0.998419|53.006285
+s_c74b64991c|Low Moor|United Kingdom|-1.753404|53.749927
+s_bb929aad0b|Lowestoft|United Kingdom|1.749708|52.474438
+s_0e039721a7|Long Preston|United Kingdom|-2.255592|54.016837
+s_2c63c8b666|London Road (Guildford)|United Kingdom|-0.565069|51.240650
+s_ba6edae692|Laurencekirk|United Kingdom|-2.465505|56.836805
+s_ed712bc85c|Lostock Gralam|United Kingdom|-2.465203|53.267665
+s_d5c4c3242e|Lostock Hall|United Kingdom|-2.687483|53.724244
+s_451f3ffa22|Lostwithiel|United Kingdom|-4.665966|50.407178
+s_e04b745c1b|Lower Sydenham|United Kingdom|-0.033345|51.424831
+s_092b297690|Letchworth Garden City|United Kingdom|-0.229264|51.979964
+s_62ada9fbaf|Lisvane & Thornhill|United Kingdom|-3.185602|51.544579
+s_2e5f0a4729|Littlehampton|United Kingdom|-0.545995|50.810109
+s_fa6b63bdd1|Little Kimble|United Kingdom|-0.808452|51.752232
+s_8b3967f971|Littleport|United Kingdom|0.316559|52.462381
+s_8204716811|Little Sutton|United Kingdom|-2.943292|53.285515
+s_90813ee3f6|Leighton Buzzard|United Kingdom|-0.677007|51.916306
+s_604ee93d0e|Ludlow|United Kingdom|-2.716217|52.371278
+s_077dcd7eba|Llandudno|United Kingdom|-3.827001|53.320916
+s_2f4c05410c|Luton Airport Parkway|United Kingdom|-0.395881|51.872438
+s_8fafeb1bc7|Luton|United Kingdom|-0.414040|51.882305
+s_c86fb18dc9|Luxulyan|United Kingdom|-4.747384|50.390035
+s_571fe5c7e4|Levenshulme|United Kingdom|-2.192670|53.444163
+s_99ec4f2696|Livingston North|United Kingdom|-3.544351|55.901384
+s_4892fec050|Livingston South|United Kingdom|-3.501569|55.871693
+s_13b3c72c5b|Liverpool Central|United Kingdom|-2.979168|53.404600
+s_4d72e1a928|Liverpool Lime Street|United Kingdom|-2.977726|53.407308
+s_a7f774b2e0|Langwathby|United Kingdom|-2.663684|54.694357
+s_a0a29bb619|Lydney|United Kingdom|-2.530864|51.714136
+s_878114f496|Lye (West Midlands)|United Kingdom|-2.115929|52.459922
+s_b45e40fa3b|Lympstone Commando|United Kingdom|-3.440840|50.662237
+s_b1810b577c|Lympstone Village|United Kingdom|-3.431007|50.648293
+s_c36f28972b|Ashurst New Forest|United Kingdom|-1.526631|50.889850
+s_37c1119762|Llwyngwril|United Kingdom|-4.087679|52.666781
+s_8122886349|Lytham|United Kingdom|-2.964040|53.739281
+s_97bbd1a38e|Leytonstone High Road|United Kingdom|0.008416|51.563554
+s_060a0a02ab|Macclesfield|United Kingdom|-2.121982|53.259342
+s_4659c16794|Maesteg (Ewenny Road)|United Kingdom|-3.648991|51.605342
+s_b425233974|Maesteg|United Kingdom|-3.654646|51.609938
+s_275cfb661a|Maghull North|United Kingdom|-2.921300|53.516700
+s_c63a5455a6|Maghull|United Kingdom|-2.930853|53.506470
+s_16e85f1774|Malden Manor|United Kingdom|-0.261274|51.384730
+s_291023a0d9|Malton|United Kingdom|-0.797222|54.132076
+s_0f83ff45b5|Manea|United Kingdom|0.177694|52.497839
+s_d1f6528bd1|Manningtree|United Kingdom|1.045240|51.949052
+s_8d4d67248d|Manors|United Kingdom|-1.604741|54.972765
+s_36328f44f6|Manor Park|United Kingdom|0.046342|51.552477
+s_eb0730f1e7|Marden|United Kingdom|0.493169|51.175176
+s_6fedaee717|Margate|United Kingdom|1.372003|51.385429
+s_1e62331494|Marlow|United Kingdom|-0.766431|51.570993
+s_af58b1e457|Marple|United Kingdom|-2.057263|53.400692
+s_1376df60bb|Marton|United Kingdom|-1.198485|54.544343
+s_6a610853ff|London Marylebone|United Kingdom|-0.162911|51.522524
+s_5654218f42|Mountain Ash|United Kingdom|-3.376341|51.681331
+s_bc75c78ffe|Matlock Bath|United Kingdom|-1.556759|53.122354
+s_830cd9bd0b|Matlock|United Kingdom|-1.558911|53.138408
+s_c1bf33ca4f|Maxwell Park|United Kingdom|-4.288692|55.837729
+s_eaac6e2a25|Maybole|United Kingdom|-4.685289|55.354736
+s_53cbae4b4e|Maze Hill|United Kingdom|0.002914|51.482625
+s_3b4c5177ea|Millbrook (Hants)|United Kingdom|-1.433843|50.911496
+s_31f5616d94|Micheldever|United Kingdom|-1.260678|51.182393
+s_278d78b834|Machynlleth|United Kingdom|-3.854527|52.595137
+s_87f9882f9a|Micklefield|United Kingdom|-1.326793|53.788837
+s_b41ebe0b03|Middlesbrough|United Kingdom|-1.234717|54.579106
+s_fa3436b340|Maidenhead|United Kingdom|-0.722660|51.518669
+s_4643858f64|Maiden Newton|United Kingdom|-2.569430|50.780006
+s_611a3f3e3d|Middlewood|United Kingdom|-2.083353|53.359959
+s_3d3f094ac7|Meadowhall|United Kingdom|-1.412851|53.417466
+s_d840b83b02|Meldreth|United Kingdom|0.008941|52.090717
+s_d6edd56680|Melksham|United Kingdom|-2.144497|51.379823
+s_ccb9abefa0|Meols|United Kingdom|-3.154269|53.399439
+s_802892f088|Melton (Suffolk)|United Kingdom|1.338237|52.104439
+s_9e01e14b95|Menheniot|United Kingdom|-4.409223|50.426229
+s_87de53561e|Menston|United Kingdom|-1.735510|53.892339
+s_0e12322317|Meols Cop|United Kingdom|-2.975804|53.646272
+s_382ce3fb9c|Meopham|United Kingdom|0.356952|51.386424
+s_40dbe3f3b4|Merstham|United Kingdom|-0.150226|51.264154
+s_8f286c878b|Merthyr Vale|United Kingdom|-3.336576|51.686645
+s_db111b0066|Merthyr Tydfil|United Kingdom|-3.377250|51.744622
+s_cc62ba5d47|Mexborough|United Kingdom|-1.288561|53.490992
+s_f858bbcfaa|Morfa Mawddach|United Kingdom|-4.032170|52.707128
+s_c804960cdb|Mansfield|United Kingdom|-1.198434|53.142101
+s_5bd118f6a0|Mansfield Woodhouse|United Kingdom|-1.201848|53.163563
+s_3fe7e9f8b9|Martins Heron|United Kingdom|-0.724397|51.407412
+s_e65a728094|Midgham|United Kingdom|-1.177711|51.395975
+s_746d03b2d0|Milliken Park|United Kingdom|-4.533358|55.825112
+s_aa4c517e87|Minffordd|United Kingdom|-4.084965|52.926132
+s_0555e4c8ac|Moreton-in-Marsh|United Kingdom|-1.700380|51.992281
+s_daa19dcd46|Minster|United Kingdom|1.317217|51.329174
+s_3dba386e9d|Mirfield|United Kingdom|-1.692545|53.671401
+s_91b63174be|Mistley|United Kingdom|1.081400|51.943631
+s_b1ceddf461|Mitcham Junction|United Kingdom|-0.157757|51.392950
+s_59efb572e1|Markinch|United Kingdom|-3.130787|56.201015
+s_b308809f9f|Milton Keynes Central|United Kingdom|-0.774146|52.034288
+s_11a1e41f81|Market Rasen|United Kingdom|-0.336899|53.383913
+s_a02307c0c8|Mallaig|United Kingdom|-5.829597|57.005989
+s_ff232a5b59|Millbrook (Beds)|United Kingdom|-0.532703|52.053837
+s_681bd32c47|Mouldsworth|United Kingdom|-2.732224|53.231806
+s_90830fdb4d|Mauldeth Road|United Kingdom|-2.209251|53.433061
+s_e8587b00df|Milford Haven|United Kingdom|-5.040968|51.714973
+s_f7e667f97f|Milford (Surrey)|United Kingdom|-0.636948|51.163319
+s_270eb9b000|Milngavie|United Kingdom|-4.314580|55.941365
+s_6908befd1f|Mill Hill Broadway|United Kingdom|-0.249240|51.613093
+s_2e04aecff1|Mill Hill (Lancs)|United Kingdom|-2.501735|53.735458
+s_3574a1e191|Millom|United Kingdom|-3.271084|54.210823
+s_52d9a4260e|Moulsecoomb|United Kingdom|-0.118842|50.846722
+s_652ae8644b|Mills Hill (Manchester)|United Kingdom|-2.171513|53.551310
+s_516c8ae2e4|Melton Mowbray|United Kingdom|-0.885869|52.761031
+s_b21664e6bd|Malvern Link|United Kingdom|-2.319512|52.125468
+s_236aeef9e8|Martin Mill|United Kingdom|1.348217|51.170678
+s_57bba5521f|Deansgate|United Kingdom|-2.251051|53.474184
+s_69319e82ae|Manchester Oxford Road|United Kingdom|-2.241995|53.474032
+s_e0cbc6ad27|Manchester Piccadilly|United Kingdom|-2.230910|53.477361
+s_d879080e29|Manchester Victoria|United Kingdom|-2.242599|53.487468
+s_f8e63170dc|Monks Risborough|United Kingdom|-0.829334|51.735762
+s_d589620c36|Manorbier|United Kingdom|-4.791830|51.660158
+s_814be0f8ce|Manor Road|United Kingdom|-3.171438|53.394778
+s_11d6d16e01|Mount Vernon|United Kingdom|-4.133669|55.840202
+s_05bd2780fb|Mobberley|United Kingdom|-2.333665|53.329139
+s_baf34b9df0|Morchard Road|United Kingdom|-3.776366|50.831898
+s_a0ba3551d8|Monifieth|United Kingdom|-2.818247|56.480112
+s_d5c9a9c0e5|Montpelier|United Kingdom|-2.588686|51.468349
+s_71d7ad3422|Montrose|United Kingdom|-2.472074|56.712798
+s_abe6a11a62|Morar|United Kingdom|-5.821918|56.969719
+s_2934c1d350|Morecambe|United Kingdom|-2.869308|54.070319
+s_41b1374504|Morden South|United Kingdom|-0.199461|51.396116
+s_181a4f92a3|Moreton (Dorset)|United Kingdom|-2.313450|50.701031
+s_b2573a4e48|Moorfields|United Kingdom|-2.989188|53.408562
+s_1b686db789|Moorthorpe|United Kingdom|-1.304947|53.594996
+s_d8b9462414|Moseley Village|United Kingdom|-1.885822|52.446069
+s_f37a5056bc|Mossley (Manchester)|United Kingdom|-2.041282|53.514979
+s_b69a283927|Mottisfont & Dunbridge|United Kingdom|-1.547085|51.033926
+s_86e55f21bc|Motherwell|United Kingdom|-3.994325|55.791674
+s_442b0b1f22|Mottingham|United Kingdom|0.050054|51.440218
+s_b0c90cd215|Moreton (Merseyside)|United Kingdom|-3.113502|53.407207
+s_aa45f69ef9|Motspur Park|United Kingdom|-0.239531|51.395196
+s_e0b81b9dbd|Maryport|United Kingdom|-3.494074|54.711319
+s_6e337f87d8|March|United Kingdom|0.091198|52.559894
+s_7745f3b516|Moorgate|United Kingdom|-0.088943|51.518491
+s_fef9bee5bd|Marks Tey|United Kingdom|0.783328|51.880939
+s_c6a2b660fb|Market Harborough|United Kingdom|-0.909332|52.479722
+s_2c8ba946f7|Morley|United Kingdom|-1.590977|53.749924
+s_09e1b8c4ba|Morpeth|United Kingdom|-1.683074|55.162376
+s_f7a8b46b87|Merryton|United Kingdom|-3.978254|55.748707
+s_890a490259|Moorside|United Kingdom|-2.351799|53.516274
+s_ef5c0877a4|Marske|United Kingdom|-1.018910|54.587417
+s_034cf1019c|Marsden|United Kingdom|-1.930750|53.603186
+s_6d90ddc3e3|Marston Green|United Kingdom|-1.755607|52.467189
+s_169b376d74|Mortlake|United Kingdom|-0.267106|51.468087
+s_efb9d0344a|Maryhill|United Kingdom|-4.300745|55.897631
+s_a459a1a1fb|Maryland|United Kingdom|0.005815|51.546081
+s_33625913bf|Marsh Barton|United Kingdom|-3.521330|50.704300
+s_f8f75272fb|Musselburgh|United Kingdom|-3.073201|55.933591
+s_bdb17bdd91|Moses Gate|United Kingdom|-2.401188|53.555982
+s_6f0ccb83c1|Mossley Hill|United Kingdom|-2.915443|53.379038
+s_fa3d001d97|Moss Side|United Kingdom|-2.942935|53.764976
+s_19f2f7755f|Mosspark|United Kingdom|-4.348293|55.840829
+s_8fbd8e6b87|Moston|United Kingdom|-2.171023|53.523420
+s_b1a6c645a4|Maidstone Barracks|United Kingdom|0.513960|51.277169
+s_dc24ce83a1|Maidstone East|United Kingdom|0.521295|51.277830
+s_0efc97ab94|Maidstone West|United Kingdom|0.515774|51.270466
+s_fef9f23a2f|Mount Florida|United Kingdom|-4.261132|55.826555
+s_a4933beff5|Metheringham|United Kingdom|-0.391453|53.138880
+s_0d17c997fb|Mortimer|United Kingdom|-1.035510|51.372079
+s_b078c521b9|Muirend|United Kingdom|-4.274392|55.809459
+s_5b4c072841|Muir of Ord|United Kingdom|-4.460233|57.517848
+s_353e467497|Meridian Water|United Kingdom|-0.050898|51.610102
+s_d20bb3730f|Mytholmroyd|United Kingdom|-1.981426|53.729003
+s_d0dc1c5e9f|Newton Abbot|United Kingdom|-3.599167|50.529586
+s_7a05491b6d|Nafferton|United Kingdom|-0.386076|54.011223
+s_30ca871ac1|Nailsea & Backwell|United Kingdom|-2.750634|51.419408
+s_7e1a2df2dd|Nairn|United Kingdom|-3.872000|57.580246
+s_eab9abb601|Nantwich|United Kingdom|-2.518959|53.063572
+s_60021b092f|Narborough|United Kingdom|-1.203346|52.571293
+s_1f8615a500|Navigation Road|United Kingdom|-2.343417|53.395376
+s_1f669451e6|New Barnet|United Kingdom|-0.172997|51.648575
+s_b79b3157c4|New Beckenham|United Kingdom|-0.035273|51.416770
+s_64a0dd2e32|North Berwick|United Kingdom|-2.730742|56.057036
+s_5a8b9a5772|Northumberland Park (Tyne & Wear)|United Kingdom|-1.520037|55.033251
+s_5dca91cb50|Newbridge|United Kingdom|-3.142885|51.665815
+s_bd98136250|New Brighton|United Kingdom|-3.047965|53.437401
+s_c7eda8da45|Newcraighall|United Kingdom|-3.090843|55.933121
+s_a1d33619d1|North Dulwich|United Kingdom|-0.087917|51.454510
+s_1c22f4a3dd|Neath|United Kingdom|-3.807219|51.662361
+s_ef33f1e992|Needham Market|United Kingdom|1.055260|52.152590
+s_669b73edd7|Neilston|United Kingdom|-4.426952|55.783038
+s_5ba2d0366d|Neston|United Kingdom|-3.063076|53.291851
+s_2ed0118260|Nethertown|United Kingdom|-3.565838|54.456416
+s_bc897ed4bb|Netley|United Kingdom|-1.341903|50.874909
+s_3c3b9aa354|Newark North Gate|United Kingdom|-0.799855|53.081758
+s_469607f03a|Newbury Racecourse|United Kingdom|-1.307799|51.398461
+s_33dcd0ecec|Newbury|United Kingdom|-1.322861|51.397649
+s_5c1b65da6b|New Clee|United Kingdom|-0.060813|53.574379
+s_6ed4b03bc2|Newhaven Harbour|United Kingdom|0.054993|50.789792
+s_7f294e316b|Newhaven Town|United Kingdom|0.054946|50.794856
+s_f6414bbfc2|New Lane|United Kingdom|-2.867716|53.611663
+s_f4bce4b06a|New Malden|United Kingdom|-0.255940|51.404075
+s_1c977cefbd|Newington|United Kingdom|0.668571|51.353342
+s_6ae656e4a5|Newport (Essex)|United Kingdom|0.215141|51.979870
+s_2d44202966|Newquay|United Kingdom|-5.075654|50.415095
+s_d74043be30|New Southgate|United Kingdom|-0.143038|51.614114
+s_c24df9ee40|New Cross Gate|United Kingdom|-0.040399|51.475128
+s_ff5ba7b219|New Holland|United Kingdom|-0.360213|53.701921
+s_aff2ac3b37|Ninian Park|United Kingdom|-3.201694|51.476616
+s_d5dd5d9a14|Nitshill|United Kingdom|-4.359959|55.811935
+s_09de03214f|North Llanrwst|United Kingdom|-3.802727|53.143822
+s_c9f4acba1a|Northallerton|United Kingdom|-1.441273|54.333072
+s_c00437a872|Nelson|United Kingdom|-2.213759|53.835006
+s_e4b5e19b02|Northumberland Park|United Kingdom|-0.053932|51.601969
+s_b8539ccf3e|New Milton|United Kingdom|-1.657813|50.755753
+s_28ef5a5220|Northampton|United Kingdom|-0.906653|52.237500
+s_0115c0d3eb|Nuneaton|United Kingdom|-1.463875|52.526371
+s_c32f5f2706|Norbury|United Kingdom|-0.121926|51.411446
+s_6149c62979|Normanton|United Kingdom|-1.423401|53.700519
+s_1c57185456|Norwood Junction|United Kingdom|-0.075221|51.397019
+s_065e02c6be|New Pudsey|United Kingdom|-1.680792|53.804484
+s_04b832e35b|North Queensferry|United Kingdom|-3.394585|56.012501
+s_55bab49ecc|Narberth|United Kingdom|-4.727175|51.799369
+s_6358ae9b38|Norbiton|United Kingdom|-0.284025|51.412358
+s_21bd39a63b|Norwich|United Kingdom|1.306820|52.627154
+s_1393218769|Bristol Brabazon|United Kingdom|-2.580371|51.517582
+s_49d65ace31|Normans Bay|United Kingdom|0.389462|50.826104
+s_f7917ecb41|Northfield|United Kingdom|-1.965851|52.408192
+s_cffb8335ce|Northfleet|United Kingdom|0.324334|51.445846
+s_e5e23a1ca3|North Sheen|United Kingdom|-0.287876|51.465155
+s_1c852cde5c|Newsham|United Kingdom|-1.523900|55.102840
+s_ad6580e5d7|Newton St Cyres|United Kingdom|-3.589389|50.778928
+s_ee2ad0f726|North Camp|United Kingdom|-0.731199|51.275795
+s_93e721a854|Northolt Park|United Kingdom|-0.359466|51.557540
+s_6d105f18a7|Netherfield|United Kingdom|-1.079850|52.961411
+s_610fe97597|Northwich|United Kingdom|-2.496917|53.261451
+s_d424601278|Nottingham|United Kingdom|-1.146382|52.947074
+s_9a8d70ec51|North Road|United Kingdom|-1.553950|54.536200
+s_44252b91e1|Nunhead|United Kingdom|-0.052273|51.466828
+s_bbca839b06|Nunthorpe|United Kingdom|-1.169449|54.527881
+s_b101d6533f|Nutbourne|United Kingdom|-0.882945|50.846070
+s_4b2f456446|Nutfield|United Kingdom|-0.132531|51.226814
+s_f8272e66a7|North Walsham|United Kingdom|1.384454|52.816886
+s_36e0c08c3e|New Cumnock|United Kingdom|-4.182613|55.402051
+s_05b7f5993c|Newcourt|United Kingdom|-3.472784|50.705042
+s_cf4b76829b|New Cross|United Kingdom|-0.032426|51.476344
+s_593ccab408|Newcastle|United Kingdom|-1.617280|54.968402
+s_255d408798|New Eltham|United Kingdom|0.070533|51.438060
+s_3485f462ee|North Wembley|United Kingdom|-0.303984|51.562596
+s_38a463d43e|New Hythe|United Kingdom|0.454930|51.313003
+s_51625caadd|New Mills Central|United Kingdom|-2.005671|53.364842
+s_0dd052192b|New Mills Newtown|United Kingdom|-2.008525|53.359628
+s_c560f08b90|Newmarket|United Kingdom|0.406208|52.237944
+s_7b31803e94|Newport (S Wales)|United Kingdom|-3.000543|51.588789
+s_114a44e70c|Newark Castle|United Kingdom|-0.813160|53.080004
+s_28cb088226|Newstead|United Kingdom|-1.221788|53.069982
+s_6438444f79|Newton Aycliffe|United Kingdom|-1.589645|54.613703
+s_988c8401c6|Newtongrange|United Kingdom|-3.069366|55.866997
+s_70ab506285|Newton for Hyde|United Kingdom|-2.067142|53.456380
+s_b5a006fb40|Newton (S Lanarks)|United Kingdom|-4.133055|55.818778
+s_135bac3076|Newtonmore|United Kingdom|-4.119109|57.059146
+s_1158f363bf|Newton-le-Willows|United Kingdom|-2.613598|53.453061
+s_570b367be3|Newton-on-Ayr|United Kingdom|-4.625826|55.474053
+s_26a54f017a|Newtown (Powys)|United Kingdom|-3.311392|52.512314
+s_8f6a11c334|Oakham|United Kingdom|-0.734171|52.672215
+s_9c1b30e02c|Oakengates|United Kingdom|-2.450194|52.693398
+s_69fb7479d4|Oban|United Kingdom|-5.473932|56.412487
+s_25b74149e6|Ockendon|United Kingdom|0.290469|51.521992
+s_e97a1e2a97|Ockley|United Kingdom|-0.336014|51.151512
+s_ad7413e7ca|Okehampton Interchange|United Kingdom|-3.975926|50.743464
+s_172212f5b2|Okehampton|United Kingdom|-3.996215|50.732380
+s_23e145634c|Oakleigh Park|United Kingdom|-0.166209|51.637678
+s_3b0311d45c|Oldfield Park|United Kingdom|-2.380508|51.379231
+s_b675ed55d7|Old Roan|United Kingdom|-2.951072|53.486895
+s_0706d287be|Old Street|United Kingdom|-0.088535|51.525832
+s_1167a43cf0|Old Hill|United Kingdom|-2.056191|52.470933
+s_183cb66652|Olton|United Kingdom|-1.804309|52.438511
+s_8cb6a72b32|Overpool|United Kingdom|-2.924061|53.284047
+s_b1e3f4baa3|Ore|United Kingdom|0.591568|50.866949
+s_b6b1967ffe|Orrell Park|United Kingdom|-2.963315|53.461898
+s_a147da3d18|Ormskirk|United Kingdom|-2.881193|53.569273
+s_bfa8ab509a|Orpington|United Kingdom|0.089091|51.373296
+s_5987de2957|Orrell|United Kingdom|-2.708837|53.530312
+s_264f85b138|Otford|United Kingdom|0.196779|51.313158
+s_3bf2cdffe7|Oulton Broad North|United Kingdom|1.715711|52.477761
+s_73e567e91b|Oulton Broad South|United Kingdom|1.707659|52.469603
+s_ac49189558|Outwood|United Kingdom|-1.510400|53.715287
+s_5bb285ddb9|Overton|United Kingdom|-1.259268|51.254294
+s_36013f8720|Oxenholme Lake District|United Kingdom|-2.721870|54.304927
+s_ef0288bbf9|Oxford|United Kingdom|-1.270153|51.753496
+s_63a52214cd|Oxford Parkway|United Kingdom|-1.274486|51.804071
+s_90bc4791d8|Oxshott|United Kingdom|-0.362419|51.336396
+s_c201824841|Oxted|United Kingdom|-0.004833|51.257908
+s_9cd0a56114|Padgate|United Kingdom|-2.556811|53.405789
+s_2d1836a26c|London Paddington|United Kingdom|-0.176174|51.515996
+s_0a60d27689|Paignton|United Kingdom|-3.564876|50.434719
+s_3f09c7b848|Palmers Green|United Kingdom|-0.110437|51.618314
+s_516b827a34|Pangbourne|United Kingdom|-1.090470|51.485401
+s_d41f5dca43|Pannal|United Kingdom|-1.533467|53.958324
+s_1a5b6f95f0|Parbold|United Kingdom|-2.770748|53.590754
+s_2fa95a6738|Par|United Kingdom|-4.704675|50.355327
+s_76dfa40662|Parson Street|United Kingdom|-2.607742|51.433319
+s_d330ae8331|Parton|United Kingdom|-3.580800|54.570369
+s_893f30a819|Patchway|United Kingdom|-2.562689|51.525933
+s_05a6e1566d|Patterton|United Kingdom|-4.335298|55.790611
+s_9f0b3c6419|Peterborough|United Kingdom|-0.249837|52.574975
+s_4c4cf1f57b|Pemberton|United Kingdom|-2.670354|53.530408
+s_93078feb2a|Portchester|United Kingdom|-1.124240|50.848750
+s_1835402787|Queens Road Peckham|United Kingdom|-0.057313|51.473566
+s_0747d135a4|Peckham Rye|United Kingdom|-0.069414|51.470034
+s_03b8bbcfb7|Peartree|United Kingdom|-1.473214|52.896995
+s_6de5b0a22d|Pegswood|United Kingdom|-1.644166|55.178129
+s_0fe1c915b4|Pembroke Dock|United Kingdom|-4.938048|51.693913
+s_b3d7ec491c|Pembroke|United Kingdom|-4.906023|51.672945
+s_e860cc210c|Penarth|United Kingdom|-3.174441|51.435889
+s_ff54e84801|Pencoed|United Kingdom|-3.500479|51.524608
+s_a9b4069f0f|Penge West|United Kingdom|-0.060840|51.417555
+s_2ea3a1f1fd|Pengam|United Kingdom|-3.230100|51.670455
+s_ec11c7b4e1|Penhelig|United Kingdom|-4.035025|52.545686
+s_36ea193903|Penistone|United Kingdom|-1.622781|53.525546
+s_12bf6ecc7f|Penmere|United Kingdom|-5.083193|50.150331
+s_b3501cfabc|Penychain|United Kingdom|-4.338722|52.902883
+s_0f33389b6d|Penzance|United Kingdom|-5.532565|50.121674
+s_8f43b29258|Perranwell|United Kingdom|-5.112069|50.216579
+s_6e6b7ff18b|Pershore|United Kingdom|-2.071537|52.130555
+s_739701bb51|Perth|United Kingdom|-3.439698|56.392094
+s_e96da861d3|Petts Wood|United Kingdom|0.074481|51.388619
+s_8b7f266b9d|Pewsey|United Kingdom|-1.770675|51.342193
+s_8651226c6d|Portsmouth Harbour|United Kingdom|-1.107840|50.796962
+s_c59b35cd91|Priesthill & Darnley|United Kingdom|-4.342895|55.812172
+s_d29fb3440d|Pilning|United Kingdom|-2.627112|51.556627
+s_cf86c1b425|Pinhoe|United Kingdom|-3.469333|50.737785
+s_5e4381bf33|Pitsea|United Kingdom|0.506293|51.560359
+s_f937e2ff52|Park Street|United Kingdom|-0.340276|51.725458
+s_28261bd44e|Paddock Wood|United Kingdom|0.389149|51.182267
+s_b0f5f04027|Pollokshields East|United Kingdom|-4.268603|55.841067
+s_d005d9c584|Pollokshields West|United Kingdom|-4.275753|55.837699
+s_5913816dc4|Pollokshaws East|United Kingdom|-4.286885|55.824641
+s_76a7d1bb7c|Pollokshaws West|United Kingdom|-4.301606|55.823827
+s_1e8529cd44|Plumpton|United Kingdom|-0.060181|50.928663
+s_a83077f5ab|Plumstead|United Kingdom|0.084257|51.489795
+s_4edc133bca|Plockton|United Kingdom|-5.665999|57.333565
+s_b1653a3d07|Pleasington|United Kingdom|-2.544124|53.730959
+s_01ec46569a|Portlethen|United Kingdom|-2.126611|57.061376
+s_477ec494af|Poulton-le-Fylde|United Kingdom|-2.990624|53.848426
+s_9ad26b5667|Pluckley|United Kingdom|0.747396|51.156473
+s_54c1bbfa84|Plumley|United Kingdom|-2.419662|53.274674
+s_09a9c0112e|Plymouth|United Kingdom|-4.143320|50.377827
+s_e7dfac744f|Pembrey & Burry Port|United Kingdom|-4.247841|51.683528
+s_9eeaab40bb|Penally|United Kingdom|-4.722055|51.658919
+s_7f9fc4271b|Ponders End|United Kingdom|-0.035080|51.642256
+s_76264f3b8f|Penge East|United Kingdom|-0.054220|51.419334
+s_d5a9061952|Penkridge|United Kingdom|-2.119294|52.723499
+s_54782d7d66|Penmaenmawr|United Kingdom|-3.923511|53.270465
+s_25a11376de|Penrhiwceiber|United Kingdom|-3.359944|51.669922
+s_fcf414860b|Penshurst|United Kingdom|0.173472|51.197338
+s_2366368161|Pontarddulais|United Kingdom|-4.045543|51.717621
+s_9682390439|Penrith North Lakes|United Kingdom|-2.758881|54.661805
+s_9ae6c4a8fb|Pontlottyn|United Kingdom|-3.278956|51.746632
+s_20cd8fe4e9|Pentre-Bach|United Kingdom|-3.362321|51.725014
+s_3796a7619e|Pantyffynnon|United Kingdom|-3.997429|51.778878
+s_bb52e9ca6b|Penyffordd|United Kingdom|-3.054838|53.143089
+s_71f0d65a4f|Pont-y-Pant|United Kingdom|-3.862721|53.065132
+s_dcb29bbceb|Pokesdown|United Kingdom|-1.825102|50.731088
+s_797b29b3b5|Polegate|United Kingdom|0.245140|50.821245
+s_c1be531a55|Polmont|United Kingdom|-3.714973|55.984737
+s_31471a943b|Polsloe Bridge|United Kingdom|-3.501947|50.731281
+s_d11d02d41f|Pontypool & New Inn|United Kingdom|-3.014236|51.697964
+s_c3badbefc1|Pontyclun|United Kingdom|-3.392918|51.523768
+s_f5d05e490f|Poole|United Kingdom|-1.983318|50.719428
+s_2557d52767|Poppleton|United Kingdom|-1.148597|53.975898
+s_00a477cab3|Porth|United Kingdom|-3.407188|51.612537
+s_60a276c974|Possilpark & Parkhouse|United Kingdom|-4.258513|55.890145
+s_bd88d2ca89|Potters Bar|United Kingdom|-0.192605|51.697067
+s_7e58078c8c|Poynton|United Kingdom|-2.134410|53.350384
+s_4e7bc114bc|Prestonpans|United Kingdom|-2.974768|55.953099
+s_e16aff7b47|Prees|United Kingdom|-2.689663|52.899305
+s_dc91064435|Prescot|United Kingdom|-2.799171|53.423558
+s_5f18432234|Penrhyndeudraeth|United Kingdom|-4.064562|52.928826
+s_bf309dde5f|Princes Risborough|United Kingdom|-0.843881|51.717860
+s_03b903af81|Prittlewell|United Kingdom|0.710676|51.550687
+s_340d309d52|Preston Park|United Kingdom|-0.155168|50.845944
+s_b850a7dccc|Preston|United Kingdom|-2.708128|53.756859
+s_af77f190b0|Porthmadog|United Kingdom|-4.134446|52.930917
+s_d0a864c058|Portsmouth Arms|United Kingdom|-3.950579|50.957002
+s_bba42ea15e|Prudhoe|United Kingdom|-1.864866|54.965828
+s_f9ac5635e8|Perry Barr|United Kingdom|-1.901960|52.516486
+s_6a4cb4b3b8|Penryn|United Kingdom|-5.111607|50.170713
+s_63c4268540|Prestbury|United Kingdom|-2.145482|53.293383
+s_bf3565b805|Portsmouth & Southsea|United Kingdom|-1.090911|50.798495
+s_a2b6ce5b97|Portslade|United Kingdom|-0.205336|50.835683
+s_845352d0e6|Port Sunlight|United Kingdom|-2.998029|53.349251
+s_bc0d7068aa|Paisley Canal|United Kingdom|-4.424117|55.840077
+s_a4f0b2f289|Paisley Gilmour Street|United Kingdom|-4.424506|55.847350
+s_b9de17fbbd|Paisley St James|United Kingdom|-4.442443|55.852118
+s_5238e9594d|Pensarn (Gwynedd)|United Kingdom|-4.112160|52.830706
+s_2ec8c6a05b|Prestatyn|United Kingdom|-3.407132|53.336498
+s_264583945a|Parkstone (Dorset)|United Kingdom|-1.947956|50.722979
+s_e4b44572a2|Port Talbot Parkway|United Kingdom|-3.781314|51.591718
+s_a3f04138e2|Partick|United Kingdom|-4.308806|55.869888
+s_db6fe50c6b|Pontefract Baghill|United Kingdom|-1.303353|53.691882
+s_3c08044353|Pontefract Monkhill|United Kingdom|-1.303690|53.698984
+s_26fb6c9e4b|Pontefract Tanshelf|United Kingdom|-1.318915|53.694128
+s_fcbb37c2e9|Port Glasgow|United Kingdom|-4.689826|55.933515
+s_6fb45dc8ea|Pitlochry|United Kingdom|-3.735570|56.702501
+s_f6f2c36d6e|Patricroft|United Kingdom|-2.358245|53.484777
+s_dad5b58567|Petersfield|United Kingdom|-0.941137|51.006726
+s_8f33641f03|Portway Park & Ride|United Kingdom|-2.687559|51.488108
+s_0bae47757d|Pontypridd|United Kingdom|-3.341375|51.599370
+s_4ce5346a15|Pulborough|United Kingdom|-0.516558|50.957359
+s_67d8b1e0f9|Purfleet|United Kingdom|0.236767|51.481013
+s_ca8bbcc3c4|Purley|United Kingdom|-0.114035|51.337579
+s_cfece05e67|Purley Oaks|United Kingdom|-0.098856|51.347046
+s_0edfe63c3c|Putney|United Kingdom|-0.216475|51.461303
+s_76c11a6792|Pevensey & Westham|United Kingdom|0.324807|50.815799
+s_b39910b193|Pevensey Bay|United Kingdom|0.342907|50.817461
+s_71fbaab9d7|Prestwick|United Kingdom|-4.615156|55.501698
+s_57df8b73aa|Prestwick Intl Airport|United Kingdom|-4.614170|55.509036
+s_4e2a9fd308|Pwllheli|United Kingdom|-4.416698|52.887834
+s_bb67c86413|Polesworth|United Kingdom|-1.610540|52.625832
+s_465f88e2ba|Pen-y-Bont|United Kingdom|-3.321931|52.273943
+s_8d983301d1|Pye Corner|United Kingdom|-3.041212|51.581476
+s_143f971454|Pyle|United Kingdom|-3.698052|51.525735
+s_e098f4e4c5|Quintrell Downs|United Kingdom|-5.028491|50.404055
+s_3b0af47656|Queens Park (London)|United Kingdom|-0.204985|51.533966
+s_e10906f9cb|Queenstown Road (Battersea)|United Kingdom|-0.146678|51.474968
+s_e9bd179142|Quakers Yard|United Kingdom|-3.322800|51.660725
+s_7769d2b55b|Queenborough|United Kingdom|0.749666|51.415637
+s_4048273cad|Queens Park (Glasgow)|United Kingdom|-4.266750|55.835304
+s_6228ef902e|Radlett|United Kingdom|-0.317244|51.685188
+s_91390e59db|Radcliffe (Notts)|United Kingdom|-1.037328|52.948785
+s_5bf58ab5e1|Radyr|United Kingdom|-3.248353|51.516323
+s_b83f29178e|Rainham (Kent)|United Kingdom|0.611337|51.366306
+s_e906899b43|Ramsgate|United Kingdom|1.406467|51.340805
+s_ad6e6467f8|Rannoch|United Kingdom|-4.576870|56.686046
+s_b5ed557573|Rauceby|United Kingdom|-0.456606|52.985205
+s_dfe1427d8f|Rawcliffe|United Kingdom|-0.960863|53.689041
+s_5114ad8d33|Rayleigh|United Kingdom|0.599983|51.589293
+s_80786723e8|Raynes Park|United Kingdom|-0.230151|51.409173
+s_855a6b9000|Ravensbourne|United Kingdom|-0.007557|51.414188
+s_acfd69b69b|Robertsbridge|United Kingdom|0.468783|50.984933
+s_fca55315c8|Robroyston|United Kingdom|-4.171366|55.887795
+s_1f9cc55c3b|Rochdale|United Kingdom|-2.153524|53.610307
+s_14f12f694b|Roche|United Kingdom|-4.830198|50.418542
+s_e49f47686e|Rochester|United Kingdom|0.506855|51.389652
+s_06dad46ee2|Rickmansworth|United Kingdom|-0.473282|51.640247
+s_b501563f90|Rectory Road|United Kingdom|-0.068267|51.558502
+s_ddfd2f767d|Reedham (Norfolk)|United Kingdom|1.559651|52.564504
+s_e58faeaeb3|Redditch|United Kingdom|-1.945543|52.306281
+s_2d95899624|Radley|United Kingdom|-1.240482|51.686206
+s_60f5294f42|Riddlesdown|United Kingdom|-0.099387|51.332486
+s_edfdbc6457|Reading|United Kingdom|-0.971849|51.458786
+s_7029125029|Redbridge (Hants)|United Kingdom|-1.470160|50.919939
+s_30f73e3132|Redcar Central|United Kingdom|-1.070868|54.616227
+s_b5418704b5|Redcar East|United Kingdom|-1.052292|54.609252
+s_7e295bf24e|Reading Green Park|United Kingdom|-1.001389|51.426667
+s_825de5e9ec|Reading West|United Kingdom|-0.990129|51.455501
+s_385b0dd79c|Redhill|United Kingdom|-0.165900|51.240201
+s_6ee359d23d|Reddish North|United Kingdom|-2.156255|53.449411
+s_ff85d9a3ab|Reddish South|United Kingdom|-2.158764|53.435925
+s_941afae08e|Redland|United Kingdom|-2.599123|51.468386
+s_9aeae06abd|Redruth|United Kingdom|-5.225915|50.233253
+s_6af0d021a4|Reedham (Surrey)|United Kingdom|-0.123416|51.331120
+s_e6c375fc2f|Reigate|United Kingdom|-0.203825|51.241958
+s_1221c94036|Renton|United Kingdom|-4.586126|55.970431
+s_4d269a59ef|Reston|United Kingdom|-2.192660|55.849850
+s_4a4fdef184|Roughton Road|United Kingdom|1.299794|52.918020
+s_3785642989|Ravenglass|United Kingdom|-3.408814|54.355707
+s_3159bad907|Rainhill|United Kingdom|-2.766400|53.417122
+s_0d77235f80|Rhiwbina|United Kingdom|-3.213965|51.521180
+s_b01281c4dc|Rhoose|United Kingdom|-3.349384|51.387066
+s_ad61f8a9c0|Rhosneigr|United Kingdom|-4.506642|53.234838
+s_d6aeafde2b|Rhyl|United Kingdom|-3.489105|53.318422
+s_463cf09ea1|Rhymney|United Kingdom|-3.289298|51.758837
+s_730ef395d8|Ribblehead|United Kingdom|-2.360856|54.205845
+s_5bfbad3345|Rice Lane|United Kingdom|-2.962318|53.457771
+s_1233723413|Richmond (London)|United Kingdom|-0.301558|51.463061
+s_41557314e7|Ridgmont|United Kingdom|-0.594557|52.026403
+s_70d7a2e118|Riding Mill|United Kingdom|-1.971555|54.948736
+s_58887ae7bd|Risca & Pontymister|United Kingdom|-3.092209|51.605847
+s_610529c2bc|Rishton|United Kingdom|-2.420158|53.763815
+s_29839c90b1|Ramsgreave & Wilpshire|United Kingdom|-2.478135|53.779776
+s_282efd03ec|Rainford|United Kingdom|-2.789469|53.517105
+s_b222d582ac|Rainham (London)|United Kingdom|0.190634|51.516723
+s_6416005d11|Roby|United Kingdom|-2.855934|53.410041
+s_1ee6561321|Rochford|United Kingdom|0.702303|51.581729
+s_452668d146|Rock Ferry|United Kingdom|-3.010826|53.372650
+s_7b8ccb4d4e|Rogart|United Kingdom|-4.158185|57.988712
+s_dc41c1c61e|Rogerstone|United Kingdom|-3.066612|51.595616
+s_96f4be06c4|Rose Hill Marple|United Kingdom|-2.076521|53.396223
+s_f2fe0fa515|Rolleston|United Kingdom|-0.899675|53.065283
+s_57c3c5c023|Roman Bridge|United Kingdom|-3.921648|53.044415
+s_ed86ef578e|Romford|United Kingdom|0.183237|51.574829
+s_e4e3106887|Romiley|United Kingdom|-2.089326|53.414012
+s_10a1c47caf|Romsey|United Kingdom|-1.493143|50.992529
+s_17b0b9c7a4|Roose|United Kingdom|-3.194569|54.115165
+s_289ac4d881|Rose Grove|United Kingdom|-2.282796|53.786193
+s_1c7178e4a0|Rosyth|United Kingdom|-3.427306|56.045517
+s_465b2161e3|Rotherham Central|United Kingdom|-1.360435|53.432253
+s_075476bc3f|Rowley Regis|United Kingdom|-2.030875|52.477326
+s_291dccde86|Roy Bridge|United Kingdom|-4.837242|56.888364
+s_297350cb07|Roydon|United Kingdom|0.036252|51.775487
+s_26f416670d|Royston|United Kingdom|-0.026921|52.053080
+s_185ad91582|Ruskington|United Kingdom|-0.380762|53.041463
+s_523211d030|Retford|United Kingdom|-0.947884|53.315154
+s_6fe716dcd0|Rotherhithe|United Kingdom|-0.052048|51.500817
+s_78f4659a87|Rutherglen|United Kingdom|-4.212104|55.830592
+s_0386b30bb2|Ravensthorpe|United Kingdom|-1.655579|53.675525
+s_9fc64500c2|Ruabon|United Kingdom|-3.043139|52.987135
+s_42d15cf4d3|Rufford|United Kingdom|-2.807841|53.634463
+s_4ea38d9481|Rugby|United Kingdom|-1.250484|52.379094
+s_3a3a1e3066|Rugeley Trent Valley|United Kingdom|-1.929851|52.769656
+s_85a1da338b|Rugeley Town|United Kingdom|-1.936840|52.754377
+s_65b61a36a7|Runcorn|United Kingdom|-2.739251|53.338695
+s_e189e73dcb|Runcorn East|United Kingdom|-2.665697|53.327568
+s_724191844c|Ruswarp|United Kingdom|-0.627772|54.470191
+s_91ec03ff51|Rowlands Castle|United Kingdom|-0.957471|50.892172
+s_93ac75a178|Ryde Esplanade|United Kingdom|-1.159616|50.732868
+s_6c800f2ce3|Ryde Pier Head|United Kingdom|-1.160127|50.739185
+s_ebd970c3d8|Ryder Brow|United Kingdom|-2.173088|53.456579
+s_4ed1986765|Ryde St Johns Road|United Kingdom|-1.156566|50.724366
+s_1d12a48052|Rye|United Kingdom|0.730695|50.952370
+s_9bb0d12f98|Rye House|United Kingdom|0.005628|51.769413
+s_d9b17ba628|Sandal & Agbrigg|United Kingdom|-1.481419|53.663078
+s_bc85b31ac7|South Acton|United Kingdom|-0.270157|51.499695
+s_8644d5b951|St Andrews Road|United Kingdom|-2.696313|51.512771
+s_8eeb69e3b0|Saltaire|United Kingdom|-1.790480|53.838493
+s_0742fa5533|Salfords (Surrey)|United Kingdom|-0.162489|51.201748
+s_03542039a6|Salhouse|United Kingdom|1.391416|52.675575
+s_22541b91be|Salwick|United Kingdom|-2.817038|53.781540
+s_61e7deee0d|Sandhills|United Kingdom|-2.991490|53.429937
+s_a80ca12c9d|Sankey for Penketh|United Kingdom|-2.650470|53.392461
+s_69c40ea316|Sanquhar|United Kingdom|-3.924519|55.370168
+s_25ce13bc5e|Sarn|United Kingdom|-3.589912|51.538716
+s_f88bc49f2b|Saltash|United Kingdom|-4.209113|50.407357
+s_1acfdfbc95|Saxilby|United Kingdom|-0.664039|53.267204
+s_6e85e33fed|Sandbach|United Kingdom|-2.393505|53.150168
+s_3d9d81f571|Sawbridgeworth|United Kingdom|0.160411|51.814348
+s_d1dda638fb|Southbourne|United Kingdom|-0.908107|50.848277
+s_0cf3752c21|South Bermondsey|United Kingdom|-0.054678|51.488136
+s_8e30ca4a81|Saltburn|United Kingdom|-0.974133|54.583451
+s_6322f2f39f|Stallingborough|United Kingdom|-0.183667|53.587095
+s_e681da7b48|Southbury|United Kingdom|-0.052437|51.648705
+s_a9a870a6e3|Stalybridge|United Kingdom|-2.062742|53.484579
+s_36502a6317|Scarborough|United Kingdom|-0.405703|54.279792
+s_27aa666be5|Scunthorpe|United Kingdom|-0.650980|53.586175
+s_1bfd0348e8|South Croydon|United Kingdom|-0.093457|51.362965
+s_8fa2415bfc|Scotscalder|United Kingdom|-3.552050|58.482991
+s_706326259d|Scotstounhill|United Kingdom|-4.352888|55.885141
+s_4562086462|Silverdale|United Kingdom|-2.803842|54.169909
+s_7b13642591|Sudbury Hill Harrow|United Kingdom|-0.335803|51.558465
+s_93aa080e2f|Sudbury & Harrow Road|United Kingdom|-0.315468|51.554398
+s_5ff903d3d4|Sandling|United Kingdom|1.066043|51.090371
+s_838a62d9a5|Swindon|United Kingdom|-1.785511|51.565472
+s_1c8351a6d1|Sandplace|United Kingdom|-4.464480|50.386753
+s_85d670171e|Saundersfoot|United Kingdom|-4.716583|51.722091
+s_4a6bbaf990|Sanderstead|United Kingdom|-0.093678|51.348283
+s_f6d9efb914|Seaford|United Kingdom|0.100134|50.772844
+s_dcb778d5d4|Seaham|United Kingdom|-1.346337|54.839056
+s_03b168c259|Seamer|United Kingdom|-0.417030|54.240752
+s_1d55f2a732|Seascale|United Kingdom|-3.484511|54.395875
+s_e1d4cb85c0|Seer Green|United Kingdom|-0.607818|51.609845
+s_c6049f76d8|Sellafield|United Kingdom|-3.510456|54.416585
+s_f0ac2dfccc|Selby|United Kingdom|-1.063786|53.782785
+s_08b62f77ab|Selhurst|United Kingdom|-0.088300|51.391927
+s_8ec769a3f5|Selling|United Kingdom|0.940870|51.277355
+s_0ed536e36b|South Elmsall|United Kingdom|-1.284858|53.594608
+s_07b43f8c85|Selly Oak|United Kingdom|-1.935814|52.441982
+s_2871f98d6d|Sea Mills|United Kingdom|-2.649949|51.479993
+s_9bacfcb28e|Southease|United Kingdom|0.030641|50.831265
+s_b9eb279077|Seaton Carew|United Kingdom|-1.200429|54.658312
+s_3ab37e1b79|Settle|United Kingdom|-2.280714|54.066914
+s_1f8c42c74c|Seven Sisters|United Kingdom|-0.075270|51.582268
+s_897b21922e|Severn Tunnel Junction|United Kingdom|-2.777891|51.584677
+s_20447089de|Seaforth & Litherland|United Kingdom|-3.005623|53.466268
+s_b32bb93fce|South Greenford|United Kingdom|-0.336704|51.533749
+s_f13c9c5e37|Sugar Loaf|United Kingdom|-3.686949|52.082270
+s_e6a0a2a990|Shadwell|United Kingdom|-0.056934|51.511284
+s_08d26a43ea|Shalford (Surrey)|United Kingdom|-0.566804|51.214323
+s_b39ac42a15|Shirehampton|United Kingdom|-2.679275|51.484350
+s_c49a5f6b93|Shanklin|United Kingdom|-1.179834|50.633910
+s_da7f68d9a9|Shawford|United Kingdom|-1.327774|51.022125
+s_8bf9f1c781|Sherburn-in-Elmet|United Kingdom|-1.232684|53.797152
+s_cda601b58f|Shoeburyness|United Kingdom|0.795345|51.530973
+s_eef09bfa64|Shildon|United Kingdom|-1.636605|54.626165
+s_74203f5255|Sheffield|United Kingdom|-1.462111|53.378220
+s_4d608d2198|Shelford (Cambs)|United Kingdom|0.139981|52.148828
+s_15d8fc6722|Shenfield|United Kingdom|0.329851|51.630877
+s_88bbce1b45|Shepperton|United Kingdom|-0.446786|51.396805
+s_28d8d1d4a5|Sherborne|United Kingdom|-2.513073|50.944022
+s_4b2a268c62|Shifnal|United Kingdom|-2.371840|52.666071
+s_8b008c59c3|Shieldmuir|United Kingdom|-3.956990|55.777491
+s_a5a9949e1b|Shirley|United Kingdom|-1.845180|52.403421
+s_ac20ec86e9|St Helier (London)|United Kingdom|-0.198771|51.389901
+s_fc576db589|South Hampstead|United Kingdom|-0.178878|51.541432
+s_a268b6564c|Shenstone|United Kingdom|-1.844202|52.639359
+s_702120953e|Sholing|United Kingdom|-1.364915|50.896754
+s_ae141c4590|Shotton|United Kingdom|-3.038424|53.212541
+s_a238f670e1|Shepherds Bush|United Kingdom|-0.217654|51.505285
+s_54bb856428|Shiplake|United Kingdom|-0.882602|51.511462
+s_90fcedb3f1|Shepreth|United Kingdom|0.031319|52.114162
+s_507dc07a7a|Shipley|United Kingdom|-1.773490|53.833052
+s_44d030d7c4|Shirebrook|United Kingdom|-1.202441|53.204243
+s_40ac09da0a|Shoreditch High Street|United Kingdom|-0.075246|51.523375
+s_51b1a94202|Sheringham|United Kingdom|1.210320|52.941427
+s_dc667bd29b|Shoreham-by-Sea (Sussex)|United Kingdom|-0.271720|50.834427
+s_2c9af570ce|Shireoaks|United Kingdom|-1.167991|53.324775
+s_6486f7e550|Shoreham (Kent)|United Kingdom|0.188890|51.332219
+s_8385c723a9|Sheerness-on-Sea|United Kingdom|0.758533|51.441061
+s_4b094bcee8|Shortlands|United Kingdom|0.001784|51.405801
+s_314283f7a4|Shrewsbury|United Kingdom|-2.749761|52.711928
+s_c576733431|Shettleston|United Kingdom|-4.160044|55.853537
+s_4879d50f37|Shotts|United Kingdom|-3.798319|55.818647
+s_00d02d85f0|Stonehaven|United Kingdom|-2.225297|56.966823
+s_c252499768|Shawfair|United Kingdom|-3.090224|55.917897
+s_92bb354ed2|Shawlands|United Kingdom|-4.292343|55.829213
+s_d22e3c1e47|Sidcup|United Kingdom|0.103795|51.433870
+s_f9790e2ac6|Silecroft|United Kingdom|-3.334441|54.225957
+s_16700209ca|Sileby|United Kingdom|-1.109989|52.731594
+s_7d741e3803|Singer|United Kingdom|-4.405486|55.907672
+s_14ee4629fb|Silver Street|United Kingdom|-0.067240|51.614688
+s_38538502de|Skegness|United Kingdom|0.334347|53.143179
+s_1c57ab80db|South Kenton|United Kingdom|-0.308462|51.570214
+s_4806924d44|Skewen|United Kingdom|-3.846509|51.661390
+s_abba8d3998|Skipton|United Kingdom|-2.025872|53.958687
+s_542fb87af3|Silkstone Common|United Kingdom|-1.563479|53.534917
+s_d1e0536409|Slade Green|United Kingdom|0.190491|51.467786
+s_807e532aec|Slateford|United Kingdom|-3.243457|55.926688
+s_b87c6d6758|Saltcoats|United Kingdom|-4.784290|55.633882
+s_45d9427eda|Sleaford|United Kingdom|-0.410347|52.995473
+s_3b86b3e800|Sleights|United Kingdom|-0.662481|54.461053
+s_04215dbdc6|Stanford-le-Hope|United Kingdom|0.423036|51.514364
+s_3cf1b1940b|Salford Crescent|United Kingdom|-2.275749|53.486587
+s_1216aa8e20|Salford Central|United Kingdom|-2.254841|53.483083
+s_e21b7cf1e9|Slough|United Kingdom|-0.591510|51.511880
+s_e14bff667f|Salisbury|United Kingdom|-1.806387|51.070548
+s_c2b30cfe19|Slaithwaite|United Kingdom|-1.881579|53.623830
+s_204911ab7f|Saltmarshe|United Kingdom|-0.809486|53.721924
+s_e1818b2c6b|Smallbrook Junction|United Kingdom|-1.154198|50.711102
+s_e90c4064e3|St Margarets (Herts)|United Kingdom|0.001269|51.787841
+s_0c72cba18a|Smithy Bridge|United Kingdom|-2.113502|53.633254
+s_5358c19563|South Merton|United Kingdom|-0.205157|51.402993
+s_8a664cb70c|South Milford|United Kingdom|-1.250529|53.782327
+s_2e10ec0a01|Southminster|United Kingdom|0.835193|51.660624
+s_07eafbd25c|Small Heath|United Kingdom|-1.859393|52.463762
+s_715c176306|Somerleyton|United Kingdom|1.652260|52.510231
+s_e7cdfa9b25|Smethwick Rolfe Street|United Kingdom|-1.970644|52.496385
+s_019f41bb52|Snaith|United Kingdom|-1.028460|53.693114
+s_5c97fb52e9|Sandhurst|United Kingdom|-0.804590|51.346931
+s_12c7aafd96|Sandown|United Kingdom|-1.162387|50.656871
+s_bca83bf2b0|Sundridge Park|United Kingdom|0.021446|51.413782
+s_fff7b444cd|Sunderland|United Kingdom|-1.382304|54.905340
+s_1d3c1be9f5|Sandwell & Dudley|United Kingdom|-2.011596|52.508659
+s_1286cfceca|Sandy|United Kingdom|-0.281190|52.124734
+s_5bbeab3edc|Stonegate|United Kingdom|0.363868|51.019968
+s_9368b9cbb2|Snodland|United Kingdom|0.448241|51.330231
+s_f16ce1d719|Snowdown|United Kingdom|1.213705|51.215300
+s_d6edb4f25c|Stratford-upon-Avon|United Kingdom|-1.716288|52.194248
+s_5729b7d9be|Stratford-upon-Avon Parkway|United Kingdom|-1.730842|52.206779
+s_0261d96052|Soham|United Kingdom|0.327700|52.334150
+s_229061a2ad|Sole Street|United Kingdom|0.378097|51.383146
+s_10a1f779bf|Solihull|United Kingdom|-1.788391|52.414391
+s_1a48566b09|Southampton Central|United Kingdom|-1.413596|50.907448
+s_3ee1e1f678|Southampton Airport Parkway|United Kingdom|-1.363097|50.950815
+s_81646dff79|Southport|United Kingdom|-3.002435|53.646519
+s_a3399f5526|Spalding|United Kingdom|-0.156884|52.788806
+s_2ab558de30|Spondon|United Kingdom|-1.411094|52.912219
+s_6533aed708|Spean Bridge|United Kingdom|-4.921607|56.890014
+s_8b96b8e020|Springfield|United Kingdom|-3.052448|56.294970
+s_b4083d2c90|Shippea Hill|United Kingdom|0.413345|52.430213
+s_3a2832ae44|Staplehurst|United Kingdom|0.550439|51.171467
+s_e3d719c2b2|Spital|United Kingdom|-2.993907|53.339937
+s_247c5f680f|Shepley|United Kingdom|-1.704928|53.588740
+s_fb19cb0a3f|Spooner Row|United Kingdom|1.086476|52.534997
+s_05ea6ef03e|Spring Road|United Kingdom|-1.837389|52.443416
+s_5f734ef421|Springburn|United Kingdom|-4.230534|55.881937
+s_80282f6ade|Shipton|United Kingdom|-1.592693|51.865654
+s_e2b44b3385|Squires Gate|United Kingdom|-3.050302|53.777332
+s_287ae9f304|South Ruislip|United Kingdom|-0.399259|51.556920
+s_60a8700c97|Stafford|United Kingdom|-2.122036|52.803890
+s_cdc4c4e98e|Staines|United Kingdom|-0.503164|51.432455
+s_ef627696a2|St Albans City|United Kingdom|-0.327538|51.750473
+s_210b6ee1c7|St Albans Abbey|United Kingdom|-0.342569|51.744733
+s_892a29a802|Stamford|United Kingdom|-0.480115|52.647832
+s_14cd18f18f|Stansted Airport|United Kingdom|0.260816|51.888591
+s_569cd4c496|Stansted Mountfitchet|United Kingdom|0.199781|51.901438
+s_1ca9b67a26|Starbeck|United Kingdom|-1.501130|53.998999
+s_9ab177c9ea|St Annes-on-the-Sea|United Kingdom|-3.029099|53.753032
+s_fd3ac6fa75|St Austell|United Kingdom|-4.789359|50.339517
+s_151131ca50|Staveley|United Kingdom|-2.818863|54.375533
+s_f43ae667fb|St Budeaux Ferry Road|United Kingdom|-4.186812|50.401392
+s_e3052c9bcc|St Budeaux Victoria Road|United Kingdom|-4.187403|50.402011
+s_845b68ce13|St Bees|United Kingdom|-3.591150|54.492532
+s_244083d35b|Stocksfield|United Kingdom|-1.916759|54.947048
+s_27c217cc31|St Columb Road|United Kingdom|-4.940755|50.398707
+s_b83239a01f|Strathcarron|United Kingdom|-5.428613|57.422733
+s_a38dd2afd7|Stone Crossing|United Kingdom|0.263771|51.451330
+s_14b8bc1154|St Denys|United Kingdom|-1.387759|50.922189
+s_f816047a06|Seaton Delaval|United Kingdom|-1.538211|55.074809
+s_be420bfc79|Stechford|United Kingdom|-1.811025|52.484821
+s_83cff14926|Steeton & Silsden|United Kingdom|-1.944720|53.900032
+s_dc5a059da3|Stepps|United Kingdom|-4.140808|55.890136
+s_d4a437aacc|St Erth|United Kingdom|-5.444252|50.170491
+s_c87136709f|Stevenage|United Kingdom|-0.207109|51.901688
+s_293d5d746a|Stewarton|United Kingdom|-4.518058|55.682154
+s_0fca351c93|Stratford (London)|United Kingdom|-0.003397|51.541895
+s_c98ba4ba07|Stratford International|United Kingdom|-0.008778|51.544828
+s_18fa427848|St Germans|United Kingdom|-4.308404|50.394275
+s_1a0be071c0|Southall|United Kingdom|-0.378610|51.505957
+s_9c83e49ccb|South Bank|United Kingdom|-1.176667|54.583830
+s_f806674729|Southend Central|United Kingdom|0.711727|51.537065
+s_da49d9a0ea|Southend Airport|United Kingdom|0.705050|51.568670
+s_6da90b1664|South Gyle|United Kingdom|-3.299476|55.936354
+s_e6db864182|St Helens Central|United Kingdom|-2.730305|53.453123
+s_61c5df8b61|St Helens Junction|United Kingdom|-2.700259|53.433726
+s_87460ddd5f|Southend East|United Kingdom|0.731815|51.538973
+s_8e52dcd808|Streethouse|United Kingdom|-1.400118|53.676154
+s_04487f76fa|Southend Victoria|United Kingdom|0.711501|51.541513
+s_0b91a1b03a|Southwick|United Kingdom|-0.235962|50.832516
+s_a7e7b9b5fb|Stirling|United Kingdom|-3.935620|56.119817
+s_a718239511|St Ives (Cornwall)|United Kingdom|-5.477912|50.209045
+s_19dda1dbd6|St James Park (Devon)|United Kingdom|-3.521994|50.731156
+s_700ef1739d|St James Street (London)|United Kingdom|-0.032918|51.580981
+s_9a597d343d|St Johns (London)|United Kingdom|-0.022719|51.469391
+s_7765c1fb94|St Keyne Wishing Well Halt|United Kingdom|-4.463520|50.423040
+s_08fd3c7f02|Stoke Mandeville|United Kingdom|-0.784086|51.787796
+s_4362dc30dc|Stoke Newington|United Kingdom|-0.072887|51.565233
+s_cfcba18f7f|Stockport|United Kingdom|-2.163013|53.405538
+s_440ea0c9e0|Stocksmoor|United Kingdom|-1.723248|53.594087
+s_6d9dfcaa90|Stoneleigh|United Kingdom|-0.248665|51.363401
+s_4735b5f8e0|St Leonards Warrior Square|United Kingdom|0.560279|50.855695
+s_c0e7c6812a|St Michaels|United Kingdom|-2.952798|53.375599
+s_57af277737|Stamford Hill|United Kingdom|-0.076682|51.574467
+s_b2c886726d|St Margarets (London)|United Kingdom|-0.320200|51.455236
+s_1272fdce2d|St Mary Cray|United Kingdom|0.106384|51.394749
+s_60ebc04347|Stonebridge Park|United Kingdom|-0.275828|51.544111
+s_262d2c599d|St Neots|United Kingdom|-0.247414|52.231568
+s_6cdac7273f|Sittingbourne|United Kingdom|0.734684|51.341977
+s_2a28056a0f|Stonehouse|United Kingdom|-2.279499|51.745888
+s_5f139f4ae9|Stanlow & Thornton|United Kingdom|-2.842051|53.278363
+s_55f88e20b9|Stockton|United Kingdom|-1.318543|54.569622
+s_f750cdc3fd|Stoke-on-Trent|United Kingdom|-2.180987|53.007980
+s_9b9bd75d2c|Stone|United Kingdom|-2.155041|52.908326
+s_2aaa523260|South Tottenham|United Kingdom|-0.072103|51.580372
+s_beb01e853a|Stow|United Kingdom|-2.866885|55.692315
+s_27f6b73fb0|London St Pancras International|United Kingdom|-0.127189|51.532390
+s_839a4c806d|Stapleton Road|United Kingdom|-2.566217|51.467507
+s_ee7cde35a9|Stourbridge Junction|United Kingdom|-2.133847|52.447587
+s_5959857542|Stourbridge Town|United Kingdom|-2.141818|52.455579
+s_8287e6dc4f|Starcross|United Kingdom|-3.447704|50.627798
+s_4fe54b8a2c|Streatham|United Kingdom|-0.131550|51.425808
+s_2309845a75|Streatham Common|United Kingdom|-0.136010|51.418730
+s_127000cc61|Streatham Hill|United Kingdom|-0.127160|51.438193
+s_9dc66e3bac|Strines|United Kingdom|-2.033916|53.375039
+s_5d414d7ff0|Stromeferry|United Kingdom|-5.551161|57.352298
+s_5b546cad0c|Stranraer|United Kingdom|-5.024737|54.909602
+s_a767c8d087|Strood|United Kingdom|0.500188|51.396549
+s_747f79a7e6|Stroud (Glos)|United Kingdom|-2.219383|51.744622
+s_51c3d63615|Strawberry Hill|United Kingdom|-0.339358|51.438963
+s_eecc3422b1|Sutton Parkway|United Kingdom|-1.245568|53.114093
+s_3bff52e4d1|Sturry|United Kingdom|1.122255|51.301069
+s_dd792b35ae|Stevenston|United Kingdom|-4.750790|55.634279
+s_c0b8c2c431|Stowmarket|United Kingdom|1.000005|52.189713
+s_300a6d70c8|Stewartby|United Kingdom|-0.520692|52.069080
+s_18e67f5ce7|Styal|United Kingdom|-2.240456|53.348330
+s_9996f9d0a3|Sudbury (Suffolk)|United Kingdom|0.735444|52.036278
+s_6a4bc2ca15|Summerston|United Kingdom|-4.291539|55.898836
+s_97ae46a7fc|Sunbury|United Kingdom|-0.417783|51.418313
+s_3844e8f51e|Saunderton|United Kingdom|-0.825468|51.675903
+s_bbee58c9e1|Sunningdale|United Kingdom|-0.633041|51.391940
+s_e82d7f6d86|Sunnymeads|United Kingdom|-0.559374|51.470288
+s_bd8ff83354|Surbiton|United Kingdom|-0.303958|51.392460
+s_067cdeded8|Surrey Quays|United Kingdom|-0.047519|51.493196
+s_d7619ed99d|Sutton Coldfield|United Kingdom|-1.824844|52.564942
+s_59dae093db|Sutton (London)|United Kingdom|-0.191215|51.359533
+s_2bdb236d6b|Sutton Common|United Kingdom|-0.196343|51.374891
+s_ba1c8bb2ce|Seven Kings|United Kingdom|0.097100|51.564026
+s_8659666f2d|Sevenoaks|United Kingdom|0.181669|51.276865
+s_9dd7b77dab|Severn Beach|United Kingdom|-2.664477|51.560027
+s_3de8e29dd0|Swale|United Kingdom|0.747134|51.389236
+s_1a49c901a4|Swansea|United Kingdom|-3.941546|51.625146
+s_72f6a2dcc4|Sway|United Kingdom|-1.609996|50.784703
+s_39f63c2145|Sandwich|United Kingdom|1.342568|51.269904
+s_8b03c86727|Shepherds Well|United Kingdom|1.229910|51.188399
+s_87f3401ace|Swinton (South Yorks)|United Kingdom|-1.305821|53.486240
+s_8a09b0b0f0|Swanley|United Kingdom|0.169225|51.393387
+s_2ed3341ac2|Swinderby|United Kingdom|-0.702679|53.169556
+s_8e4c07ea13|Swanscombe|United Kingdom|0.309543|51.449071
+s_b338f03aa7|Swinton (Manchester)|United Kingdom|-2.337461|53.514832
+s_856eaa7649|Swanwick|United Kingdom|-1.265852|50.875670
+s_02d313f70d|Sowerby Bridge|United Kingdom|-1.907022|53.707846
+s_5132164f75|Swineshead|United Kingdom|-0.187167|52.969804
+s_d7536e999d|Swaythling|United Kingdom|-1.376409|50.941148
+s_9ef2fa41c2|Saxmundham|United Kingdom|1.490165|52.214896
+s_f4a6181373|Sydenham|United Kingdom|-0.054244|51.427248
+s_076352f13b|Sydenham Hill|United Kingdom|-0.080339|51.432714
+s_4f293dc13e|Syon Lane|United Kingdom|-0.324842|51.481785
+s_adec38aa62|Syston|United Kingdom|-1.082399|52.694211
+s_4c743ac608|Thornaby|United Kingdom|-1.301412|54.559270
+s_b280b4d3f1|Tackley|United Kingdom|-1.297536|51.881238
+s_85457f6caa|Tadworth|United Kingdom|-0.235965|51.291638
+s_6500b1a0db|Taffs Well|United Kingdom|-3.262938|51.540804
+s_5128d3b52d|Tain|United Kingdom|-4.052049|57.814420
+s_c5b0089ec7|Talybont|United Kingdom|-4.096596|52.772630
+s_9b1ac1b78b|Tal-y-Cafn|United Kingdom|-3.818263|53.228363
+s_f8044b1260|Tame Bridge Parkway|United Kingdom|-1.976211|52.552933
+s_7269aada2b|Taplow|United Kingdom|-0.681370|51.523562
+s_254d121e50|Tattenham Corner|United Kingdom|-0.242609|51.309183
+s_14afd9b570|Taunton|United Kingdom|-3.102742|51.023302
+s_aa586e26df|Taynuilt|United Kingdom|-5.239610|56.430808
+s_7627d559e8|Thorpe Culvert|United Kingdom|0.199415|53.123092
+s_0710a2e7c7|Thames Ditton|United Kingdom|-0.339152|51.389097
+s_707cb32039|Teddington|United Kingdom|-0.332706|51.424481
+s_ca1ebd3a7a|Teignmouth|United Kingdom|-3.494663|50.548062
+s_16a43e7f63|Telford Central|United Kingdom|-2.440971|52.681108
+s_fcec735749|Tenby|United Kingdom|-4.706696|51.672945
+s_c888fe7e54|Teynham|United Kingdom|0.807426|51.333393
+s_8a11dcf089|Thornton Abbey|United Kingdom|-0.323021|53.654303
+s_df9db23d82|Thorntonhall|United Kingdom|-4.251162|55.768679
+s_971ff6af1b|Thanet Parkway|United Kingdom|1.361777|51.330843
+s_c15f4112fd|Thatcham|United Kingdom|-1.243190|51.393844
+s_dc39102632|Three Bridges|United Kingdom|-0.161184|51.116924
+s_3dab833df7|Theobalds Grove|United Kingdom|-0.034831|51.692457
+s_6d381662b4|Theale|United Kingdom|-1.074973|51.433452
+s_bade46cbea|The Lakes|United Kingdom|-1.844673|52.359144
+s_c6954bf183|Thetford|United Kingdom|0.745073|52.419125
+s_346eda7922|Thornford|United Kingdom|-2.578987|50.910576
+s_7e413eb850|Thatto Heath|United Kingdom|-2.759374|53.436582
+s_0e0341f0ba|Thirsk|United Kingdom|-1.372588|54.228211
+s_db2c9f93dc|Thornliebank|United Kingdom|-4.311707|55.811099
+s_a834ed756e|Three Oaks|United Kingdom|0.613051|50.901115
+s_084335835a|Thorpe Bay|United Kingdom|0.761728|51.537570
+s_811a007f2e|Thorne North|United Kingdom|-0.972331|53.616063
+s_6aad1ab62f|Thorne South|United Kingdom|-0.955109|53.603330
+s_3169bc8a4f|Thorpe-le-Soken|United Kingdom|1.161401|51.847637
+s_b0e2bba54b|Thurgarton|United Kingdom|-0.962257|53.028943
+s_2db46d787e|Thornton Heath|United Kingdom|-0.100306|51.398777
+s_b4fd7e3a59|Thurso|United Kingdom|-3.527548|58.590177
+s_d1743f3484|Thurston|United Kingdom|0.808653|52.250003
+s_3e882643bb|Tile Hill|United Kingdom|-1.596848|52.395104
+s_03d4b16397|Tilehurst|United Kingdom|-1.029816|51.471509
+s_ad8ea99e5f|Tipton|United Kingdom|-2.065701|52.530442
+s_dabf322713|Tir-phil|United Kingdom|-3.246380|51.720906
+s_ee2bb4da0c|Tisbury|United Kingdom|-2.079002|51.060853
+s_aab8a861b8|Tiverton Parkway|United Kingdom|-3.359644|50.917178
+s_9aadbbee4a|Tilbury Town|United Kingdom|0.354039|51.462359
+s_b1509b304c|Talsarnau|United Kingdom|-4.068155|52.904308
+s_89afcb3984|Templecombe|United Kingdom|-2.417725|51.001503
+s_6af5dbd741|Tamworth|United Kingdom|-1.686464|52.637474
+s_025dad9836|Tonypandy|United Kingdom|-3.448869|51.619763
+s_9b7ded9b3c|Todmorden|United Kingdom|-2.099659|53.713818
+s_d4a873dc43|Tolworth|United Kingdom|-0.279461|51.376860
+s_3c6bec30a6|Tonbridge|United Kingdom|0.270973|51.191411
+s_75b5db4cb0|Tondu|United Kingdom|-3.595549|51.547362
+s_310b58d968|Tonfanau|United Kingdom|-4.123698|52.613542
+s_58115bc784|Ton Pentre|United Kingdom|-3.486187|51.647801
+s_5219222c65|Tooting|United Kingdom|-0.161278|51.419848
+s_e74298bd15|Topsham|United Kingdom|-3.464423|50.686216
+s_2575f1bf78|Torquay|United Kingdom|-3.543275|50.461134
+s_a3cfe0d5a5|Torre|United Kingdom|-3.546416|50.473189
+s_a547e9a8f7|Tottenham Court Road (Elizabeth line)|United Kingdom|-0.130600|51.516300
+s_94e3ebad8c|Totnes|United Kingdom|-3.688692|50.435865
+s_b42185bbc8|Totton|United Kingdom|-1.482417|50.917881
+s_a6f2997c8c|Town Green|United Kingdom|-2.904487|53.542807
+s_80928d189c|Troed-y-Rhiw|United Kingdom|-3.346744|51.712425
+s_6ea5f469ed|Trefforest|United Kingdom|-3.325118|51.591462
+s_527fb25b22|Trehafod|United Kingdom|-3.380975|51.610151
+s_62164d0c8d|Treherbert|United Kingdom|-3.536302|51.672243
+s_2cb750a3d1|Treorchy|United Kingdom|-3.505734|51.657533
+s_809d60c686|Trafford Park|United Kingdom|-2.310631|53.454817
+s_3248ed8b75|Trefforest Estate|United Kingdom|-3.290248|51.568292
+s_abad15de76|Trimley|United Kingdom|1.319537|51.976529
+s_73f3b75db1|Tring|United Kingdom|-0.622439|51.800741
+s_e339a1317d|Thurnscoe|United Kingdom|-1.308784|53.545042
+s_8891d34f03|Troon|United Kingdom|-4.655300|55.542811
+s_32c6c53fa0|Truro|United Kingdom|-5.064812|50.263841
+s_6739dddfb3|Trowbridge|United Kingdom|-2.214334|51.319831
+s_ebbb5f08b6|Tees-side Airport|United Kingdom|-1.425311|54.518133
+s_5a26c4bf00|Tottenham Hale|United Kingdom|-0.059929|51.588310
+s_602594b113|Tulloch|United Kingdom|-4.701321|56.884279
+s_9444788a05|Tulse Hill|United Kingdom|-0.105077|51.439861
+s_3433d91d20|Tunbridge Wells|United Kingdom|0.262810|51.130234
+s_3a81dd183b|Turkey Street|United Kingdom|-0.047217|51.672628
+s_c3b204d93e|Tutbury & Hatton|United Kingdom|-1.682235|52.864135
+s_34f4251ff6|Twickenham|United Kingdom|-0.330394|51.450031
+s_de21bf565f|Tweedbank|United Kingdom|-2.757605|55.605448
+s_1ce4ca7681|Twyford|United Kingdom|-0.863293|51.475534
+s_310ca009c9|Ty Croes|United Kingdom|-4.474733|53.222558
+s_b41eac4c35|Ty Glas|United Kingdom|-3.196534|51.521539
+s_3b413512af|Tygwyn|United Kingdom|-4.078655|52.893785
+s_c873a3ce86|Tyndrum Lower|United Kingdom|-4.714821|56.433342
+s_586c15825f|Upper Tyndrum|United Kingdom|-4.703721|56.434663
+s_971fba9570|Tyseley|United Kingdom|-1.839116|52.454117
+s_5bf44d077d|Tywyn|United Kingdom|-4.093559|52.585576
+s_3cbd8b17d3|Uckfield|United Kingdom|0.096381|50.968739
+s_18b1ffd5f2|Uddingston|United Kingdom|-4.086698|55.823528
+s_dd69df410d|Upper Halliford|United Kingdom|-0.430906|51.413067
+s_bb0b668ac9|Ulceby|United Kingdom|-0.300827|53.619201
+s_2b38ecb865|Ulleskelf|United Kingdom|-1.213972|53.853611
+s_9b19613482|Ulverston|United Kingdom|-3.097915|54.191584
+s_6e71937d35|Umberleigh|United Kingdom|-3.982887|50.996748
+s_3374e27a29|University|United Kingdom|-1.936684|52.451242
+s_95011e36e1|Uphall|United Kingdom|-3.502119|55.919042
+s_a743e782b3|Upholland|United Kingdom|-2.741405|53.528379
+s_ac0b9766c2|Upminster|United Kingdom|0.250880|51.559018
+s_72b47186d7|Upper Holloway|United Kingdom|-0.129513|51.563631
+s_8db123a03d|Upton|United Kingdom|-3.084153|53.386487
+s_be25854a2e|Upwey|United Kingdom|-2.466138|50.648272
+s_2e5aefe403|Urmston|United Kingdom|-2.353797|53.448270
+s_18cf9abf24|Uttoxeter|United Kingdom|-1.857255|52.896791
+s_5a6f3f89db|Upper Warlingham|United Kingdom|-0.077952|51.308512
+s_07ffad19e0|Valley|United Kingdom|-4.563369|53.281284
+s_91cf67a28c|Vauxhall|United Kingdom|-0.122889|51.486190
+s_984cc6a372|London Victoria|United Kingdom|-0.144541|51.495261
+s_1cf4d31017|Virginia Water|United Kingdom|-0.562174|51.401802
+s_459620ec4e|Waddon|United Kingdom|-0.117336|51.367398
+s_23a1f655a9|Wadhurst|United Kingdom|0.313174|51.073461
+s_2c7550d0e3|Wainfleet|United Kingdom|0.234727|53.105127
+s_abc5bddff4|Wallasey Grove Road|United Kingdom|-3.069707|53.428003
+s_a914fa4f54|Wallasey Village|United Kingdom|-3.069127|53.422885
+s_e9294866b2|West Allerton|United Kingdom|-2.906964|53.369125
+s_70e279c1d7|Waltham Cross|United Kingdom|-0.026558|51.685061
+s_6b2d55e304|Walkden|United Kingdom|-2.396321|53.519775
+s_4e0a238d53|Wallyford|United Kingdom|-3.014950|55.940284
+s_0c01792815|Walmer|United Kingdom|1.382875|51.203322
+s_0a938f4ce3|Wallington|United Kingdom|-0.150833|51.360386
+s_9f20be7201|Walsall|United Kingdom|-1.984755|52.584398
+s_81ebf5e11d|Walton (Merseyside)|United Kingdom|-2.965747|53.456215
+s_127d020ca5|Wanborough|United Kingdom|-0.667588|51.244523
+s_9d8e1392ab|Wandsworth Common|United Kingdom|-0.163386|51.446185
+s_c71d3be91b|Wapping|United Kingdom|-0.055931|51.504388
+s_662f3b228b|Ware|United Kingdom|-0.028781|51.807960
+s_be9177d3ce|Wargrave|United Kingdom|-0.876517|51.498159
+s_33f3c63c95|Wareham|United Kingdom|-2.115246|50.692888
+s_5088b48f19|Warnham|United Kingdom|-0.329464|51.092902
+s_431f9d5300|Warwick|United Kingdom|-1.581854|52.286540
+s_cb5a846d9b|Warwick Parkway|United Kingdom|-1.612058|52.286103
+s_7abb265a5e|Waterbeach|United Kingdom|0.196791|52.262305
+s_b74492f316|Watford High Street|United Kingdom|-0.391711|51.652655
+s_29cd4b48b7|Watford Junction|United Kingdom|-0.395925|51.663908
+s_58b9cf57f8|Watford North|United Kingdom|-0.389926|51.675704
+s_6b6e2f4c27|Watlington|United Kingdom|0.383316|52.673172
+s_819cc40641|Watton-at-Stone|United Kingdom|-0.119427|51.856438
+s_2f422b1824|London Waterloo|United Kingdom|-0.113109|51.503299
+s_2668b3e710|Whatstandwell|United Kingdom|-1.504086|53.083314
+s_8dbb370971|Waun-gron Park|United Kingdom|-3.229652|51.488196
+s_47b227a638|West Brompton|United Kingdom|-0.195593|51.487061
+s_694f21c36c|West Byfleet|United Kingdom|-0.505485|51.339226
+s_ec8901615e|West Calder|United Kingdom|-3.567017|55.853803
+s_be18718e57|Whitechapel|United Kingdom|-0.059757|51.519469
+s_7281f8436b|Whitchurch (Shrops)|United Kingdom|-2.671698|52.968060
+s_922c2602df|Wickham Market|United Kingdom|1.398680|52.151100
+s_cf4b2658e3|Westcliff|United Kingdom|0.691466|51.537334
+s_a71f73976d|Westcombe Park|United Kingdom|0.018395|51.484203
+s_5b90b80527|West Croydon|United Kingdom|-0.102585|51.378428
+s_2575fc0516|Walsden|United Kingdom|-2.104464|53.696260
+s_9c3ec2c1fa|Woodgrange Park|United Kingdom|0.044423|51.549264
+s_c61c48d721|South Woodham Ferrers|United Kingdom|0.606505|51.649458
+s_c084016065|Woodhouse|United Kingdom|-1.357553|53.363744
+s_1ad6e07ac8|Woodlesford|United Kingdom|-1.442879|53.756787
+s_3b41fd9c04|Woodmansterne|United Kingdom|-0.154262|51.319020
+s_174318f8e1|Wood End|United Kingdom|-1.844214|52.343680
+s_67af3b531c|Widney Manor|United Kingdom|-1.774370|52.395935
+s_89aed0ea37|Wimbledon|United Kingdom|-0.206371|51.421222
+s_8587cd6bde|Widdrington|United Kingdom|-1.616473|55.241306
+s_98f202f81d|West Drayton|United Kingdom|-0.472234|51.510055
+s_b8668572ea|Wood Street|United Kingdom|-0.002405|51.586580
+s_5c3009c056|West Dulwich|United Kingdom|-0.091371|51.440718
+s_838f312eda|Wandsworth Town|United Kingdom|-0.188125|51.461048
+s_34ed4eea9b|West Ealing|United Kingdom|-0.320133|51.513506
+s_7405376204|Weeley|United Kingdom|1.115482|51.853099
+s_2ee523fc0d|Weeton|United Kingdom|-1.581216|53.923178
+s_95a3e537be|Welham Green|United Kingdom|-0.210692|51.736352
+s_254424b1aa|Welling|United Kingdom|0.101690|51.464798
+s_b5e8a71f36|Wellington (Shropshire)|United Kingdom|-2.517165|52.701305
+s_d0c219ca79|Welshpool|United Kingdom|-3.139871|52.657494
+s_014a84cb89|Wembley Stadium|United Kingdom|-0.285608|51.554416
+s_a6e5835e35|Wem|United Kingdom|-2.718017|52.856409
+s_239b67a49b|Wemyss Bay|United Kingdom|-4.889080|55.876144
+s_4bd5d89ef2|Wendover|United Kingdom|-0.747372|51.761757
+s_a35cb8ff9a|Westenhanger|United Kingdom|1.038050|51.094961
+s_0aba517862|Wennington|United Kingdom|-2.587510|54.123705
+s_ec1584c201|Westgate-on-Sea|United Kingdom|1.338362|51.381446
+s_53686a97ce|Westerton|United Kingdom|-4.334880|55.904807
+s_b981949116|Wetheral|United Kingdom|-2.831713|54.883840
+s_e5d6b1cc0d|Weybridge|United Kingdom|-0.457739|51.361771
+s_5cfbdde075|Weymouth|United Kingdom|-2.454222|50.615315
+s_df5d758751|South Wigston|United Kingdom|-1.134077|52.582224
+s_31ce9ad519|Wester Hailes|United Kingdom|-3.284339|55.914318
+s_6c3580423c|Whalley|United Kingdom|-2.412253|53.824017
+s_81897c98fa|Whaley Bridge|United Kingdom|-1.984645|53.330235
+s_0f4ef07f82|West Ham|United Kingdom|0.005431|51.528489
+s_98075ed3c7|Whitchurch (Cardiff)|United Kingdom|-3.223250|51.520750
+s_43c7cab10c|Woodhall|United Kingdom|-4.655401|55.931206
+s_b438e4250a|White Hart Lane|United Kingdom|-0.070914|51.605037
+s_fbacbd6c32|Whifflet|United Kingdom|-4.018655|55.853692
+s_71467cd2f4|Whimple|United Kingdom|-3.354322|50.768028
+s_7a62dfdea9|Whinhill|United Kingdom|-4.746694|55.938372
+s_daa5e699f1|Whiston|United Kingdom|-2.796432|53.413869
+s_0476b583d2|Whitehaven|United Kingdom|-3.586933|54.553032
+s_42b820f4d5|Whitland|United Kingdom|-4.614391|51.818030
+s_a54ae01119|Whitlocks End|United Kingdom|-1.851539|52.391832
+s_bfae410ba4|West Hampstead|United Kingdom|-0.191185|51.547468
+s_d7fd157c28|West Hampstead Thameslink|United Kingdom|-0.191837|51.548476
+s_0075b8bc3e|West Horndon|United Kingdom|0.340644|51.567945
+s_ee04de0db4|Whitstable|United Kingdom|1.033295|51.357583
+s_0e91864a89|Whitley Bridge|United Kingdom|-1.158280|53.699130
+s_cb9f2cdc07|Whitchurch (Hants)|United Kingdom|-1.337747|51.237544
+s_d163c22abf|Whittlesea|United Kingdom|-0.118991|52.549529
+s_3f3a6c04f3|Whitton|United Kingdom|-0.357681|51.449607
+s_166e31c25d|Whitwell (Derbys)|United Kingdom|-1.200207|53.279960
+s_fa712d95a3|Whyteleafe South|United Kingdom|-0.076918|51.303387
+s_1325338b53|Whyteleafe|United Kingdom|-0.081148|51.309958
+s_d785f5a386|Wick|United Kingdom|-3.096859|58.441568
+s_260f7b22ec|Widnes|United Kingdom|-2.733537|53.378497
+s_79039f6bdb|Wigan North Western|United Kingdom|-2.633274|53.543661
+s_b354dd6165|Wigan Wallgate|United Kingdom|-2.633185|53.544821
+s_c270cad49d|Wigton|United Kingdom|-3.164343|54.829117
+s_814013229d|Wickford|United Kingdom|0.519185|51.615023
+s_cfb740c221|Willenhall|United Kingdom|-2.055095|52.581899
+s_4aa592e71b|Wilmcote|United Kingdom|-1.756011|52.222998
+s_22d0a0259d|Wilnecote (Staffs)|United Kingdom|-1.679714|52.610712
+s_b888881197|Wimbledon Chase|United Kingdom|-0.214031|51.409558
+s_d42e5178fd|Winchelsea|United Kingdom|0.702262|50.933766
+s_49473117d6|Windsor & Eton Central|United Kingdom|-0.610380|51.483268
+s_1627bacb54|Winnersh|United Kingdom|-0.876859|51.430283
+s_c9035b0c73|Winnersh Triangle|United Kingdom|-0.891332|51.436742
+s_2e883a9aea|Wishaw|United Kingdom|-3.926425|55.772042
+s_6b93f9d2d1|Witham (Essex)|United Kingdom|0.639130|51.805969
+s_480908e1d8|Witley|United Kingdom|-0.645783|51.133162
+s_09d284c838|Witton (West Midlands)|United Kingdom|-1.884435|52.512379
+s_87d50c2361|Wivenhoe|United Kingdom|0.956138|51.856531
+s_56a5887ca3|Wakefield Kirkgate|United Kingdom|-1.488571|53.678659
+s_f15ceda2dd|Wakefield Westgate|United Kingdom|-1.506110|53.683074
+s_4a72ab5236|West Kilbride|United Kingdom|-4.851746|55.696155
+s_f47230089e|West Kirby|United Kingdom|-3.183771|53.373172
+s_fb3733bbf2|Workington|United Kingdom|-3.558500|54.645095
+s_50e9502d73|Wildmill|United Kingdom|-3.579633|51.520871
+s_3d627b074c|Woldingham|United Kingdom|-0.051870|51.290158
+s_6f18c4fac6|Wilmslow|United Kingdom|-2.226327|53.326848
+s_0f7bee7d1d|Wellingborough|United Kingdom|-0.676651|52.303783
+s_096b8fd15e|Willington|United Kingdom|-1.563361|52.853645
+s_5d82219d94|London Waterloo East|United Kingdom|-0.108898|51.504076
+s_f7298af356|Waterloo (Merseyside)|United Kingdom|-3.025536|53.474953
+s_ed097f0c50|Willesden Junction|United Kingdom|-0.244548|51.532497
+s_0a84066bf1|Walthamstow Queens Road|United Kingdom|-0.023846|51.581503
+s_483c851120|Walthamstow Central|United Kingdom|-0.019815|51.582919
+s_7d54f4d4f8|Wolverton|United Kingdom|-0.804267|52.065878
+s_c4e6650e18|Welwyn Garden City|United Kingdom|-0.204070|51.801048
+s_2f144f1cdb|Welwyn North|United Kingdom|-0.192091|51.823497
+s_60f694bf64|West Malling|United Kingdom|0.418653|51.292021
+s_d3a903d529|Wembley Central|United Kingdom|-0.296433|51.552325
+s_21f9352c97|Windermere|United Kingdom|-2.903391|54.379603
+s_27b3d3afb6|Weston Milton|United Kingdom|-2.942386|51.348471
+s_31497788c7|Woodsmoor|United Kingdom|-2.142087|53.386473
+s_0384aa5214|Williamwood|United Kingdom|-4.290335|55.793686
+s_4e2c5ad937|Winchfield|United Kingdom|-0.906977|51.284950
+s_c27e1abded|Winchester|United Kingdom|-1.319700|51.067211
+s_e06ec51202|Wandsworth Road|United Kingdom|-0.138520|51.470216
+s_57f06e52ed|Winchmore Hill|United Kingdom|-0.100900|51.633942
+s_415ab6ebe4|West Norwood|United Kingdom|-0.103830|51.431748
+s_715d319dc1|White Notley|United Kingdom|0.595864|51.838912
+s_b6fa854883|Winsford|United Kingdom|-2.494599|53.190511
+s_8bd9e2885c|Wanstead Park|United Kingdom|0.026213|51.551693
+s_e549d12f62|Woburn Sands|United Kingdom|-0.654084|52.018152
+s_b093f55b98|Woodbridge|United Kingdom|1.317771|52.090447
+s_19f5cd1c51|Woking|United Kingdom|-0.556960|51.318469
+s_a80a2cbbd1|Wokingham|United Kingdom|-0.842543|51.411218
+s_ba90d0d5c5|Woolston|United Kingdom|-1.377058|50.898923
+s_f531f9f75e|Woolwich Dockyard|United Kingdom|0.054642|51.491127
+s_1f0d5f9bb9|Woolwich Arsenal|United Kingdom|0.069194|51.489909
+s_a5dcc4e09c|Woolwich (Elizabeth line)|United Kingdom|0.071819|51.491578
+s_5455cfab5c|Wombwell|United Kingdom|-1.416162|53.517346
+s_58f8318664|Walton-on-the-Naze|United Kingdom|1.267670|51.846169
+s_40da0f4a40|Walton-on-Thames|United Kingdom|-0.414635|51.372931
+s_467ce89cc8|Woodley|United Kingdom|-2.093272|53.429253
+s_68ed2b536f|Wool|United Kingdom|-2.221460|50.681638
+s_4428c81040|Worcestershire Parkway|United Kingdom|-2.160025|52.156046
+s_c089da88f7|Worcester Foregate Street|United Kingdom|-2.221596|52.195144
+s_543260210a|Worcester Shrub Hill|United Kingdom|-2.209408|52.194726
+s_cb600f699b|Worksop|United Kingdom|-1.122771|53.311507
+s_fe45a5ea34|Worle|United Kingdom|-2.909622|51.358036
+s_cc27a68d6d|Worstead|United Kingdom|1.404081|52.777426
+s_8385018200|Worthing|United Kingdom|-0.376171|50.818499
+s_b6215a0857|Wootton Wawen|United Kingdom|-1.784697|52.266900
+s_fb41161b67|Wrabness|United Kingdom|1.171498|51.939510
+s_4f6b9302b0|Warblington|United Kingdom|-0.967156|50.853446
+s_cd6f8c6dd4|Worcester Park|United Kingdom|-0.245167|51.381253
+s_206bdcfb19|Wrenbury|United Kingdom|-2.595946|53.019388
+s_dc9a675b02|Wressle|United Kingdom|-0.924349|53.772924
+s_4fb717be39|Wrexham Central|United Kingdom|-2.999053|53.046188
+s_f573c92ef8|Wrexham General|United Kingdom|-3.002443|53.050232
+s_5c81a46d24|Warrington Central|United Kingdom|-2.593168|53.391816
+s_b7fc57368d|Warrington Bank Quay|United Kingdom|-2.602364|53.386008
+s_835b37e145|Warrington West|United Kingdom|-2.638027|53.394030
+s_083be701ac|Warminster|United Kingdom|-2.176734|51.206777
+s_3f07bf3ac1|Hoveton & Wroxham|United Kingdom|1.407997|52.715571
+s_df3e3abd16|Worplesdon|United Kingdom|-0.582578|51.289017
+s_8a51120bbb|West Ruislip|United Kingdom|-0.437768|51.569758
+s_5c8b109b4b|West Runton|United Kingdom|1.245458|52.935526
+s_0199fe477f|Wraysbury|United Kingdom|-0.541922|51.457708
+s_ee2cc8bf48|West St Leonards|United Kingdom|0.539935|50.853154
+s_19ee3b9112|Weston-super-Mare|United Kingdom|-2.971662|51.344320
+s_7b849d4332|Windsor & Eton Riverside|United Kingdom|-0.606534|51.485650
+s_26ef486754|Westbury (Wilts)|United Kingdom|-2.199182|51.266986
+s_bc2cb7deca|Westhoughton|United Kingdom|-2.523727|53.555670
+s_5046d37334|Westerfield|United Kingdom|1.165905|52.080983
+s_bbb49f3517|West Sutton|United Kingdom|-0.205173|51.365854
+s_85a6481911|Whitby|United Kingdom|-0.615403|54.484610
+s_beb9cb406f|Whitecraigs|United Kingdom|-4.310157|55.790322
+s_8d40e33b98|Whittlesford Parkway|United Kingdom|0.165617|52.103588
+s_8ba0fdbe80|Wateringbury|United Kingdom|0.422467|51.249735
+s_be5855f7db|Water Orton|United Kingdom|-1.743090|52.518585
+s_b8d1c7f70e|Wivelsfield|United Kingdom|-0.120790|50.964297
+s_0554d3a5a3|Wolverhampton|United Kingdom|-2.119515|52.587845
+s_0862d23c9f|Wavertree Technology Park|United Kingdom|-2.922909|53.405192
+s_45edd7c938|West Wickham|United Kingdom|-0.014432|51.381301
+s_19fd7ef50d|West Worthing|United Kingdom|-0.392985|50.818354
+s_6cb4032b9f|Wye|United Kingdom|0.929304|51.185012
+s_f7e9ff05e1|Wylde Green|United Kingdom|-1.831409|52.545713
+s_ad2d426e6e|Wylam|United Kingdom|-1.814062|54.974972
+s_69604daf19|Wymondham|United Kingdom|1.118026|52.565412
+s_4cf1c7e394|Wythall|United Kingdom|-1.865535|52.379937
+s_2ee2724b0b|Yarm|United Kingdom|-1.351545|54.493899
+s_3a0df766c4|Yalding|United Kingdom|0.412164|51.226484
+s_14816647c7|Great Yarmouth|United Kingdom|1.720886|52.612160
+s_b8a0025ecc|Yate|United Kingdom|-2.432522|51.540602
+s_b4d81661c4|Yatton|United Kingdom|-2.827779|51.391014
+s_0b39b082b2|Yeoford|United Kingdom|-3.727119|50.776924
+s_e30858b5f7|Ynyswen|United Kingdom|-3.521597|51.664971
+s_3b494ac4c5|Yoker|United Kingdom|-4.386287|55.892586
+s_d127abd6ab|York|United Kingdom|-1.093182|53.957966
+s_b5181e496f|Yorton|United Kingdom|-2.736461|52.808957
+s_0e626d7723|Yeovil Junction|United Kingdom|-2.612457|50.924748
+s_5c8f6718e7|Yeovil Pen Mill|United Kingdom|-2.613428|50.944527
+s_63a87a41e1|Yardley Wood|United Kingdom|-1.854380|52.421502
+s_e8889e1833|Ystrad Mynach|United Kingdom|-3.241295|51.640934
+s_99cd608446|Yetminster|United Kingdom|-2.573756|50.895764
+s_1073c13619|Ystrad Rhondda|United Kingdom|-3.466685|51.643640
+s_6a109ae4b4|Драгоман|Bulgaria|22.931880|42.922000
+s_ec6a01d1de|Драгоман - спирка|Bulgaria|22.939820|42.912760
+s_8488c00fa4|Алдомировци|Bulgaria|22.987590|42.879240
+s_85da73be65|Сливница - спирка|Bulgaria|23.038980|42.855060
+s_164391f16e|Сливница|Bulgaria|23.055980|42.849480
+s_b67a1b8d2d|Петърч|Bulgaria|23.121840|42.827560
+s_3804d04742|Костинброд|Bulgaria|23.199670|42.807140
+s_91c4f201dd|Костинброд - спирка|Bulgaria|23.209410|42.792410
+s_8919f977af|Волуяк|Bulgaria|23.244800|42.754600
+s_a8e534b3c2|Обеля|Bulgaria|23.263960|42.738270
+s_47a66b186b|Връбница|Bulgaria|23.282690|42.727730
+s_16b9e69143|Надежда|Bulgaria|23.301620|42.720990
+s_f6e46dcc3e|Божурище|Bulgaria|23.213290|42.752170
+s_051f67b442|Иваняне|Bulgaria|23.167070|42.715780
+s_3c39f72820|Банкя|Bulgaria|23.151100|42.705940
+s_549cc72635|Капъкуле|Bulgaria|26.361570|41.719060
+s_7cc83e8bd1|Димитровград|Bulgaria|25.593590|42.054900
+s_021742e6ea|Нова Надежда|Bulgaria|25.726080|42.016710
+s_77b3c84fe7|Константиново|Bulgaria|25.795640|42.008860
+s_4b1d2307f3|Симеоновград|Bulgaria|25.844010|42.025210
+s_61dbbc7490|Преславец|Bulgaria|25.894490|41.976230
+s_d03bb347b5|Харманли|Bulgaria|25.923900|41.922660
+s_815490c7d4|Бисер|Bulgaria|25.998000|41.871300
+s_536da514ad|Любимец|Bulgaria|26.073730|41.851490
+s_cddb0842a0|Свиленград|Bulgaria|26.144170|41.774510
+s_75327d618c|Гюргево Север|Bulgaria|25.964840|43.923920
+s_8ef0512a68|Харманли - център|Bulgaria|25.909270|41.931740
+s_90aabb921d|Голенци|Bulgaria|23.051720|43.980770
+s_e3bc25c068|София|Bulgaria|23.320890|42.712960
+s_14dcf0d81d|Подуяне|Bulgaria|23.354500|42.697990
+s_a4c3832054|Подуяне Разпределителна - среден район|Bulgaria|23.366740|42.694090
+s_4245c81415|Смирненски|Bulgaria|23.380120|42.684990
+s_feea6b509c|Искър|Bulgaria|23.412680|42.664600
+s_c9414d47e6|Казичене|Bulgaria|23.469740|42.652530
+s_4223db9010|Верила|Bulgaria|23.521190|42.641220
+s_dce4da15ce|Елин Пелин|Bulgaria|23.578830|42.628220
+s_1958517174|Побит Камък|Bulgaria|23.637600|42.601500
+s_0e2c39775f|Вакарел|Bulgaria|23.707510|42.556460
+s_dbb07a3726|Вакарел - спирка|Bulgaria|23.695220|42.560810
+s_f9d7d26e5b|Веринско|Bulgaria|23.769140|42.495770
+s_07c5b4925d|Живково|Bulgaria|23.769400|42.462770
+s_0190f2941d|Ихтиман|Bulgaria|23.798760|42.429620
+s_598d6f56b8|Стамболово|Bulgaria|23.824590|42.403530
+s_bb3d3fdccc|Немирово|Bulgaria|23.876700|42.375880
+s_fbb1c37f69|Момин Проход|Bulgaria|23.870390|42.331170
+s_5448228494|Костенец|Bulgaria|23.860070|42.308020
+s_f3629425ed|Бойка|Bulgaria|23.905930|42.259200
+s_a8a8c92329|Сестримо|Bulgaria|23.937530|42.246100
+s_9440978035|Момина Клисура|Bulgaria|23.974230|42.228680
+s_9bd9e48d45|Белово|Bulgaria|24.018400|42.215520
+s_9f0714507b|Благой Захариев|Bulgaria|24.046650|42.212470
+s_9d644e09ab|Септември|Bulgaria|24.131730|42.204090
+s_8125d22a06|Ковачево|Bulgaria|24.188730|42.198360
+s_99ea7104e1|Звъничево|Bulgaria|24.240700|42.187310
+s_a7e801ebf0|Пазарджик|Bulgaria|24.320790|42.169970
+s_7b2dd1e63f|Синитово|Bulgaria|24.373330|42.142640
+s_45de0f7af5|Огняново|Bulgaria|24.416750|42.138450
+s_baab314beb|Хаджиево|Bulgaria|24.451450|42.132920
+s_5167b10bd6|Стамболийски|Bulgaria|24.536400|42.133030
+s_d283419426|Кадиево|Bulgaria|24.602120|42.131940
+s_7d2e2641b4|Тодор Каблешков|Bulgaria|24.638940|42.126130
+s_610e7f8eb5|Прослав|Bulgaria|24.686000|42.124990
+s_90d751825a|Варвара|Bulgaria|24.137870|42.155480
+s_7c045870cc|Марко Николов|Bulgaria|24.125650|42.129530
+s_b7c419df02|Цепина|Bulgaria|24.105940|42.106930
+s_869641c583|Долене|Bulgaria|24.048080|42.092660
+s_e662fd132f|Костандово|Bulgaria|24.070920|42.036080
+s_0a0a697067|Лазар Пампоров|Bulgaria|24.133950|42.165190
+s_2285957589|Велинград|Bulgaria|23.996010|42.024680
+s_c067465d8e|Велинград Юг|Bulgaria|23.982080|42.001810
+s_4baaa26509|Острец|Bulgaria|23.917120|41.995910
+s_4a9229ef8e|Цветино|Bulgaria|23.867820|42.011470
+s_49a7e48eda|Света Петка|Bulgaria|23.858550|42.040310
+s_edf5d0c9f8|Аврамово|Bulgaria|23.820280|42.036760
+s_52cbfbd613|Смолево|Bulgaria|23.769540|42.028830
+s_1ecdc5b201|Черна Места|Bulgaria|23.727500|42.049520
+s_f6d38ad778|Якоруда|Bulgaria|23.672090|42.023020
+s_9ade822994|Юруково|Bulgaria|23.606400|41.968960
+s_6b2152dbee|Дагоново|Bulgaria|23.593180|41.957140
+s_c073e82f7d|Белица|Bulgaria|23.579480|41.917670
+s_84610593a7|Генерал Ковачев|Bulgaria|23.571120|41.887270
+s_e1b020ef70|Гулийна Баня|Bulgaria|23.523210|41.889630
+s_b327e97348|Разлог|Bulgaria|23.472920|41.880660
+s_73c25b9821|Банско|Bulgaria|23.490090|41.843820
+s_0e80f13b06|Свети Георги|Bulgaria|23.518050|41.829970
+s_eee50b0cc8|Добринище|Bulgaria|23.562010|41.825260
+s_deea7f319b|Стоян Митoв|Bulgaria|23.855180|42.042570
+s_fd815add7a|Якорудска минерална баня|Bulgaria|23.643600|42.012820
+s_eb0edc7d73|Куртово Конаре|Bulgaria|24.491940|42.095230
+s_d71c2cd030|Кричим|Bulgaria|24.464290|42.060140
+s_9c0be7cd64|Козарско|Bulgaria|24.414760|42.068740
+s_71ab4b9897|Бяга|Bulgaria|24.373840|42.063140
+s_28fe6105c5|Брацигово|Bulgaria|24.361600|42.037800
+s_a7e3f9c30c|Пещера|Bulgaria|24.312440|42.034380
+s_3584d556ff|Равно Поле|Bulgaria|23.515170|42.673730
+s_b3734fc8ed|Мусачево|Bulgaria|23.534410|42.690400
+s_18ab7160d8|Мокрище|Bulgaria|24.293150|42.180210
+s_9c0fcfcc1a|Пловдив|Bulgaria|24.741400|42.134360
+s_df5f7881d9|Крумово|Bulgaria|24.818590|42.093290
+s_d30cfc6099|Катуница|Bulgaria|24.875740|42.101610
+s_bc20227c5a|Садово|Bulgaria|24.938800|42.131250
+s_229c61bed1|Чешнегирово|Bulgaria|24.975310|42.132370
+s_6334f65f30|Поповица|Bulgaria|25.060590|42.138510
+s_79d03b4cf7|Виница|Bulgaria|25.137900|42.126270
+s_35dd19e742|Вагоно-ремонтно депо Пловдив|Bulgaria|24.764660|42.125140
+s_bb92fb2d68|Първомай|Bulgaria|25.224000|42.100310
+s_f1ad4085dc|Караджалово|Bulgaria|25.320860|42.102400
+s_47793f1db2|Скобелево|Bulgaria|25.367100|42.097220
+s_98459701aa|Сталево|Bulgaria|25.395980|42.095990
+s_ec3dab863e|Ябълково|Bulgaria|25.446800|42.076050
+s_dd833ddd45|Крум|Bulgaria|25.502390|42.062860
+s_62a126bc4c|Маврудово|Bulgaria|24.840450|42.063840
+s_2cd59127eb|Ягодово|Bulgaria|24.840750|42.098160
+s_18a81f77a6|Асеновград|Bulgaria|24.869100|42.014440
+s_05a3cab7ec|Тракия|Bulgaria|24.800790|42.133220
+s_efc6c28718|Илиянци|Bulgaria|23.326560|42.751300
+s_709414098b|Кумарица|Bulgaria|23.341590|42.799940
+s_995e744ae4|Курило|Bulgaria|23.356510|42.818180
+s_a42e2a46b4|Ромча|Bulgaria|23.370360|42.852080
+s_1d7ea2d1ee|Владо Тричков|Bulgaria|23.371900|42.861220
+s_c8eda77f19|Луково|Bulgaria|23.383990|42.880030
+s_d9ebea4832|Реброво|Bulgaria|23.388480|42.899010
+s_f8e7f9542f|Томпсън|Bulgaria|23.379380|42.925770
+s_7872c5bd59|Орлин|Bulgaria|23.362750|42.951800
+s_b918f097bf|Своге|Bulgaria|23.349400|42.960070
+s_f0264436f0|Желен|Bulgaria|23.362000|42.980260
+s_78d5a72008|Церово|Bulgaria|23.349220|43.003690
+s_1d1adaedfb|Бов|Bulgaria|23.351610|43.021950
+s_c1adab4a3d|Балкан|Bulgaria|23.362660|43.053950
+s_3d20fad588|Лакатник|Bulgaria|23.378550|43.082400
+s_b264bdab88|ЖП школа - Лакатник|Bulgaria|23.393850|43.086550
+s_55ac7b95b9|Оплетня|Bulgaria|23.431480|43.097250
+s_f9fcfc4528|Левище|Bulgaria|23.466620|43.087600
+s_280638a3ba|Пролет|Bulgaria|23.472560|43.071740
+s_9d6eb38041|Елисейна|Bulgaria|23.505490|43.082180
+s_91b09c789d|Оселна|Bulgaria|23.540460|43.076950
+s_ba3548c9be|Зверино|Bulgaria|23.571260|43.081060
+s_cbb9003a83|Черепиш|Bulgaria|23.608620|43.097860
+s_7da1259606|Люти Брод|Bulgaria|23.629110|43.111830
+s_7e134a8ba3|Ребърково|Bulgaria|23.675280|43.114080
+s_06e2f1e0df|Горна Крета|Bulgaria|23.699920|43.123450
+s_dcae64ddad|Горна Оряховица|Bulgaria|25.681990|43.139800
+s_4b38e5f5a5|Козаревец|Bulgaria|25.817630|43.138750
+s_36c2fe5dab|Джулюница|Bulgaria|25.882970|43.160810
+s_55d85af513|Кесарево|Bulgaria|25.929480|43.168340
+s_fed1b1557b|Стражица|Bulgaria|25.954790|43.217080
+s_f79057dd1d|Асеново|Bulgaria|26.043810|43.256450
+s_4c50bbd269|Горица|Bulgaria|26.088180|43.269840
+s_5417b04b59|Славяново|Bulgaria|26.171590|43.293750
+s_00cd8172b9|Медовина|Bulgaria|26.182180|43.317140
+s_fb10097ddf|Попово|Bulgaria|26.232950|43.332760
+s_a4bd705d33|Светлен|Bulgaria|26.284830|43.323110
+s_4d48ef3717|Караджата|Bulgaria|26.312670|43.306310
+s_c7a75d85bc|Голямо Ново|Bulgaria|26.388550|43.332970
+s_41d9e4c109|Васил Левски|Bulgaria|26.623880|43.260910
+s_651eadf66d|Дралфа|Bulgaria|26.434140|43.331740
+s_80b55c569b|Подгорица|Bulgaria|26.472770|43.312500
+s_58e684f0b5|Здравец|Bulgaria|26.499490|43.289310
+s_923df8de16|Въбел|Bulgaria|26.528600|43.262290
+s_938610b627|Търговище|Bulgaria|26.577990|43.263480
+s_cc2d5d54c5|Ловец|Bulgaria|26.693410|43.257130
+s_a7d2ccd193|Надарево|Bulgaria|26.759220|43.245260
+s_5fa73b32c3|Кочово|Bulgaria|26.794490|43.223300
+s_04bd6084e1|Хан Крум|Bulgaria|26.890720|43.203680
+s_f7f7e1084b|Шумен|Bulgaria|26.943480|43.271450
+s_546c18c944|Мътница|Bulgaria|27.024900|43.283040
+s_5d388a9192|Мадара|Bulgaria|27.099850|43.274700
+s_3eb07c9522|Калугерица|Bulgaria|27.127940|43.302400
+s_ddeb45dbc2|Тракия (Шумен)|Bulgaria|26.958680|43.278620
+s_7528e9c2f4|Дибич|Bulgaria|26.993500|43.226910
+s_63e440c572|Радко Димитриево|Bulgaria|27.012050|43.182740
+s_93e99ca03c|Ивански|Bulgaria|27.020100|43.152730
+s_21fb3cebde|Смядово|Bulgaria|27.029400|43.076200
+s_af4a427361|Бял Бряг|Bulgaria|27.121300|43.059510
+s_d50fb165ec|Желъд|Bulgaria|27.177660|43.044190
+s_6ab3f5a257|Арковна|Bulgaria|27.199880|43.038280
+s_1d0566f26b|Партизани|Bulgaria|27.256110|43.019010
+s_4d31d9a55e|София Север|Bulgaria|23.316470|42.726550
+s_7796abc285|Мездра|Bulgaria|23.714920|43.142150
+s_5dd000070e|Брусен|Bulgaria|23.749430|43.139720
+s_5dc6e43039|Ослен|Bulgaria|23.791580|43.129800
+s_0682033ccb|Синьо Бърдо|Bulgaria|23.825580|43.134550
+s_9bd5fbda67|Струпец|Bulgaria|23.865710|43.135920
+s_da1a915e99|Роман|Bulgaria|23.921450|43.154510
+s_1407e206a4|Радовене|Bulgaria|23.956630|43.167960
+s_a6d0be4ea2|Кунино|Bulgaria|24.006330|43.187320
+s_ee86c31155|Карлуково|Bulgaria|24.071340|43.188850
+s_0c704d57cc|Реселец|Bulgaria|24.052440|43.245330
+s_89cb04fded|Червен Бряг|Bulgaria|24.078910|43.282200
+s_492415abfd|Рупци Север|Bulgaria|24.153040|43.286320
+s_8a421c5045|Хумата|Bulgaria|24.209150|43.286610
+s_d05e971b8d|Телиш|Bulgaria|24.252660|43.330620
+s_83fc66e659|Горни Дъбник|Bulgaria|24.344400|43.380260
+s_f1ae125cf8|Долни Дъбник|Bulgaria|24.429490|43.414060
+s_a7f5d39702|Ясен|Bulgaria|24.531100|43.434180
+s_7815967286|Плевен Запад|Bulgaria|24.593090|43.429960
+s_7d03f9d4ff|Плевен|Bulgaria|24.614470|43.420850
+s_7d3400a75f|Гривица|Bulgaria|24.695460|43.410080
+s_39ad0f2333|Пордим|Bulgaria|24.847500|43.386240
+s_32fe26a61b|Одърне|Bulgaria|24.935100|43.373200
+s_63f12e2d60|Каменец|Bulgaria|25.006130|43.362800
+s_3672883708|Левски|Bulgaria|25.143080|43.351330
+s_6328a89261|Градище|Bulgaria|25.208490|43.326210
+s_a94f470a78|Бутово|Bulgaria|25.217000|43.302570
+s_389df886ef|Павликени|Bulgaria|25.300970|43.233630
+s_87b78395d0|Михалци Стамболово|Bulgaria|25.360840|43.216000
+s_68b1a51e6c|Лесичери|Bulgaria|25.415860|43.200890
+s_28d4dd057e|Русаля Дичин|Bulgaria|25.471090|43.193230
+s_f74f505f44|Ресен|Bulgaria|25.564020|43.181420
+s_83c77cd759|Поликраище|Bulgaria|25.620100|43.167490
+s_da7a8ae3c7|Долна Митрополия|Bulgaria|24.537690|43.472990
+s_ba19dddbd1|Чифлик|Bulgaria|24.559150|43.502880
+s_e0221cc99c|Божурица|Bulgaria|24.579090|43.516700
+s_f18d80b08c|Подем|Bulgaria|24.596870|43.539680
+s_55b5c1d9b9|Комарево|Bulgaria|24.632060|43.586500
+s_db626ecd9c|Крета|Bulgaria|24.667730|43.609140
+s_f23288fa29|Милковица|Bulgaria|24.712550|43.631560
+s_3bac168e09|Долни Вит|Bulgaria|24.747440|43.661620
+s_1e7d709711|Сомовит|Bulgaria|24.772100|43.689580
+s_06e7d0ed71|Черквица|Bulgaria|24.838540|43.704940
+s_aa9bb81159|Асеновци|Bulgaria|25.089940|43.330100
+s_d25873fb39|Летница|Bulgaria|25.058960|43.316040
+s_9b5fddf880|Александрово|Bulgaria|24.942650|43.265760
+s_1793a0f592|Драсов|Bulgaria|24.895680|43.265480
+s_5ab6aad476|Дойренци|Bulgaria|24.844090|43.226450
+s_d0d4291413|Йоглав|Bulgaria|24.817460|43.212440
+s_3ffc864b6e|Умаревци|Bulgaria|24.775400|43.189200
+s_e085354a68|Ловеч - спирка|Bulgaria|24.722160|43.164080
+s_c2125a91ed|Ловеч|Bulgaria|24.706760|43.137250
+s_ed92b8afaa|Ловеч Юг|Bulgaria|24.716460|43.119970
+s_8bd52a1311|Казачево|Bulgaria|24.740810|43.092630
+s_7e471d78aa|Абланица|Bulgaria|24.714480|43.035350
+s_1f4cb2a216|Лешница|Bulgaria|24.696990|43.000370
+s_2ae3f2a7fd|Ломец|Bulgaria|24.675980|42.983190
+s_b87df9a1bc|Добродан|Bulgaria|24.683680|42.963590
+s_9bb4ddea46|Калейца|Bulgaria|24.699470|42.929740
+s_e01e996785|Хлевене|Bulgaria|24.728250|43.081360
+s_9b4259be8a|Троян|Bulgaria|24.713870|42.881140
+s_2e9b14c4ce|Морава|Bulgaria|25.206380|43.452960
+s_d281c45bf2|Драгомирово|Bulgaria|25.242760|43.519480
+s_872f4930ad|Ореш|Bulgaria|25.216090|43.584520
+s_4b3892ebad|Свищов|Bulgaria|25.337230|43.623080
+s_70b5586233|Каспичан|Bulgaria|27.167040|43.311690
+s_6f5e128c45|Невша|Bulgaria|27.284350|43.249260
+s_360b986bde|Венчан|Bulgaria|27.385060|43.233080
+s_c8bac858d5|Провадия|Bulgaria|27.438210|43.189930
+s_fc80c1597d|Добрина|Bulgaria|27.443390|43.165000
+s_c0481992d4|Солна мина|Bulgaria|27.473190|43.135710
+s_f6c8b8347c|Житница|Bulgaria|27.522880|43.110570
+s_f1d05065ff|Царевци|Bulgaria|27.562820|43.096220
+s_6d2cc4d82e|Синдел|Bulgaria|27.598270|43.123070
+s_2919ffcce3|Тръстиково|Bulgaria|27.602960|43.143760
+s_dceb84f9ab|Разделна|Bulgaria|27.624240|43.168990
+s_7e2f3436c4|Повеляново|Bulgaria|27.640080|43.194300
+s_fa870b009f|Белослав|Bulgaria|27.706240|43.198780
+s_34a2eecc59|Страшимирово|Bulgaria|27.741230|43.197660
+s_1e7ab4ca06|Езерово|Bulgaria|27.768970|43.197480
+s_cfeefc3a3c|Тополите|Bulgaria|27.810590|43.200330
+s_0c584c1b53|Варна|Bulgaria|27.911990|43.198340
+s_31130638f0|Варна - спирка|Bulgaria|27.886590|43.209170
+s_81db857916|Девня|Bulgaria|27.596210|43.217740
+s_d437e34aaf|Кипра|Bulgaria|27.605480|43.259800
+s_294fc6d01b|Чернево|Bulgaria|27.595940|43.286290
+s_c6f364e19c|Суворово|Bulgaria|27.585140|43.334100
+s_fc4e0a54af|Вълчи дол|Bulgaria|27.558890|43.404790
+s_385b230f38|Генерал Киселово|Bulgaria|27.596580|43.443260
+s_64c57be329|Оборище|Bulgaria|27.647980|43.456150
+s_85c06ae765|Ботево|Bulgaria|27.709480|43.475760
+s_3adea36742|Дончево|Bulgaria|27.767990|43.518420
+s_7143e813d8|Добрич|Bulgaria|27.815500|43.566160
+s_5d782baecf|Добрич Север|Bulgaria|27.839990|43.591600
+s_4ffc26025a|Равнец|Bulgaria|27.988980|43.677340
+s_6cb7e3b379|Генерал Тошево|Bulgaria|28.033730|43.701320
+s_97465ab727|Кардам|Bulgaria|28.114610|43.753040
+s_74b469834b|Кубратово|Bulgaria|23.360180|42.776020
+s_536217d93d|Световрачене|Bulgaria|23.381380|42.783250
+s_0c54d45707|Негован|Bulgaria|23.407910|42.774640
+s_530490cb36|Локорско|Bulgaria|23.434650|42.768060
+s_cdf409996f|Кремиковци|Bulgaria|23.485620|42.751580
+s_32b4fce769|Ботунец|Bulgaria|23.517650|42.741930
+s_ffaec6f32c|Яна|Bulgaria|23.551280|42.726220
+s_0af67b1ddd|Столник|Bulgaria|23.632190|42.705500
+s_88e2a07137|Горна Малина|Bulgaria|23.686870|42.703590
+s_99c3b486b9|Негушево|Bulgaria|23.725660|42.715430
+s_8338495851|Саранци|Bulgaria|23.756720|42.715610
+s_35af43455f|Чеканчево|Bulgaria|23.774550|42.707660
+s_6ed0a22df6|Макоцево|Bulgaria|23.803510|42.689750
+s_b91bd39a9e|Долно Камарци|Bulgaria|23.862000|42.713270
+s_ab0b8b5c9a|Буново|Bulgaria|23.938400|42.715730
+s_88e56e118a|Мирково|Bulgaria|23.996830|42.703560
+s_5fa977b643|Челопеч|Bulgaria|24.076500|42.698210
+s_7e74d74276|Златица|Bulgaria|24.126620|42.716150
+s_030ce77f72|Пирдоп|Bulgaria|24.173760|42.710060
+s_9601b06358|Антон|Bulgaria|24.247220|42.729020
+s_aa903a9984|Копривщица|Bulgaria|24.339160|42.700770
+s_78542227e2|Стряма|Bulgaria|24.421310|42.695510
+s_37fa8adfc8|Клисура|Bulgaria|24.462370|42.690600
+s_e0f54f0d11|Розино|Bulgaria|24.539350|42.715810
+s_6a1132c367|Макоцево - спирка|Bulgaria|23.820890|42.689800
+s_ef45e59f07|Мирково - спирка|Bulgaria|24.021130|42.693860
+s_ec076f2d3b|Христо Даново|Bulgaria|24.607520|42.712760
+s_83ce5a1932|Кърнаре|Bulgaria|24.630280|42.698030
+s_03cbefd943|Иганово|Bulgaria|24.674030|42.676280
+s_f28c866386|Анево|Bulgaria|24.715810|42.654390
+s_5c15a5f3e0|Сопот|Bulgaria|24.742430|42.641650
+s_b9a5447786|Карлово|Bulgaria|24.804980|42.631760
+s_36b13b7b46|Ботев|Bulgaria|24.893510|42.601470
+s_83ab88b64b|Свежен|Bulgaria|24.945460|42.576600
+s_8a7f283ad5|Калофер|Bulgaria|25.004190|42.596390
+s_943ba52546|Осетеново|Bulgaria|25.030390|42.613040
+s_6d0641446d|Манолово|Bulgaria|25.057190|42.627020
+s_ce777966c3|Тъжа|Bulgaria|25.090340|42.639160
+s_39fc9bd064|Търничени|Bulgaria|25.120340|42.633660
+s_587cf9b7e9|Габарево|Bulgaria|25.157040|42.633470
+s_1dafb83b02|Павел Баня|Bulgaria|25.191070|42.636280
+s_ece7fb8ff3|Сахране|Bulgaria|25.223100|42.645840
+s_3e0673aec6|Голямо Дряново|Bulgaria|25.252130|42.656810
+s_fc3a0f7faa|Дунавци|Bulgaria|25.302490|42.659150
+s_a0148b0775|Казанлък|Bulgaria|25.393010|42.614050
+s_f5d1134a6f|Черганово|Bulgaria|25.474780|42.588490
+s_8b97b29abf|Тулово|Bulgaria|25.554510|42.572070
+s_ad1a4543d8|Дъбово|Bulgaria|25.637630|42.614020
+s_04b7c4ccf1|Ветрен|Bulgaria|25.689890|42.615840
+s_02840c889d|Николаево|Bulgaria|25.783160|42.632210
+s_656f5bacec|Гурково|Bulgaria|25.814260|42.653880
+s_6e4fd8bb14|Твърдица|Bulgaria|25.898450|42.695330
+s_5f7dbb85de|Сборище|Bulgaria|25.968720|42.677660
+s_42ce164844|Шивачево|Bulgaria|26.026920|42.680140
+s_a2ca8e4f14|Чумерна|Bulgaria|26.072630|42.677790
+s_c43b758316|Орешак|Bulgaria|26.113920|42.647110
+s_770036a64e|Гавраилово|Bulgaria|26.171460|42.640290
+s_8158fa75cd|Чинтулово|Bulgaria|26.243370|42.648540
+s_bd0d47f17a|Селиминово|Bulgaria|26.145660|42.642150
+s_6ac27df13b|Сливен|Bulgaria|26.336040|42.666650
+s_32622539bd|Таню Войвода|Bulgaria|26.386000|42.642290
+s_b79e8f3b7d|Желю Войвода|Bulgaria|26.486190|42.605910
+s_47d73ac437|Зимница|Bulgaria|26.598140|42.585460
+s_86834611a2|Стралджа|Bulgaria|26.688560|42.592390
+s_b6a1ce85e5|Атолово|Bulgaria|26.734090|42.595900
+s_818900de98|Церковски|Bulgaria|26.841270|42.620790
+s_6da904bf75|Карнобат|Bulgaria|26.977380|42.667880
+s_c029c301a6|Вълчин|Bulgaria|26.890400|42.725100
+s_6a4e2b6014|Лозарево|Bulgaria|26.887470|42.769040
+s_452d9473e8|Климаш|Bulgaria|26.906760|42.778530
+s_445ae149a8|Подвис|Bulgaria|26.875700|42.802120
+s_8d56790ec0|Прилеп|Bulgaria|26.912080|42.822590
+s_0472a09ec6|Ведрово|Bulgaria|26.972720|42.832520
+s_700c7dd00f|Завет|Bulgaria|27.038950|42.841630
+s_d6132960e8|Завет - спирка|Bulgaria|27.058180|42.838330
+s_f991b6f816|Люляково|Bulgaria|27.100530|42.845740
+s_b91774816d|Листец|Bulgaria|27.129250|42.860570
+s_e208b9bde9|Дъскотна|Bulgaria|27.194200|42.885750
+s_6db66aedf2|Търнак|Bulgaria|27.217640|42.936700
+s_73cc613de7|Струя|Bulgaria|27.269980|42.956540
+s_89830fb77f|Аспарухово|Bulgaria|27.317050|42.987530
+s_b32a31bad8|Комунари|Bulgaria|27.290520|43.006660
+s_36aabc8588|Боряна|Bulgaria|27.294050|43.039520
+s_61c169d943|Дългопол|Bulgaria|27.341140|43.048100
+s_1f1a066329|Величково|Bulgaria|27.440450|43.046890
+s_01c0d81990|Нова Шипка|Bulgaria|27.517730|43.052760
+s_5423a2b50c|Юнак|Bulgaria|27.613400|43.089150
+s_bd87f2c81e|Димитровград Север|Bulgaria|25.573400|42.071250
+s_92089a468a|Меричлери|Bulgaria|25.491110|42.121410
+s_5dc519afef|Меричлери - спирка|Bulgaria|25.495170|42.137030
+s_491b08d138|Димитриево|Bulgaria|25.546890|42.186890
+s_dd225e1f08|Правда|Bulgaria|25.679690|43.154170
+s_d372c3ab52|Янтра|Bulgaria|25.665560|43.206780
+s_b654e619e0|Крушето|Bulgaria|25.669080|43.242050
+s_d7f8d3631e|Куцина|Bulgaria|25.646890|43.268720
+s_309c2c7771|Петко Каравелово|Bulgaria|25.639690|43.299030
+s_92b5c4688c|Полски Сеновец|Bulgaria|25.638510|43.319280
+s_7bc78a6c96|Раданово|Bulgaria|25.638360|43.342440
+s_7850af3281|Полски Тръмбеш|Bulgaria|25.634280|43.370360
+s_201c014b19|Полско Косово|Bulgaria|25.670430|43.427020
+s_cb39c7ccfd|Бяла|Bulgaria|25.669370|43.468950
+s_14ec2b7bc5|Стърмен|Bulgaria|25.680830|43.487060
+s_3ed5b6d9b1|Моруница|Bulgaria|25.755550|43.489960
+s_edc3331faf|Борово|Bulgaria|25.809770|43.488210
+s_8a06e6bfbf|Батишница|Bulgaria|25.849880|43.545340
+s_abff411ccf|Две могили|Bulgaria|25.872730|43.588390
+s_369101b6ca|Табачка|Bulgaria|25.937780|43.621260
+s_f71f8be596|Кошов|Bulgaria|25.965820|43.650940
+s_1eaa51aebe|Иваново|Bulgaria|25.955550|43.684190
+s_761186d0b5|Божичен|Bulgaria|25.938260|43.721750
+s_af6b971de7|Долапите|Bulgaria|25.907730|43.756060
+s_07102b83dd|Яворовец|Bulgaria|25.638350|42.660150
+s_65bad83fc8|Радунци|Bulgaria|25.596190|42.678000
+s_2cd5912de6|Борущица|Bulgaria|25.585370|42.719700
+s_6ce73cdfea|Кръстец|Bulgaria|25.551980|42.769770
+s_696ee43919|Бъзовец|Bulgaria|25.543530|42.788600
+s_df05cb2b67|Радевци|Bulgaria|25.511480|42.791040
+s_8ecb54c46f|Плачковци|Bulgaria|25.479710|42.827950
+s_b7facee43d|Божковци|Bulgaria|25.465450|42.855880
+s_daf70ddaf3|Трявна|Bulgaria|25.496740|42.873300
+s_06421a957c|Стайновци|Bulgaria|25.494010|42.901560
+s_b6560a2037|Царева Ливада|Bulgaria|25.454700|42.933080
+s_a4f71f0a8c|Бачо Киро|Bulgaria|25.431860|42.957700
+s_13fcff47b6|Дряново|Bulgaria|25.476060|42.971400
+s_3fbc76ce5f|Дряново - спирка|Bulgaria|25.488370|42.980300
+s_d44004dc10|Ганчовец|Bulgaria|25.517300|42.991280
+s_ede877573a|Соколово|Bulgaria|25.531580|43.020840
+s_cff2b02e3f|Дебелец|Bulgaria|25.596960|43.045520
+s_ead15f5325|Велико Търново|Bulgaria|25.638190|43.074140
+s_157edcff97|Трапезица|Bulgaria|25.645380|43.087270
+s_0700a309f0|Самоводене|Bulgaria|25.618890|43.137830
+s_7dbf80a81c|Стойчевци|Bulgaria|25.408870|42.931870
+s_36caf6f5fa|Съботковци|Bulgaria|25.396670|42.912600
+s_638bcd3155|Габрово|Bulgaria|25.316850|42.885120
+s_45a91abb0b|Подкова|Bulgaria|25.389900|41.410740
+s_2722256df4|Рогозче|Bulgaria|25.362590|41.443120
+s_b99e2e54b3|Птичар|Bulgaria|25.372020|41.458820
+s_e7801098d4|Горско Дюлево|Bulgaria|25.381940|41.477100
+s_4f0b7c5b02|Момчилград|Bulgaria|25.403720|41.526550
+s_0e61b5bc6f|Джебел|Bulgaria|25.392490|41.563360
+s_eec140d79b|Глухар|Bulgaria|25.390660|41.590450
+s_5e351737ad|Кърджали|Bulgaria|25.388320|41.630820
+s_b7462c751f|Желязна Врата|Bulgaria|25.445940|41.627160
+s_223e5f6cfd|Момина Скала|Bulgaria|25.465170|41.614810
+s_e0b169e16e|Широко Поле|Bulgaria|25.467670|41.637380
+s_b15c425a0b|Звезделина|Bulgaria|25.482660|41.642630
+s_5f049b18a0|Средна Арда|Bulgaria|25.512230|41.637900
+s_06ced24efd|Калоянци|Bulgaria|25.547670|41.670910
+s_30240c6d6c|Перперек|Bulgaria|25.543500|41.685830
+s_7632d4c29d|Мъдрец|Bulgaria|25.520740|41.694060
+s_80cb74344d|Добриново|Bulgaria|25.531660|41.713450
+s_73b39cde7e|Мост|Bulgaria|25.530340|41.741110
+s_28b3b5aa03|Маслиново|Bulgaria|25.544080|41.769840
+s_3bdbdb70c3|Царева Поляна|Bulgaria|25.587520|41.788750
+s_7e4c491d08|Книжовник|Bulgaria|25.596260|41.825050
+s_9ac09d0394|Малево|Bulgaria|25.615580|41.864060
+s_041cb701cc|Хасково|Bulgaria|25.579850|41.933070
+s_1fec02b960|Узунджово|Bulgaria|25.634370|41.967890
+s_5ce1c5492f|Михайлово|Bulgaria|25.529300|42.242730
+s_6b66fa2a57|Калояновец|Bulgaria|25.569380|42.310940
+s_a6079fd461|Християново|Bulgaria|25.595160|42.351690
+s_a99f93c316|Еленино|Bulgaria|25.599390|42.370370
+s_677dc3880f|Стара Загора|Bulgaria|25.629440|42.416200
+s_55192b65e5|Змейово|Bulgaria|25.596150|42.498810
+s_e95f7ba43a|Ягода|Bulgaria|25.560690|42.535020
+s_a12649fb6b|Русе|Bulgaria|25.955830|43.833140
+s_b3228f2bf2|Русе Товарна|Bulgaria|25.977720|43.854250
+s_c76d7b4c79|Захарна фабрика|Bulgaria|23.291460|42.712950
+s_43b776c227|Горна баня|Bulgaria|23.242460|42.675570
+s_801defabf0|Владая|Bulgaria|23.185210|42.623290
+s_6f2c6a4cb7|Драгичево|Bulgaria|23.132740|42.605190
+s_78754ad56f|Даскалово|Bulgaria|23.112610|42.602350
+s_8383a7056d|Метал|Bulgaria|23.099290|42.603200
+s_f12757a36a|Перник Разпределителна|Bulgaria|23.061510|42.604910
+s_f503501882|Перник|Bulgaria|23.030700|42.601220
+s_cfd9b2c9f5|Кракра|Bulgaria|23.008930|42.596930
+s_320b4a7756|Батановци|Bulgaria|22.953530|42.595650
+s_4d84f41882|Копаница|Bulgaria|22.938100|42.573010
+s_69e85160fc|Радомир|Bulgaria|22.952280|42.538740
+s_8753cf386c|Кошарите|Bulgaria|22.955180|42.491850
+s_3dbe3ae384|Долни Раковец|Bulgaria|22.995690|42.467890
+s_ada81534d1|Кондофрей|Bulgaria|23.017900|42.454560
+s_c8ecc104b5|Чуковец|Bulgaria|23.044950|42.431450
+s_77376dd5f4|Гълъбник|Bulgaria|23.085110|42.413220
+s_0cd19a6932|Делян|Bulgaria|23.109380|42.387510
+s_c7efcb6ebb|Марек|Bulgaria|23.112020|42.351800
+s_d91f20b3a6|Дяково|Bulgaria|23.105320|42.329250
+s_26e1e19f62|Яхиново|Bulgaria|23.128810|42.287550
+s_9a563dd320|Дупница - спирка|Bulgaria|23.128510|42.277250
+s_49a3d815af|Дупница|Bulgaria|23.103620|42.260270
+s_2ff4d644f7|Джерман|Bulgaria|23.080110|42.225380
+s_64207cdd79|Усойка|Bulgaria|23.057260|42.194540
+s_9009be84ee|Бобошево|Bulgaria|23.037460|42.158450
+s_68201e7a30|Мурсалево|Bulgaria|23.038220|42.117430
+s_67d9bb1f9a|Кочериново|Bulgaria|23.037580|42.080810
+s_b70a9a7cd9|Бяло поле|Bulgaria|23.043690|42.031800
+s_39bd0f6cf2|Благоевград - спирка|Bulgaria|23.084720|41.991600
+s_4e73550f71|Благоевград|Bulgaria|23.085110|42.013590
+s_d01cb63b1b|Железница|Bulgaria|23.104900|41.925400
+s_89cc8ca164|Симитли|Bulgaria|23.106980|41.884250
+s_af53274d36|Черниче|Bulgaria|23.128840|41.860070
+s_7a2cf387eb|Стара Кресна|Bulgaria|23.163810|41.804260
+s_09049f0f49|Пейо Яворов|Bulgaria|23.154210|41.749620
+s_56b6d66c58|Кресна - спирка|Bulgaria|23.151370|41.727700
+s_4150b65ad0|Кресна|Bulgaria|23.173190|41.709870
+s_11cc8bd325|Градешница|Bulgaria|23.184720|41.677230
+s_c5fc7fe5d4|Струмяни|Bulgaria|23.198930|41.641120
+s_141d0fd128|Сандански|Bulgaria|23.251700|41.542750
+s_e2ece769cd|Дамяница|Bulgaria|23.270100|41.504820
+s_3282930ec1|Генерал Тодоров|Bulgaria|23.280500|41.455880
+s_4ebb2eade5|Марикостино|Bulgaria|23.324180|41.438600
+s_099d3b2653|Марино Поле|Bulgaria|23.335530|41.415080
+s_f81402945c|Кулата|Bulgaria|23.361610|41.391390
+s_d89f68594b|Рупите|Bulgaria|23.267290|41.452640
+s_955dbcd1e3|Мулетарово|Bulgaria|23.255460|41.435340
+s_019f1542b1|Петрич|Bulgaria|23.206630|41.408240
+s_658f886ad8|Бела Вода|Bulgaria|22.982840|42.599530
+s_57834d8100|Бригадир|Bulgaria|23.166560|42.792640
+s_dc382a532f|Хераково|Bulgaria|23.098240|42.814700
+s_2ffb0fcfde|Храбърско|Bulgaria|23.061900|42.805430
+s_b5ffa8369e|Златуша|Bulgaria|23.039830|42.765570
+s_3e97ec923a|Бригадирска Слава|Bulgaria|23.023400|42.757720
+s_33a710bc74|Радуй|Bulgaria|23.023280|42.732800
+s_e316149751|Разменна|Bulgaria|23.028430|42.711090
+s_3d62553892|Разменна - спирка|Bulgaria|23.027240|42.743450
+s_9e55df9d70|Прибой|Bulgaria|22.931790|42.488050
+s_586d938253|Александър Димитров|Bulgaria|22.906230|42.458810
+s_9a30e4c0f7|Дебели лаг|Bulgaria|22.884940|42.463180
+s_784eef64c7|Егълница|Bulgaria|22.860140|42.479350
+s_31872e3fd3|Калища|Bulgaria|22.842880|42.486840
+s_078375e066|Жабляно|Bulgaria|22.790380|42.490910
+s_85eda6fc3d|Земен|Bulgaria|22.747440|42.481010
+s_cc6e8923c4|Скакавица|Bulgaria|22.694060|42.421250
+s_2aaf56e8fe|Раждавица|Bulgaria|22.706930|42.379680
+s_e89de68dea|Шишковци|Bulgaria|22.717560|42.351320
+s_342d7ce7fe|Копиловци|Bulgaria|22.732790|42.331350
+s_3f3b1e9b40|Кюстендил|Bulgaria|22.682870|42.289010
+s_c5938afa84|Соволяно|Bulgaria|22.647010|42.333410
+s_8858dbdd5f|Мазарачево|Bulgaria|22.621250|42.348340
+s_b8a7de794f|Кършалево|Bulgaria|22.574740|42.352230
+s_781f2ef77b|Дождевица|Bulgaria|22.553000|42.346760
+s_f46b291fef|Церовица|Bulgaria|22.531180|42.341830
+s_8b44c01615|Леска|Bulgaria|22.517650|42.330060
+s_f265c5d3bf|Кутугерци|Bulgaria|22.499990|42.320560
+s_605a3a71a7|Долно Село|Bulgaria|22.496850|42.298610
+s_6dbda50de6|Преколница|Bulgaria|22.500990|42.273960
+s_fd29f3cd92|Гюешево|Bulgaria|22.476180|42.235770
+s_786e8df7d5|Моравица|Bulgaria|23.668390|43.151170
+s_0b06ac8f8c|Руска Бяла|Bulgaria|23.641690|43.161550
+s_a364bb1bc3|Враца|Bulgaria|23.558070|43.208740
+s_1b6aa23192|Бели Извор|Bulgaria|23.461540|43.278750
+s_1faf1f36bf|Власатица|Bulgaria|23.465730|43.303610
+s_5d512b939a|Враца - спирка|Bulgaria|23.518440|43.237730
+s_905f2c6d31|Криводол|Bulgaria|23.472480|43.366880
+s_cd4fa86866|Ракево|Bulgaria|23.426140|43.416210
+s_7a88a0790c|Палилула|Bulgaria|23.389720|43.435710
+s_8c0d04884a|Охрид|Bulgaria|23.365660|43.452710
+s_272eab56d1|Бойчиновци|Bulgaria|23.338490|43.475100
+s_6646afd1e8|Мърчево|Bulgaria|23.339650|43.515850
+s_96b4937de0|Габровница|Bulgaria|23.266490|43.535210
+s_8ebc9dc50f|Долно Церовене|Bulgaria|23.225040|43.592270
+s_10a6bf923b|Медковец|Bulgaria|23.164060|43.617310
+s_e1d2e37426|Брусарци|Bulgaria|23.075430|43.665100
+s_ff4cfc09f4|Дъбова Махала|Bulgaria|23.016610|43.684270
+s_1e291dc8e1|Дреновец|Bulgaria|22.972920|43.692410
+s_4e39782429|Воднянци|Bulgaria|22.851690|43.704730
+s_58f86ff04a|Орешец|Bulgaria|22.744640|43.659460
+s_ab36c04ec9|Белщица|Bulgaria|22.708800|43.710660
+s_47c4b399a9|Димово|Bulgaria|22.722060|43.735900
+s_5cad58b51f|Макреш|Bulgaria|22.731930|43.768300
+s_982a7638cc|Срацимир|Bulgaria|22.756830|43.820790
+s_068d2053b9|Жеглица|Bulgaria|22.799530|43.886760
+s_6f8e4908fd|Видбол|Bulgaria|22.819500|43.913310
+s_c9a4381270|Видин Товарна|Bulgaria|22.848380|43.972290
+s_6e014aba0b|Видин|Bulgaria|22.875170|43.984260
+s_c2560334da|Ерден|Bulgaria|23.284860|43.470620
+s_a4b86ea3ca|Монтана|Bulgaria|23.230040|43.408330
+s_25454aa561|Благово|Bulgaria|23.224740|43.361000
+s_f96fdde136|Боровци|Bulgaria|23.180610|43.320960
+s_1b56959fea|Бокиловци|Bulgaria|23.174520|43.277120
+s_4563a965db|Берковица|Bulgaria|23.139880|43.239950
+s_8d9f0c1b83|Крива Бара|Bulgaria|23.099060|43.685950
+s_5fc5b4e103|Василовци|Bulgaria|23.130830|43.712350
+s_87ba2af4a2|Сталийска Махала|Bulgaria|23.165160|43.742200
+s_9441338d6c|Трайково|Bulgaria|23.191500|43.760440
+s_f6d093e3c7|Момин Брод|Bulgaria|23.218050|43.783260
+s_2506a56451|Лом|Bulgaria|23.241860|43.821780
+s_5d3c40d4e7|Филипово|Bulgaria|24.736820|42.166690
+s_57d443e4df|Скутаре|Bulgaria|24.851190|42.188510
+s_1fb87d8b89|Маноле|Bulgaria|24.923420|42.185230
+s_41f88b304a|Белозем|Bulgaria|25.045930|42.201670
+s_744377d2fb|Опълченец|Bulgaria|25.125330|42.196980
+s_787047883f|Оризово|Bulgaria|25.175400|42.204630
+s_56f18303d5|Черна Гора|Bulgaria|25.227170|42.220580
+s_98b7d9fcdc|Спасово|Bulgaria|25.321040|42.219120
+s_5b250b6340|Чирпан|Bulgaria|25.339740|42.203600
+s_a2d376f1eb|Свобода|Bulgaria|25.433920|42.240550
+s_dc031f7d7f|Самуилово|Bulgaria|25.521060|42.222760
+s_b98a6c3918|Царацово|Bulgaria|24.681410|42.188860
+s_e04aa6353c|Бенковски|Bulgaria|24.639500|42.205070
+s_c6efb7ac9f|Съединение|Bulgaria|24.534370|42.260040
+s_5c28a2ea61|Тополов Дол|Bulgaria|24.452320|42.325200
+s_da90ac1307|Овчеполци|Bulgaria|24.396490|42.349350
+s_5fd1698a46|Цар Асен|Bulgaria|24.367010|42.367320
+s_11ba3505f4|Смилец|Bulgaria|24.374190|42.414220
+s_8ad2b87917|Дюлево|Bulgaria|24.371660|42.450360
+s_3374f31734|Стрелча|Bulgaria|24.331090|42.493010
+s_67c30f833c|Панагюрище|Bulgaria|24.196910|42.492230
+s_d89e9a4ba6|Труд|Bulgaria|24.724110|42.230210
+s_2b49254d9c|Граф Игнатиево|Bulgaria|24.732310|42.283990
+s_a235a28c16|Калояново|Bulgaria|24.755460|42.334250
+s_8c6c7db687|Чернозем|Bulgaria|24.777070|42.380330
+s_1c54d1aa93|Долна Махала|Bulgaria|24.778650|42.408230
+s_4480e65d10|Горна Махала|Bulgaria|24.782600|42.443870
+s_62af62185b|Иван Вазово|Bulgaria|24.797000|42.463300
+s_6f6f9f3bfa|Песнопой|Bulgaria|24.810920|42.479320
+s_cc1a3d700a|Баня|Bulgaria|24.845240|42.541930
+s_3b80f50385|Отдих|Bulgaria|24.833880|42.499440
+s_66643c1fb1|Дъбене|Bulgaria|24.780420|42.594700
+s_47d97487cd|Черничево|Bulgaria|24.705190|42.443530
+s_1cd5caa734|Светлина|Bulgaria|24.828510|42.490440
+s_f2bc9ed26c|Хисар|Bulgaria|24.700760|42.505290
+s_7b55f2eb78|Глумче|Bulgaria|27.027590|42.695050
+s_a0a9a2b3ba|Кликач|Bulgaria|27.056920|42.707090
+s_da3a79ee66|Черноград|Bulgaria|27.083820|42.722950
+s_19e089d426|Тополица|Bulgaria|27.129240|42.731990
+s_2ecf96ed4b|Карагеоргиево|Bulgaria|27.181580|42.720630
+s_09b721bdfa|Айтос|Bulgaria|27.246250|42.694740
+s_5d7364492a|Българово|Bulgaria|27.302140|42.595910
+s_498e1df491|Каменни Кариери|Bulgaria|27.287450|42.621350
+s_f649f24106|Камено|Bulgaria|27.314090|42.569540
+s_7f43a62c4c|Долно Езерово|Bulgaria|27.360680|42.516450
+s_912948b606|Владимир Павлов|Bulgaria|27.457670|42.501110
+s_7f6e2e2648|Бургас Товарна|Bulgaria|27.441730|42.513270
+s_fc83a53c69|Бургас|Bulgaria|27.472640|42.490910
+s_ab3abbc2fa|Бургас Разпределителна|Bulgaria|27.424420|42.517430
+s_93a61bfea0|Калитиново|Bulgaria|25.731490|42.426800
+s_a2deeddff3|Горно Ботево|Bulgaria|25.788700|42.431210
+s_ff1fa8dbd8|Хан Аспарух|Bulgaria|25.845230|42.444760
+s_0af79ad3be|Плоска Могила|Bulgaria|25.812870|42.436910
+s_8859000fe1|Нова Загора|Bulgaria|26.016240|42.485820
+s_66202e4c81|Коньово|Bulgaria|26.155720|42.514430
+s_d4461f01ad|Кермен|Bulgaria|26.263660|42.498050
+s_83198fda54|Бозаджии|Bulgaria|26.322530|42.471210
+s_aa50416622|Безмер|Bulgaria|26.387540|42.460210
+s_eaa4d5cbb8|Ямбол|Bulgaria|26.491410|42.495840
+s_d5e3d8876d|Завой|Bulgaria|26.530270|42.556970
+s_4d2bd4ec63|Русе Разпределителна|Bulgaria|25.997580|43.857800
+s_0062a09793|Образцов Чифлик|Bulgaria|26.032040|43.793840
+s_10cc621c4a|Червена Вода|Bulgaria|26.086540|43.792180
+s_caf3c28b9d|Ястребово|Bulgaria|26.125520|43.747960
+s_2d6e4d46c9|Ветово|Bulgaria|26.248200|43.694560
+s_9e1e85c1e2|Сеново|Bulgaria|26.381220|43.661350
+s_9e28dcd9b1|Просторно|Bulgaria|26.480630|43.643200
+s_504499f784|Разград|Bulgaria|26.509290|43.567330
+s_07657518b0|Самуил|Bulgaria|26.739150|43.512420
+s_dc034a08d5|Висока Поляна|Bulgaria|26.770040|43.469260
+s_fb03e50607|Байково|Bulgaria|26.846810|43.465160
+s_bed19f8fe3|Хитрино|Bulgaria|26.909250|43.426140
+s_d4fb249b40|Каменяк|Bulgaria|26.976680|43.400080
+s_0294583cef|Плиска|Bulgaria|27.094770|43.344580
+s_14d8dcdd44|Златна Нива|Bulgaria|27.048460|43.357850
+s_aa980a49a1|Хърсово|Bulgaria|26.784150|43.554240
+s_09c59751ff|Голяма Вода|Bulgaria|26.825560|43.578450
+s_5401bbde2d|Богданци|Bulgaria|26.821040|43.604730
+s_3e8b5f785a|Бърдоква|Bulgaria|26.807030|43.638380
+s_509875ec6f|Голям Поровец|Bulgaria|26.803910|43.667410
+s_81d9f024c5|Исперих|Bulgaria|26.834550|43.704000
+s_36eba73db1|Китанчево|Bulgaria|26.889290|43.724400
+s_3b5ebf069d|Тодорово|Bulgaria|26.935250|43.732410
+s_01dbfc936f|Безименна|Bulgaria|26.996570|43.765550
+s_11841ae500|Руйно|Bulgaria|27.034200|43.819430
+s_a456d7a4de|Черник|Bulgaria|27.104730|43.809150
+s_d6e660a28d|Дулово|Bulgaria|27.147660|43.802860
+s_7b1f7c4540|Межден|Bulgaria|27.193840|43.815350
+s_20ddddc209|Климатично училище|Bulgaria|27.244510|43.879900
+s_cf2f0469a1|Алфатар|Bulgaria|27.292380|43.940060
+s_2222c91f67|Бръмча|Bulgaria|27.295580|44.020760
+s_420ab8221f|Калипетрово|Bulgaria|27.219630|44.085540
+s_fd26bb65e9|Силистра|Bulgaria|27.250500|44.113730
+s_97b4024ad8|34ου Συντάγματος|Greece|23.651885|37.948460
+s_2eb2a88acc|Αχιλλέως|Greece|23.709877|37.930094
+s_9eff26c12d|Αγίας Φωτεινής|Greece|23.715124|37.946704
+s_99efe63aa6|ΑΓΙΟΣ ΑΝΤΩΝΙΟΣ|Greece|23.699631|38.006708
+s_2f7397c1b9|Άγιος Αλέξανδρος|Greece|23.726987|37.885047
+s_c3e538989e|ΑΓ. ΔΗΜΗΤΡΙΟΣ|Greece|23.740716|37.940544
+s_45fec6f4bb|ΑΓΙΟΣ ΕΛΕΥΘΕΡΙΟΣ|Greece|23.731823|38.020135
+s_b59d3766ee|ΑΓΙΟΣ ΙΩΑΝΝΗΣ|Greece|23.734735|37.956697
+s_81fb6fab3d|ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ|Greece|23.727711|38.006919
+s_4b5c7fb9e8|ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ|Greece|23.812314|38.017232
+s_b98b2a4c48|1η Αγίου Κοσμά|Greece|23.721242|37.894067
+s_b5126b123e|2η Αγίου Κοσμά|Greece|23.723212|37.890722
+s_cec8166a1e|ΑΚΡΟΠΟΛΗ|Greece|23.729623|37.968772
+s_1db414b9f8|ΑΛΙΜΟΣ|Greece|23.744583|37.918129
+s_2c3e110412|ΑΓΙΑ ΜΑΡΙΝΑ|Greece|23.667741|37.997096
+s_f279999340|ΜΑΡΟΥΣΙ|Greece|23.804980|38.056182
+s_81e50b126c|ΑΜΠΕΛΟΚΗΠΟΙ|Greece|23.757030|37.987344
+s_14e6135f0f|Αγγ. Μεταξά|Greece|23.751452|37.862750
+s_504a69b298|Ανδρούτσου|Greece|23.656027|37.947814
+s_2d35ef378b|ΑΝΘΟΥΠΟΛΗ|Greece|23.690366|38.017510
+s_6136c27736|Ακτή Ποσειδώνος|Greece|23.642913|37.944878
+s_8765cd8324|ΑΡΓΥΡΟΥΠΟΛΗ|Greece|23.745906|37.903112
+s_b7e69e02b0|Αγία Σκέπη|Greece|23.693980|37.933959
+s_f6778244a1|Μπάτης|Greece|23.696446|37.921518
+s_00bd0cccaa|ΣΥΝΔΕΣΗ ΠΡΟΑΣΤΙΑΚΟΥ|Greece|23.833590|38.023960
+s_1b74983065|ΕΘΝΙΚΗ ΑΜΥΝΑ|Greece|23.785751|38.000054
+s_846b119a9f|ΑΙΓΑΛΕΩ|Greece|23.681808|37.991957
+s_a1fe783489|ΕΛΑΙΩΝΑΣ|Greece|23.694176|37.987910
+s_5271296d27|ΕΛΛΗΝΙΚΟ|Greece|23.747598|37.892531
+s_5cbc68c9d4|Ελληνικό|Greece|23.720223|37.897487
+s_80008e159d|ΕΛ. ΒΕΝΙΖΕΛΟΣ|Greece|23.944820|37.936890
+s_d74490992c|ΕΥΑΓΓΕΛΙΣΜΟΣ|Greece|23.747296|37.976380
+s_5334f96d7d|ΗΛΙΟΥΠΟΛΗ|Greece|23.744600|37.929834
+s_8cfd6e11f2|ΗΡΑΚΛΕΙΟ|Greece|23.766074|38.046254
+s_194149b8d9|ΕΙΡΗΝΗ|Greece|23.783340|38.043349
+s_6fdad54cd4|Καλαμάκι|Greece|23.712849|37.909682
+s_313109e73a|ΚΑΛΛΙΘΕΑ|Greece|23.697330|37.960405
+s_33877b92c3|ΚΑΝΤΖΑ|Greece|23.869880|37.983740
+s_9ed731d8e1|Κασομούλη|Greece|23.723514|37.960443
+s_e6591100e0|ΚΑΤΕΧΑΚΗ|Greece|23.776163|37.993240
+s_6ff49f13f3|ΚΑΤ|Greece|23.804028|38.065922
+s_b5c6506083|ΚΕΡΑΜΙΚΟΣ|Greece|23.711454|37.978651
+s_91f34cf996|Κέντρο Ιστιοπλοϊας|Greece|23.731877|37.875876
+s_fc7e77b81e|ΚΟΡΥΔΑΛΛΟΣ|Greece|23.650442|37.977031
+s_02ec2faf00|ΚΟΡΩΠΙ|Greece|23.895900|37.913070
+s_06a9a84c67|Καλλιθέα|Greece|23.684050|37.942721
+s_3be18a2f22|Σ. ΛΑΡΙΣΗΣ|Greece|23.721118|37.992009
+s_640b775dbc|ΜΑΝΙΑΤΙΚΑ|Greece|23.639786|37.959560
+s_514b34ed46|ΜΟΣΧΑΤΟ|Greece|23.679688|37.955076
+s_2abf502d2a|ΝΕΑ ΙΩΝΙΑ|Greece|23.755190|38.041615
+s_1ca46adc0d|Νέο Φάληρο|Greece|23.668558|37.944597
+s_815c9dfda9|ΝΟΜΙΣΜΑΤΟΚΟΠΕΙΟ|Greece|23.805665|38.009291
+s_2ca9671872|ΟΜΟΝΟΙΑ|Greece|23.728692|37.984183
+s_bf107d61d0|ΠΑΛΛΗΝΗ|Greece|23.869290|38.005457
+s_2aef6e0d85|ΠΕΡΙΣΣΟΣ|Greece|23.744670|38.032728
+s_6f86708c64|ΠΕΤΡΑΛΩΝΑ|Greece|23.709244|37.968624
+s_65a3e0ac63|Παραλία Γλυφάδας|Greece|23.738395|37.867752
+s_c26799a302|ΣΕΠΟΛΙΑ|Greece|23.713596|38.002672
+s_e27d9122aa|ΑΓΙΑ ΒΑΡΒΑΡΑ|Greece|23.659339|37.989948
+s_d834c6d588|Βούλα|Greece|23.752749|37.849319

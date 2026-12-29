@@ -131,6 +131,47 @@
       "redistribution": true,
       "valid_from": "2026-12-29",
       "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "GB National Rail (gb-transit / Transitous snapshot)",
+      "country": "United Kingdom",
+      "path": "data/feeds/gb_national-rail.gtfs.zip",
+      "source_url": "https://github.com/planarnetwork/gb-transit/releases/latest/download/gtfs-national-rail-only.zip",
+      "license": "RSP-DATA-LICENCE+OGL-3.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30",
+      "attribution": "Derived from Rail Delivery Group RSP Data Licence, DfT OGL v3.0 and National Rail Enquiries Knowledgebase Licence; see https://planarnetwork.github.io/gb-transit/"
+    },
+    {
+      "provider": "HŽ Passenger Transport Croatia (Transitous snapshot)",
+      "country": "Croatia",
+      "path": "data/feeds/hr_hz.gtfs.zip",
+      "source_url": "https://www.hzpp.hr/api/v1/repository/download/852f76d2-8df3-4957-b30b-dc4b88b1caca",
+      "license": "CC0-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Bulgarian State Railways (Transitous snapshot)",
+      "country": "Bulgaria",
+      "path": "data/feeds/bg_bdz.gtfs.zip",
+      "source_url": "https://gtfs.livetransport.eu/gtfs/bdz.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Athens Metro (Transitous snapshot)",
+      "country": "Greece",
+      "path": "data/feeds/gr_Athens-Rail.gtfs.zip",
+      "source_url": "https://gtfs.sorunome.de/athensmetro.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
     }
   ]
 }

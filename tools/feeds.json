@@ -172,6 +172,38 @@
       "redistribution": true,
       "valid_from": "2026-12-29",
       "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Austria Railway Reference Data (Transitous snapshot)",
+      "country": "Austria",
+      "path": "data/feeds/at_Railway-Current-Reference-Data-2027.gtfs.zip",
+      "source_url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/66/2027/file",
+      "license": "AT-MOBILITAETSVERBUENDE-TERMS",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-12-31",
+      "attribution": "Use and attribution are subject to the publisher terms at https://mobilitaetsverbuende.atlassian.net/wiki/spaces/DBP/pages/185237505/Terms+of+Use"
+    },
+    {
+      "provider": "opentransportdataswiss national timetable (Transitous snapshot)",
+      "country": "Switzerland",
+      "path": "data/feeds/ch_opentransportdataswiss27.gtfs.zip",
+      "source_url": "https://data.opentransportdata.swiss/de/dataset/timetable-2027-gtfs2020/permalink",
+      "license": "CH-OPENTRANSPORTDATA-TERMS",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-12-31",
+      "attribution": "Use and attribution are subject to https://opentransportdata.swiss/de/terms-of-use/"
+    },
+    {
+      "provider": "SNCF national timetable (Transitous snapshot)",
+      "country": "France",
+      "path": "data/feeds/fr_horaires-sncf.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/fr_horaires-sncf.gtfs.zip",
+      "license": "ODbL-1.0",
+      "redistribution": true,
+      "valid_from": "2026-08-03",
+      "valid_to": "2027-06-30"
     }
   ]
 }

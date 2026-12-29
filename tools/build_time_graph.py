@@ -29,6 +29,8 @@ ALLOWED_LICENSES = {
     # The UK national rail feed is redistributed by gb-transit under the
     # upstream RSP/DfT/National Rail terms documented in its manifest.
     "RSP-DATA-LICENCE+OGL-3.0",
+    "AT-MOBILITAETSVERBUENDE-TERMS",
+    "CH-OPENTRANSPORTDATA-TERMS",
 }
 
 

@@ -23,7 +23,7 @@ The current compiler is designed for GTFS ZIP files. The first bundle should use
 
 These feeds are a legally auditable starting set, not complete European coverage. Add another country only after its feed page states a license compatible with redistribution and the license is recorded in `tools/feeds.json`.
 
-The current bundled expansion also uses the Transitous manifests for GB National Rail (upstream RSP/DfT/National Rail terms, with attribution recorded in the generated resource), HŽ Passenger Transport Croatia (CC0), Bulgarian State Railways (CC-BY-4.0), and Athens Metro (CC-BY-4.0). The compiler intentionally rejects unlicensed or ambiguous entries; for example, several national feeds for Switzerland, Denmark, Norway, Serbia, Albania, and Portugal are discoverable in Transitous but remain inventory-only until their publisher terms explicitly permit redistribution. This keeps the shipped database auditable while leaving a clear path to add those countries.
+The current bundled expansion also uses the Transitous manifests for GB National Rail (upstream RSP/DfT/National Rail terms, with attribution recorded in the generated resource), SNCF France (ODbL), Austria Railway Reference Data (publisher terms), opentransportdataswiss (publisher terms), HŽ Passenger Transport Croatia (CC0), Bulgarian State Railways (CC-BY-4.0), and Athens Metro (CC-BY-4.0). The compiler intentionally rejects unlicensed or ambiguous entries; several national feeds for Denmark, Norway, Serbia, Albania, and Portugal are discoverable in Transitous but remain inventory-only until their publisher terms explicitly permit redistribution. This keeps the shipped database auditable while leaving a clear path to add those countries.
 
 ## Useful catalogs, not blanket data licenses
 

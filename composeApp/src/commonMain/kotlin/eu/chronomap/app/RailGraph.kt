@@ -1,6 +1,8 @@
 package eu.chronomap.app
 
 import eu.chronomap.app.generated.resources.Res
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 
 data class Station(val id: String, val name: String, val country: String, val lon: Double, val lat: Double)
@@ -123,11 +125,13 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
             .toList()
     }
 
-    fun search(origin: Station, limit: Int, mode: TravelMode): List<Reachable> {
+    suspend fun search(origin: Station, limit: Int, mode: TravelMode): List<Reachable> {
         val best = mutableMapOf(origin.id to 0)
         val changes = mutableMapOf(origin.id to 0)
         val queue = MinuteQueue().apply { add(QueueEntry(origin.id, 0)) }
+        var visited = 0
         while (!queue.isEmpty()) {
+            if ((visited++ and 255) == 0) currentCoroutineContext().ensureActive()
             val current = queue.removeMin()
             val id = current.stationId
             if (current.minutes != best[id]) continue

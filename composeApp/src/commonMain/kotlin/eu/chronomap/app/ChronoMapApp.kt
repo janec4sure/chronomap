@@ -65,6 +65,9 @@ private fun MainScreen(graph: RailGraph) {
     var results by remember(origin) { mutableStateOf(emptyList<Reachable>()) }
     var suggestions by remember { mutableStateOf(emptyList<Station>()) }
     LaunchedEffect(origin, mode, hours) {
+        // Slider drags can emit many values per second. Let the latest value
+        // win instead of starting a full graph traversal for every tick.
+        delay(160)
         results = withContext(Dispatchers.Default) { graph.search(origin, (hours * 60).roundToInt(), mode) }
     }
     // Never scan and normalize the full station set during text-field

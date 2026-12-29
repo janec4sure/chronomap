@@ -25,13 +25,6 @@ actual fun EmbeddedMap(html: String) {
             settings.mixedContentMode = android.webkit.WebSettings.MIXED_CONTENT_NEVER_ALLOW
             settings.loadsImagesAutomatically = true
             settings.blockNetworkLoads = false
-            settings.setSupportZoom(false)
-            settings.builtInZoomControls = false
-            settings.displayZoomControls = false
-            overScrollMode = android.view.View.OVER_SCROLL_NEVER
-            isVerticalScrollBarEnabled = false
-            isHorizontalScrollBarEnabled = false
-            isNestedScrollingEnabled = false
             webViewClient = WebViewClient()
             tag = html
             loadDataWithBaseURL("https://maplibre.org/", html, "text/html", "UTF-8", null)

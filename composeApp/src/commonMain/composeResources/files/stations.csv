@@ -2357,6 +2357,7 @@ s_15ffb40569|DO-Willem-van-Vloten-Straße|Germany|7.497312|51.495320
 s_8ba726cbd4|Daaden Bahnhof|Germany|7.963642|50.740470
 s_b19b9e5e86|Daaden Biersdorf Ort|Germany|7.949036|50.748272
 s_a6d0e1a38b|Dabendorf, Bahnhof|Germany|13.437290|52.237330
+s_cad62ba6cc|Dabrowa Gornicza|Germany|19.185452|50.330173
 s_a4bec3c551|Dachau Bahnhof|Germany|11.444260|48.254650
 s_dacd8ebfad|Dachau Stadt|Germany|11.439761|48.266663
 s_7743c3ea5b|Dachrieden|Germany|10.442322|51.269520
@@ -9935,6 +9936,7 @@ s_c07ae3be8e|Olympia-Einkaufszentrum|Germany|11.530029|48.182198
 s_59f3bf0821|Olympiapark West|Germany|11.537423|48.166390
 s_a028ac2639|Olympiazentrum|Germany|11.556170|48.178894
 s_d969553312|Opalenica|Germany|16.400345|52.309727
+s_0a72729c7f|Opoczno Poludnie|Germany|20.231709|51.358517
 s_7fe03634bc|Oppau, Süd (BASF Q 920)|Germany|8.407917|49.512440
 s_453f59b61b|Oppau,Fritz-Ha.-Str.BASF12+13|Germany|8.410091|49.517956
 s_850be598b4|Oppenau Bahnhof|Germany|8.159761|48.472000
@@ -11496,6 +11498,7 @@ s_f1aa5e4fa3|Sophienhof|Germany|10.789720|51.641130
 s_1c7ace26ea|Sopot|Germany|18.562323|54.440166
 s_056e9c8b2d|Sorg (b. Wendelst.)|Germany|11.127710|49.346120
 s_13fce9e73f|Sorge|Germany|10.697400|51.693420
+s_d6473927d4|Sosnowiec Glowny|Germany|19.126411|50.278900
 s_857635a8fb|Sottrum(Kr Rotenburg)|Germany|9.250030|53.101242
 s_5bd5051ecb|Soyen|Germany|12.209398|48.107680
 s_a7c9a0f4e9|Spaichingen Bahnhof|Germany|8.740168|48.069103
@@ -12856,6 +12859,7 @@ s_5082bad45b|Witzenhausen-Gertenbach Bahnhof|Germany|9.804389|51.379875
 s_673b45659c|Witzighausen|Germany|10.097804|48.317444
 s_09e546aa75|Witzschdorf, Bahnhof|Germany|13.088523|50.775234
 s_703f8e6f7f|Witzwort|Germany|8.998558|54.386097
+s_123741cd97|Wloszczowa Polnoc|Germany|19.947002|50.858110
 s_bf3e313346|Woffleben|Germany|10.721395|51.555970
 s_bf2e162496|Wohltorf|Germany|10.278184|53.520588
 s_48b4dbf1f8|Wolfach Bahnhof|Germany|8.221818|48.294727
@@ -39630,3 +39634,766 @@ s_17b221c33e|Žalec|Slovenia|15.166249|46.249520
 s_16f3ca0d7f|Žalna|Slovenia|14.707554|45.939606
 s_b7680af8a3|Žirovnica|Slovenia|14.135635|46.401867
 s_6ca204d316|Žlebič|Slovenia|14.692182|45.767920
+s_a44037f1a6|Albrechtice u Č.Těš.|Slovakia|18.524588|49.793760
+s_431eb520c3|Alekšince|Slovakia|17.943018|48.364560
+s_365b59f485|Andač|Slovakia|17.967422|48.382000
+s_ddc115f9a3|Bacúch|Slovakia|19.818495|48.845080
+s_e0660a5f6d|Baden b.Wien|Slovakia|16.242764|48.004970
+s_3cdb19ef29|Bajč|Slovakia|18.211560|47.927370
+s_ce0a04ac17|Banská Belá|Slovakia|18.947317|48.474293
+s_f759323413|Banská Bystrica|Slovakia|19.163761|48.735905
+s_5a4c71fdf7|Banská Bystrica mesto|Slovakia|19.146675|48.732530
+s_28add04ff0|Banská Štiavnica|Slovakia|18.915050|48.444958
+s_9e9b2d4eb5|Banský Studenec|Slovakia|18.936512|48.456017
+s_d0890d0078|Barca|Slovakia|21.276400|48.680195
+s_164884f7f3|Bardejov|Slovakia|21.283388|49.297947
+s_f237bfd0f0|Bartošova Lehôtka|Slovakia|18.911661|48.638260
+s_0d25c2d856|Bartošovce|Slovakia|21.280016|49.196247
+s_4f8a58377f|Baumgarten|Slovakia|16.517956|47.728645
+s_c39f2d4074|Beluša|Slovakia|18.313068|49.057472
+s_bc3798eb29|Belá n.Cirochou|Slovakia|22.103203|48.979053
+s_ea9a1cdc9c|Berlin Hbf (tief)|Slovakia|13.369538|52.526443
+s_5c2efd5536|Bernolákovo|Slovakia|17.306044|48.198810
+s_bcfda64120|Bezenye|Slovakia|17.207294|47.974457
+s_4b0e2dd323|Beňuš|Slovakia|19.761265|48.829490
+s_dbeca07ce8|Beša|Slovakia|18.402134|48.139328
+s_2adc5ae161|Biel|Slovakia|22.056345|48.414470
+s_64a5c9425f|Bielovce|Slovakia|18.774454|47.997177
+s_9061df2bfe|Blatnice p.Sv.Antonínkem|Slovakia|17.439323|48.941620
+s_1f81984810|Blhovce|Slovakia|19.955086|48.278100
+s_8d04624901|Bocanovice (Boconowice)|Slovakia|18.740982|49.565000
+s_fb56451b43|Bodza|Slovakia|17.820381|47.835950
+s_fb18dfd2f9|Bohdanovce|Slovakia|21.401127|48.652607
+s_d966aeff11|Boleráz|Slovakia|17.498490|48.471134
+s_68f37c1c46|Borský Mikuláš|Slovakia|17.191748|48.643284
+s_540ec2b90b|Borša|Slovakia|21.707312|48.394890
+s_2b0d673a2d|Bošany|Slovakia|18.241743|48.593773
+s_ca9a1ff0e4|Branč|Slovakia|18.137392|48.208214
+s_094964df43|Bratislava predm.|Slovakia|17.134462|48.185410
+s_df72b6bdf6|Bratislava-Lamač|Slovakia|17.050640|48.185917
+s_f1971dfdd2|Bratislava-N.Mesto|Slovakia|17.146688|48.172894
+s_c7c0fcb454|Bratislava-Rača|Slovakia|17.160606|48.209690
+s_cb7f27cded|Bratislava-Vajnory|Slovakia|17.206747|48.195625
+s_f227f1042d|Bratislava-Vinohrady|Slovakia|17.131798|48.187336
+s_3bf49959e0|Bratislava-Vrakuňa|Slovakia|17.212994|48.145763
+s_f84a095b9f|Bratislava-Železná studienka|Slovakia|17.067545|48.177890
+s_9de94bcd36|Breitenstein am Semmering|Slovakia|15.820308|47.660770
+s_276b08c7d8|Brekov|Slovakia|21.841436|48.904100
+s_3e4fe46dd0|Brestovany|Slovakia|17.691109|48.382774
+s_d0c56451a0|Brestovec|Slovakia|17.557537|48.786884
+s_cf054ed49b|Breznička|Slovakia|19.739810|48.424150
+s_faa441d716|Brezno|Slovakia|19.628782|48.802494
+s_5da0704b96|Brezno mesto|Slovakia|19.647255|48.805210
+s_4130daac0f|Brezno-Halny|Slovakia|19.665438|48.818554
+s_a8906924f2|Brezno-Rohozná|Slovakia|19.708776|48.795810
+s_029b9fc7bf|Brodno|Slovakia|18.752403|49.267400
+s_ca6de94f58|Brodské|Slovakia|17.023067|48.693570
+s_2b8e285182|Bruck/Leitha|Slovakia|16.781193|48.019844
+s_ce07422b20|Brusno kúpele|Slovakia|19.386280|48.792736
+s_802aaf7ee6|Budapest-Keleti pu|Slovakia|19.086231|47.501390
+s_daa290b37b|Budapest-Nyugati pu|Slovakia|19.058931|47.512497
+s_646f266ede|Bujakovo zast.|Slovakia|19.690012|48.822323
+s_f771c6f179|Buková|Slovakia|17.450650|48.552450
+s_08a1078a42|Bušovce|Slovakia|20.493608|49.217842
+s_d7539b4be4|Bystričany|Slovakia|18.489540|48.659880
+s_673fb4fcb5|Bystré|Slovakia|21.541775|49.004444
+s_ae8008688a|Bystřice (Bystrzyca)|Slovakia|18.717167|49.637287
+s_3a09eaca36|Bytča|Slovakia|18.553217|49.208380
+s_1afffa63be|Bytčica|Slovakia|18.730593|49.189095
+s_87cc081964|Bzenica|Slovakia|18.738290|48.529370
+s_1d417d3ff7|Bziny|Slovakia|19.320396|49.230297
+s_20a789db8d|Báhoň|Slovakia|17.449547|48.306180
+s_82a4c75700|Bánov|Slovakia|18.167550|48.046480
+s_640a2d50d1|Bánovce n.Bebravou|Slovakia|18.251287|48.721140
+s_a8f1b78117|Bánovce n.Ondavou|Slovakia|21.834840|48.680202
+s_8ebfa59900|Bíňa|Slovakia|18.635052|47.921020
+s_149dc34a0e|Bíňovce|Slovakia|17.472666|48.502197
+s_8b174794b0|Cerová-Lieskové|Slovakia|17.403423|48.597565
+s_a57c8958c4|Cestice|Slovakia|21.097958|48.587290
+s_97ef7afc9a|Chmeľnica|Slovakia|20.730722|49.292927
+s_5658b2066b|Chotín|Slovakia|18.189903|47.809826
+s_5176e1cbac|Chrabrany|Slovakia|18.147802|48.532417
+s_61c8c97192|Chrasť n.Hornádom|Slovakia|20.700422|48.926563
+s_4a259e3a9d|Chrenovec|Slovakia|18.712725|48.779057
+s_89ae76e911|Chvatimech|Slovakia|19.558294|48.803825
+s_a973d74d48|Chynorany|Slovakia|18.275074|48.608913
+s_27c3d37453|Cífer|Slovakia|17.486345|48.323820
+s_456abda73b|Danielov Dom|Slovakia|20.166569|49.118034
+s_417481ba19|Dedinky|Slovakia|20.381927|48.856518
+s_aa638686b7|Demjata obec|Slovakia|21.312649|49.108630
+s_d783fbfb0c|Detva|Slovakia|19.406149|48.534690
+s_b7db6ba394|Deutschkreutz|Slovakia|16.619816|47.604780
+s_75720ccb42|Devínska N.Ves|Slovakia|16.976547|48.219810
+s_2b37a325a7|Devínske Jazero|Slovakia|16.961298|48.249687
+s_b03f8e7080|Diviaky|Slovakia|18.850504|48.876953
+s_6b784b3be3|Dlhá n.Oravou|Slovakia|19.446758|49.265514
+s_e94ec24500|Dlhé n.Cirochou|Slovakia|22.054956|48.955708
+s_051b5e83a3|Dlhé n.Cirochou obec|Slovakia|22.066536|48.959488
+s_b80e446596|Dobrá|Slovakia|22.025250|48.408060
+s_6006785566|Dobšinská Ľadová Jas.|Slovakia|20.296524|48.877193
+s_57fc6b7e80|Dohňany|Slovakia|18.287193|49.146603
+s_2927e6361c|Dolná Seč|Slovakia|18.569452|48.174232
+s_22f3d5056b|Dolné Hámre|Slovakia|18.718830|48.475790
+s_aade7dab1e|Dolné Kočkovce|Slovakia|18.325224|49.087640
+s_5e7b6bc04a|Dolné Krškany|Slovakia|18.093306|48.271954
+s_2c0eb8f4d2|Dolné Naštice|Slovakia|18.248781|48.691326
+s_1015cf4ea5|Dolný Bar|Slovakia|17.693413|47.968334
+s_73e2b6c035|Dolný Hričov|Slovakia|18.642372|49.240400
+s_c2a22e1ec7|Dolný Kubín|Slovakia|19.296932|49.217762
+s_961c7c0406|Dolný Kubín zast.|Slovakia|19.279247|49.212692
+s_6174a358b5|Dolný Smokovec|Slovakia|20.239830|49.132950
+s_e12cbe6857|Dolný Štál|Slovakia|17.743155|47.952404
+s_a2a358829c|Drassburg|Slovakia|16.495007|47.748867
+s_f22f10ca74|Drienovská Nová Ves|Slovakia|21.245216|48.912388
+s_5a7353c16c|Drienovská Nová Ves obec|Slovakia|21.244392|48.899040
+s_3682bbfacc|Dubnica n.Váhom|Slovakia|18.167461|48.967266
+s_01902a9ddd|Dubová|Slovakia|19.439474|48.814606
+s_b9d452279c|Dunajov|Slovakia|18.818586|49.360767
+s_4ae78cc856|Dunajská Streda|Slovakia|17.608185|47.994225
+s_f3aaf69b20|Dvory n.Žitavou|Slovakia|18.249630|47.969517
+s_1f61d18de1|Dyčka|Slovakia|18.287113|48.235786
+s_d53f6db5d0|Ebenfurth|Slovakia|16.362682|47.878716
+s_9dd7976119|Ebreichsdorf|Slovakia|16.408958|47.961693
+s_81b78a1007|Fiľakovo|Slovakia|19.832397|48.267310
+s_70c80c53bc|Fiľakovo zast.|Slovakia|19.827675|48.274517
+s_50fca684c7|Flughafen BER - Terminal 1-2|Slovakia|13.512300|52.366490
+s_3c8c18e5e8|Flughafen BER - Terminal 5 (Schönefeld)|Slovakia|13.512947|52.392240
+s_760471f1cd|Forbasy|Slovakia|20.620920|49.296610
+s_bd549f4c94|Forro-Encs|Slovakia|21.117880|48.328710
+s_fab5d24dea|Fulianka|Slovakia|21.334024|49.068336
+s_d1ed2cf450|Galanta|Slovakia|17.723026|48.185910
+s_c7a7b71b85|Gattendorf|Slovakia|16.980566|48.011490
+s_e779b611b5|Gašparovo|Slovakia|19.745646|48.827870
+s_85b2051cba|Gbelce|Slovakia|18.506908|47.850437
+s_8d537ef2f9|Gbely|Slovakia|17.090990|48.724407
+s_af3463cfba|Gelnica|Slovakia|20.947365|48.859306
+s_7b0a5c138c|Gelnica mesto|Slovakia|20.934923|48.851345
+s_e079eb25ad|Gloggnitz|Slovakia|15.948038|47.678673
+s_8cbdf12f26|Gortva|Slovakia|20.026846|48.301815
+s_4cd9da8bb6|Gramatneusiedl|Slovakia|16.489730|48.036667
+s_d65996da28|Gánovce|Slovakia|20.315174|49.024426
+s_fab9456682|Gáň|Slovakia|17.723389|48.234604
+s_70c6513184|Götzendorf/Leitha|Slovakia|16.585720|48.026650
+s_0a9f1b00e4|Hajnáčka|Slovakia|19.932302|48.235996
+s_efacfef7c8|Halmaj|Slovakia|20.990513|48.246765
+s_093da4ea90|Handlová|Slovakia|18.754032|48.726376
+s_65010a38fe|Haniska pri Košiciach|Slovakia|21.248327|48.632280
+s_b5c91d331d|Haniska pri Prešove|Slovakia|21.240864|48.958140
+s_7738753403|Hankovce|Slovakia|21.947937|49.027880
+s_438347d9c1|Hanušovce n.Topľou|Slovakia|21.519833|49.019775
+s_00a9ab6e51|Hanušovce n.Topľou mesto|Slovakia|21.504885|49.024970
+s_5d648b82df|Hačava|Slovakia|19.953255|48.627117
+s_34885f1e9f|Hačava skálie|Slovakia|19.959578|48.617012
+s_0be1a369b5|Hažín n.Cirochou|Slovakia|21.958271|48.933150
+s_1c3acd2f01|Helcmanovce|Slovakia|20.865353|48.828625
+s_560669274e|Hencovce|Slovakia|21.724527|48.858020
+s_a8c0748ee4|Hertník|Slovakia|21.266617|49.216840
+s_1181b43ca9|Heľpa|Slovakia|19.959343|48.857250
+s_2b34526ebc|Hidasnemeti|Slovakia|21.229984|48.509563
+s_9b87545be7|Himberg b.Wien|Slovakia|16.445341|48.082560
+s_7f81f4db93|Hlinné|Slovakia|21.584154|48.953793
+s_d3c35937ec|Hliník n.Hronom|Slovakia|18.771200|48.540690
+s_409ec5fc2f|Hlohovec|Slovakia|17.806883|48.434216
+s_75293525c8|Hnilec|Slovakia|20.500929|48.831380
+s_e28323cf63|Hnúšťa|Slovakia|19.957603|48.578358
+s_723775337a|Hnúšťa zast.|Slovakia|19.958810|48.605053
+s_daf0f7389e|Hodejov|Slovakia|19.979760|48.297276
+s_284445af8e|Holiša|Slovakia|19.741827|48.305180
+s_abf9e7d6ae|Holíč n.Moravou|Slovakia|17.149944|48.815590
+s_ddd5c5ccbf|Horná Lehota|Slovakia|19.407972|49.250470
+s_9bac0518ab|Horná Zlatná|Slovakia|17.947086|47.781334
+s_24dcbcc1d4|Horná Štubňa|Slovakia|18.881662|48.793800
+s_16698fac63|Horná Štubňa obec|Slovakia|18.877598|48.831970
+s_32c5ad52ac|Horná Štubňa zast.|Slovakia|18.869730|48.823590
+s_a73f970542|Horné Ozorovce|Slovakia|18.233110|48.737823
+s_ce8b8c4e2d|Horný Hričov|Slovakia|18.659080|49.255512
+s_286c81be51|Horný Pial|Slovakia|18.449745|48.160530
+s_bfa2967f97|Horný Smokovec|Slovakia|20.239954|49.143200
+s_c42e287037|Hrabovec n.Laborcom|Slovakia|21.941744|49.097126
+s_a6b4e1f044|Hrachovište|Slovakia|17.727058|48.718987
+s_8d21f80408|Hrachovo|Slovakia|19.960192|48.465725
+s_830ded6aec|Hrboltová|Slovakia|19.246624|49.101234
+s_872db09d1e|Hrhov|Slovakia|20.769285|48.607750
+s_4a84033945|Hromoš|Slovakia|20.805138|49.266426
+s_c244300446|Hronovce|Slovakia|18.650074|48.007110
+s_c608a11a5c|Hronsek|Slovakia|19.159584|48.649586
+s_57f9b0123d|Hronská Dúbrava|Slovakia|18.989626|48.577305
+s_6ffcd5d027|Hronské Kľačany|Slovakia|18.582201|48.247837
+s_bb2e685217|Hronský Beňadik|Slovakia|18.561485|48.345184
+s_1e4569d5ec|Hrádek (Gródek)|Slovakia|18.739513|49.614475
+s_bc53e12305|Hul|Slovakia|18.265598|48.098890
+s_f23ccbd494|Humenné|Slovakia|21.901014|48.930990
+s_3fb677acdb|Humenné mesto|Slovakia|21.912155|48.934380
+s_d6403d6407|Huncovce|Slovakia|20.374237|49.121914
+s_0c10efc6d5|Hurbanovo|Slovakia|18.203434|47.877520
+s_d8a58977d1|Hutníky|Slovakia|21.207092|48.610640
+s_1704895272|Ilava|Slovakia|18.236254|49.002895
+s_ed940e4c51|Inancs|Slovakia|21.054214|48.290443
+s_e201bf658f|Ipeľský Sokolec|Slovakia|18.802496|48.024723
+s_fc942b9d19|Istebné|Slovakia|19.228170|49.202244
+s_e57fb3eb8c|Ivanka pri Dunaji|Slovakia|17.259563|48.195717
+s_55e45191ee|Ivanka pri Nitre|Slovakia|18.109690|48.245350
+s_b15e55aa82|Jablonica|Slovakia|17.409714|48.607220
+s_74a5c7df5f|Jaklovce|Slovakia|20.979462|48.874763
+s_139bab99d6|Jalná|Slovakia|18.955553|48.588320
+s_d337acdca0|Jalovec|Slovakia|18.744995|48.773766
+s_c6d7dbb01d|Jastrabá|Slovakia|18.924300|48.644928
+s_a9619f403b|Jatov|Slovakia|18.007044|48.120026
+s_081e007c2f|Javorník n.Veličkou zast.|Slovakia|17.520618|48.861880
+s_0a08109a65|Jazernica|Slovakia|18.834470|48.928990
+s_8c3fb34c94|Jelšovce|Slovakia|18.052723|48.384617
+s_08064da28b|Jesenské|Slovakia|20.061924|48.300507
+s_9d3c9afbb6|Jesenské zast.|Slovakia|20.076792|48.306150
+s_bdab537f2c|Jesenské údolie|Slovakia|18.418203|48.161716
+s_a4cb9a5b8c|Kalinovo|Slovakia|19.703453|48.395370
+s_bb799d0614|Kalná n.Hronom|Slovakia|18.517826|48.204887
+s_d3b79d4c78|Kalša|Slovakia|21.533450|48.616966
+s_995b7555fa|Kamanová|Slovakia|18.095299|48.467346
+s_770b38a199|Kamenica n.Cirochou|Slovakia|21.990393|48.934826
+s_78e5259cda|Kamenica n.Cirochou dv.|Slovakia|22.006308|48.938606
+s_142e75a7fe|Kamenný Most n.Hronom|Slovakia|18.655025|47.849556
+s_db5815e347|Kamenín|Slovakia|18.642273|47.889503
+s_ca13be1109|Kapušany pri Prešove|Slovakia|21.320545|49.044760
+s_d1f37c82a5|Karviná hl.n.|Slovakia|18.526815|49.856445
+s_09a3e325d8|Kendice|Slovakia|21.247446|48.927032
+s_12cb2d5c40|Kežmarok zast.|Slovakia|20.429697|49.151035
+s_13540ee729|Kežmarok-Pradiareň|Slovakia|20.447092|49.163406
+s_e25c2cce20|Kittsee|Slovakia|17.072119|48.083103
+s_e4ca21ee63|Klamm-Schottwien|Slovakia|15.871942|47.665950
+s_2717208866|Kledering b.Wien|Slovakia|16.438450|48.136250
+s_0cc3a49bc8|Kluknava|Slovakia|20.946930|48.914696
+s_6ea5e88022|Kláštor p.Znievom|Slovakia|18.852665|48.957310
+s_9c66ab06f2|Klčovany|Slovakia|17.511772|48.453070
+s_ea74b23d90|Kmeťovo|Slovakia|18.276604|48.169075
+s_9cf7bd2eb7|Kochanovce|Slovakia|21.945417|48.954918
+s_129aeaeb5d|Kociha|Slovakia|19.951471|48.485603
+s_52cdc09973|Kokava n.Rim.-Liešnica|Slovakia|19.829866|48.547363
+s_02444bd3ff|Kokava n.Rimavicou|Slovakia|19.841580|48.567820
+s_0fca6c08ac|Komjatice|Slovakia|18.163906|48.153050
+s_2db0c519b5|Komárany|Slovakia|21.638552|48.914036
+s_0e8490b5e3|Komárno|Slovakia|18.125360|47.770080
+s_90edec70f8|Komárno závody|Slovakia|18.094421|47.773483
+s_1d08ce6b2e|Koniarovce|Slovakia|18.090418|48.430855
+s_f7cbd4397e|Konská pri Rajci|Slovakia|18.667200|49.124040
+s_4819eac5c8|Kopčany|Slovakia|17.121328|48.772537
+s_5518d2378b|Kostolná-Záriečie|Slovakia|17.976706|48.879690
+s_bb9526ec86|Kostoľany n.Hornádom|Slovakia|21.246054|48.796467
+s_f7ed84aaf5|Kozelník|Slovakia|19.004310|48.516840
+s_25e190c6c8|Kozárovce|Slovakia|18.536160|48.311660
+s_28761d4030|Koš|Slovakia|18.574686|48.750010
+s_1cf1dd6463|Košeca|Slovakia|18.257200|49.015300
+s_f5842b1c56|Košice predmestie|Slovakia|21.266031|48.709766
+s_231e61f266|Koškovce|Slovakia|21.954695|49.052372
+s_2f813efb07|Košťany n.Turcom|Slovakia|18.905760|49.029270
+s_a1135bba2f|Kraľovany|Slovakia|19.129880|49.153957
+s_9f90029d15|Kraľovany zast.|Slovakia|19.147657|49.180730
+s_19ba6fba34|Kremnica|Slovakia|18.923847|48.698150
+s_a6bc8faa0f|Kremnické Bane|Slovakia|18.902676|48.743923
+s_643bc0f05a|Krivany|Slovakia|20.936829|49.164740
+s_206f0795ba|Krivá|Slovakia|19.475498|49.289005
+s_381b16bb42|Kriváň|Slovakia|19.445654|48.529507
+s_bfe48a0a18|Križovany n.Dudváhom|Slovakia|17.661211|48.331160
+s_0c25404b76|Krompachy|Slovakia|20.885939|48.922530
+s_f5c23e3137|Krpeľany|Slovakia|19.083565|49.127247
+s_5a080df33c|Krušovce|Slovakia|18.201850|48.583694
+s_24cf1cb703|Krásna Hôrka|Slovakia|19.545155|49.322300
+s_57038dcf15|Krásna n.Hornádom|Slovakia|21.296017|48.670906
+s_99a23c5f5b|Krásno n.Kysucou|Slovakia|18.835768|49.379623
+s_0aed4705b9|Krásny Brod|Slovakia|21.903957|49.242855
+s_cb8ebe1ff3|Kráľova Lehota|Slovakia|19.786554|49.026430
+s_7799ae22e6|Kuklov|Slovakia|17.069492|48.650333
+s_5384c40f3b|Kuzmice|Slovakia|21.579096|48.580338
+s_76bafdc64a|Kvetoslavov|Slovakia|17.359398|48.056614
+s_271ebce07f|Kvetoslavov zast.|Slovakia|17.341314|48.061104
+s_ea5bb80894|Kysak|Slovakia|21.223845|48.853756
+s_2014247f6a|Kysucké Nové Mesto|Slovakia|18.784080|49.307010
+s_8c739bf000|Kátov|Slovakia|17.177498|48.829260
+s_39611bf0b2|Kútniky|Slovakia|17.652964|47.983730
+s_6383d1e129|Kľačany|Slovakia|17.868069|48.387897
+s_24bc952b24|Kľače|Slovakia|18.644453|49.107643
+s_d2101f78ab|Kľušov|Slovakia|21.250546|49.261875
+s_4234897c64|Lada|Slovakia|21.359161|49.048264
+s_aab4595206|Ladce|Slovakia|18.289806|49.034504
+s_5398bb7ea2|Lanzendorf-Rannersdorf|Slovakia|16.447422|48.114132
+s_56ce32ab4d|Lastovce|Slovakia|21.622526|48.534300
+s_ed667cf898|Lehnice|Slovakia|17.452093|48.032707
+s_f7645aa05e|Leopoldov|Slovakia|17.758524|48.442677
+s_a3dfd3a194|Leopoldov zast.|Slovakia|17.774845|48.449715
+s_8aa109b160|Letanovce|Slovakia|20.460602|48.974510
+s_e6667ff285|Levice|Slovakia|18.592630|48.212204
+s_045e16652e|Lietavská Lúčka|Slovakia|18.718552|49.176575
+s_32a9a4ddd6|Likier|Slovakia|19.963095|48.562195
+s_3b4a9e1ea8|Lipany|Slovakia|20.959978|49.152897
+s_8ebf4af9ad|Lipník n.Bečvou|Slovakia|17.573683|49.530610
+s_17c93d332f|Lipníky|Slovakia|21.405483|49.049984
+s_2b1c968fa4|Lipovník|Slovakia|20.603556|48.633120
+s_21b94e1909|Liptovská Teplá|Slovakia|19.416607|49.100616
+s_33072a63c9|Liptovské Vlachy|Slovakia|19.474478|49.088787
+s_3bad1247e2|Liptovský Hrádok|Slovakia|19.721321|49.038918
+s_f6a05d6898|Liptovský Mikuláš|Slovakia|19.605390|49.093082
+s_b9be7a860a|Lisková zast.|Slovakia|19.353615|49.088253
+s_97c3bebba3|Ličartovce|Slovakia|21.241085|48.874004
+s_bd7a692d81|Lok|Slovakia|18.472824|48.186317
+s_ea6e3d35d0|Lopej|Slovakia|19.498135|48.816357
+s_ae911dd64d|Lovinobaňa|Slovakia|19.574944|48.445698
+s_498d6b659a|Lovinobaňa zast.|Slovakia|19.585411|48.434925
+s_a6ee8021e7|Ludanice|Slovakia|18.118845|48.505240
+s_30807b5d51|Lučatín|Slovakia|19.314276|48.782505
+s_e1278a9bb3|Lučenec|Slovakia|19.667763|48.336840
+s_9c26491b37|Lučivná|Slovakia|20.142303|49.060585
+s_c6b6fddd2b|Lužianky|Slovakia|18.023940|48.352790
+s_45330833d9|Lysá p.Makytou|Slovakia|18.196291|49.196293
+s_bbe99ef551|Lúky p.Makytou|Slovakia|18.227316|49.192220
+s_dbdcb7e6a0|Lúčnica n.Žitavou|Slovakia|18.281576|48.212162
+s_c9006122c6|Makov|Slovakia|18.484514|49.373070
+s_ab4673b2c4|Malacky|Slovakia|17.023136|48.433760
+s_48a9ce60c6|Malá Lodina|Slovakia|21.134104|48.874810
+s_5bd8c11d95|Malá Maňa|Slovakia|18.258326|48.137400
+s_f9fe36282f|Malá Paka|Slovakia|17.386790|48.045532
+s_7af7bc3a5d|Malý Čepčín|Slovakia|18.843386|48.905560
+s_63569c6c97|Marchegg|Slovakia|16.918339|48.250360
+s_ec1fe8948a|Margecany|Slovakia|21.013248|48.895576
+s_fcc2cb10e5|Margecany zast.|Slovakia|21.040833|48.890297
+s_3243147ab2|Markušovce|Slovakia|20.668854|48.917923
+s_eb5f30c31d|Martin|Slovakia|18.915388|49.065784
+s_f389ff08e5|Martin-Sever|Slovakia|18.927229|49.086952
+s_5af3bbbea5|Martinová|Slovakia|18.280075|48.199432
+s_2e4bd49ffa|Matejovce n.Hornádom|Slovakia|20.634226|48.911240
+s_26cdf8b086|Matejovce pri Poprade|Slovakia|20.334238|49.082413
+s_a770bd9484|Maňa|Slovakia|18.270600|48.156708
+s_1c085fcadd|Maňa zast.|Slovakia|18.264133|48.147404
+s_607ead4ff9|Medzibrod|Slovakia|19.357388|48.792250
+s_a6d83eb6d2|Medzibrodie n.Oravou|Slovakia|19.345747|49.234940
+s_0045b410e5|Medzilaborce|Slovakia|21.904562|49.263360
+s_4da80ffa87|Medzilaborce mesto|Slovakia|21.901188|49.275100
+s_5d5690da5f|Melčice|Slovakia|17.919008|48.837475
+s_d18a546c30|Michal n.Žitavou|Slovakia|18.281826|48.185368
+s_d1b60a1915|Michal na Ostrove|Slovakia|17.505299|48.019093
+s_35b1d99cd0|Michalovce|Slovakia|21.898405|48.751938
+s_5b19e9f720|Michalová|Slovakia|19.776766|48.766483
+s_c6c87c71e5|Michalová zast.|Slovakia|19.758130|48.773743
+s_1436e9039b|Michaľany|Slovakia|21.626427|48.522385
+s_4798219431|Miloslavov|Slovakia|17.302832|48.085663
+s_ddf5d208be|Miskolc Tiszai pu|Slovakia|20.810509|48.099530
+s_cb7881cad4|Mlynky|Slovakia|20.407349|48.855415
+s_b66fa8a436|Mlynky zast.|Slovakia|20.425772|48.847008
+s_7903036cf5|Mlynárce|Slovakia|18.041742|48.324535
+s_9d7bd206c4|Mníchova Lehota|Slovakia|18.087553|48.813960
+s_4693a87c4f|Mníšek n.Hnilcom|Slovakia|20.814976|48.812515
+s_cc0739d53d|Modra n.Cirochou|Slovakia|22.035444|48.949093
+s_707a2e66b4|Mokrance|Slovakia|21.021864|48.591850
+s_4c2fb95f21|Mokraď|Slovakia|19.308836|49.236336
+s_e2d58eb9a2|Moldava n.Bodvou|Slovakia|21.002792|48.602245
+s_05dbbf4bba|Moldava n.Bodvou mesto|Slovakia|21.003983|48.609974
+s_b5aa10c349|Monastyr|Slovakia|21.894474|49.228813
+s_95ed3598ca|Moravský Svätý Ján|Slovakia|17.008629|48.587353
+s_fca87c0e6c|Mosty u Jablunkova (Mosty kolo Jabl.)|Slovakia|18.751274|49.525208
+s_3d24dd103a|Mosty u Jablunkova z. (Mosty kolo J.pr.)|Slovakia|18.751183|49.508850
+s_46c7ac1708|Mukatschewo|Slovakia|22.711817|48.430190
+s_e6c7cd9ee2|Mužla|Slovakia|18.595510|47.813908
+s_c5e18e256e|Müllendorf|Slovakia|16.459370|47.835472
+s_a6e7d68335|Mýtna|Slovakia|19.548450|48.466515
+s_816d3bbf25|Mýtna Nová Ves|Slovakia|18.103447|48.485153
+s_2e1e4b3c22|Nemecká|Slovakia|19.416807|48.811800
+s_1bccaf2eaa|Nemšová|Slovakia|18.121883|48.968662
+s_3d485d8329|Neudorf b.Parndorf|Slovakia|16.937754|48.009647
+s_7a3a409676|Neufeld/Leitha|Slovakia|16.381258|47.869400
+s_2d58e8e6be|Neunkirchen NÖ|Slovakia|16.084806|47.732470
+s_6812da6da7|Nezbudská Lúčka-Strečno|Slovakia|18.869612|49.183070
+s_457b99de47|Nitra|Slovakia|18.079227|48.302450
+s_0b398a9afc|Nitra zast.|Slovakia|18.056776|48.312740
+s_f21f39cadf|Nižná|Slovakia|19.528482|49.311153
+s_d8100bacae|Nižná Myšľa|Slovakia|21.371964|48.629940
+s_f29a8a16d3|Nižné Ružbachy|Slovakia|20.578707|49.277240
+s_7c90613040|Nižné Čabiny|Slovakia|21.900553|49.174217
+s_e59e5fdd90|Nižný Hrabovec|Slovakia|21.751854|48.857952
+s_7380dd121d|Nižný Kelčov|Slovakia|18.507126|49.377834
+s_8e5aeaf0ef|Nižný Skálnik|Slovakia|19.967558|48.454040
+s_e84348af75|Nosice|Slovakia|18.348656|49.133835
+s_6808b3dc2f|Novajidrany|Slovakia|21.170118|48.404660
+s_8be6c10e8b|Nová Baňa|Slovakia|18.648148|48.414364
+s_cf5ba7ce56|Nová Lesná|Slovakia|20.262170|49.116850
+s_ad012cb170|Nová Maša|Slovakia|20.051607|48.837254
+s_28392cc6d0|Nová Polianka|Slovakia|20.149680|49.119200
+s_4aa82ac7b1|Nová Stráž|Slovakia|18.048489|47.765423
+s_f9118f8d36|Nová Ves n.Žitavou|Slovakia|18.320957|48.293250
+s_d443224645|Nová Vieska|Slovakia|18.460716|47.869785
+s_4a7afcf468|Nováky|Slovakia|18.536148|48.719147
+s_4413ebe13d|Nové Košariská|Slovakia|17.276780|48.100895
+s_aad6a5d479|Nové Mesto n.Váhom|Slovakia|17.835870|48.751972
+s_f0b291c125|Nový Smokovec|Slovakia|20.215889|49.137760
+s_bf7668749b|Nálepkovo|Slovakia|20.630173|48.839275
+s_3ad33b7a1e|Nálepkovo-Peklisko|Slovakia|20.547993|48.817375
+s_8873054057|Návsí (Nawsie)|Slovakia|18.754560|49.590730
+s_a7c6e38898|Obišovce|Slovakia|21.245182|48.862236
+s_3fa4784547|Ochodnica|Slovakia|18.806667|49.348000
+s_5df962209d|Okoličná na Ostrove|Slovakia|17.900864|47.793915
+s_8215c90ee4|Okoličné|Slovakia|19.651420|49.077620
+s_94e7f2531d|Okoč|Slovakia|17.794746|47.897110
+s_5c1a4be48f|Olcnava|Slovakia|20.748285|48.927032
+s_b3533c7fff|Olomouc hl.n.|Slovakia|17.278488|49.593525
+s_ac0590131a|Ondrochov|Slovakia|18.165200|48.122520
+s_00c28a045f|Opatová pri Lučenci|Slovakia|19.682175|48.339060
+s_3339c658b8|Oravský Podzámok|Slovakia|19.363783|49.262010
+s_143312e3f2|Oravský Podzámok zast.|Slovakia|19.377670|49.263615
+s_23518d0bfa|Orechová Potôň|Slovakia|17.529734|48.015420
+s_21436b2395|Orkucany|Slovakia|21.109417|49.088250
+s_5fbc3c9d40|Oslany|Slovakia|18.464565|48.642387
+s_c4974e8394|Ostratice|Slovakia|18.272053|48.648815
+s_483dbc9073|Oščadnica|Slovakia|18.832558|49.416400
+s_64ca150eac|Palárikovo|Slovakia|18.081787|48.061207
+s_b5af196edd|Pama|Slovakia|17.041517|48.043125
+s_e32fca09ad|Paprad|Slovakia|17.643957|48.781370
+s_9e3301fd0f|Parndorf|Slovakia|16.871744|47.987827
+s_6ed315b888|Parndorf Ort|Slovakia|16.851292|47.993240
+s_df500494b4|Partizánske|Slovakia|18.370394|48.628240
+s_6b92bacc79|Partizánske zast.|Slovakia|18.393557|48.628044
+s_cbef74db78|Pastovce|Slovakia|18.749384|47.972860
+s_17a308cc95|Pavlovce|Slovakia|21.459480|49.034480
+s_2f08b799b7|Payerbach-Reichenau|Slovakia|15.864053|47.696950
+s_e181afe6bd|Pekná Vyhliadka|Slovakia|20.232690|49.140015
+s_dc5486e860|Pezinok|Slovakia|17.270520|48.283460
+s_cd8c13999b|Pezinok-Grinava|Slovakia|17.246458|48.268220
+s_4cac11a4df|Pečovská Nová Ves|Slovakia|21.040428|49.121536
+s_2a33c502de|Piešťany|Slovakia|17.814732|48.597244
+s_c01cec4a25|Plavecký Štvrtok|Slovakia|17.007694|48.373905
+s_2135eb52e0|Plavnica|Slovakia|20.779274|49.288710
+s_45f145cddb|Plevník-Drienové|Slovakia|18.490992|49.172150
+s_18ad32e1e6|Plešivec|Slovakia|20.412020|48.554150
+s_6b81dce539|Pod lesom|Slovakia|20.245354|49.126850
+s_b7c07672df|Podbiel|Slovakia|19.478464|49.304855
+s_50675c7963|Podbrezová|Slovakia|19.522930|48.811110
+s_e3b4eb0cfb|Podhorany pri Kežmarku|Slovakia|20.491358|49.232570
+s_221ce85a9e|Podhájska|Slovakia|18.344625|48.103710
+s_f7986884f7|Podkriváň|Slovakia|19.466871|48.517456
+s_8048f5cc35|Podrečany|Slovakia|19.599771|48.406246
+s_a720105eb9|Podtureň|Slovakia|19.695406|49.059960
+s_d6223eea28|Podunajské Biskupice|Slovakia|17.220875|48.132225
+s_78fc27b6b4|Podvysoká|Slovakia|18.671263|49.414536
+s_4ac18543a3|Pohorelská Maša|Slovakia|20.028755|48.849510
+s_7544aafd20|Pohorelá|Slovakia|20.013939|48.852660
+s_a40fa59fc9|Pohronská Polhora|Slovakia|19.793690|48.759277
+s_37f9374f77|Pohronský Ruskov|Slovakia|18.648542|47.976307
+s_ca3dc63c41|Polomka|Slovakia|19.854424|48.847320
+s_4c90410791|Poltár|Slovakia|19.795378|48.429590
+s_76dd9b02bc|Poluvsie|Slovakia|18.703552|49.134083
+s_978aa8bfe5|Poprad-Spiš.Sobota|Slovakia|20.309832|49.058475
+s_defe137eea|Popradské Pleso|Slovakia|20.074960|49.126938
+s_b374ac24f4|Poriadie|Slovakia|17.615530|48.777218
+s_9c1e02c345|Porúbka|Slovakia|18.728338|49.150740
+s_5219b427d4|Považská Bystrica|Slovakia|18.431755|49.123676
+s_d9803cc9c8|Považská Teplá|Slovakia|18.468166|49.140755
+s_c364fe1252|Pozba|Slovakia|18.387934|48.116356
+s_e2c07edb25|Prakovce|Slovakia|20.885778|48.821050
+s_24e4cf3845|Prakovce zast.|Slovakia|20.919428|48.822360
+s_cc2db5bd14|Predajná|Slovakia|19.465456|48.808094
+s_49a7227441|Predmier|Slovakia|18.535599|49.198303
+s_d6733b7840|Preseľany n.Nitrou z.|Slovakia|18.093424|48.449410
+s_f4876b2b86|Prešov|Slovakia|21.249058|48.984352
+s_b5039835be|Prešov mesto|Slovakia|21.233631|48.995680
+s_bd3ea77ed2|Pribeník|Slovakia|21.999400|48.400394
+s_f3a302462c|Pribeta|Slovakia|18.316294|47.939026
+s_7cbbd0949c|Priekopa|Slovakia|18.934109|49.098095
+s_560e472b72|Prievidza|Slovakia|18.616580|48.775550
+s_0a62a1a858|Príbovce-Rakovo|Slovakia|18.879580|48.994660
+s_cfa1b52616|Prša|Slovakia|19.791353|48.297947
+s_e8114eb8bb|Psiare|Slovakia|18.555271|48.332100
+s_37bb3ef0e4|Pstruša|Slovakia|19.312922|48.554320
+s_0754dc01c8|Pusté Pole|Slovakia|20.914557|49.214660
+s_7c66531e1c|Pusté Úľany|Slovakia|17.543486|48.209026
+s_02ee11958c|Párnica|Slovakia|19.196987|49.193882
+s_f1f50c4c19|Píla|Slovakia|19.514933|48.483273
+s_634b3960ad|Púchov|Slovakia|18.327263|49.114830
+s_d8446ef9cc|Púchov zast.|Slovakia|18.306086|49.117170
+s_63974860d6|Púchov závody|Slovakia|18.317152|49.108276
+s_b9834efed1|Radava|Slovakia|18.306040|48.099045
+s_29fcd2600b|Radvaň|Slovakia|19.141420|48.717587
+s_7d8b2c1393|Radvaň n.Laborcom|Slovakia|21.921963|49.135746
+s_c5c47083b7|Rajec|Slovakia|18.643900|49.091130
+s_380070469f|Rajecké Teplice|Slovakia|18.678669|49.130302
+s_17d39dddee|Rajka|Slovakia|17.192207|47.995216
+s_6823b6d261|Rakovec|Slovakia|20.434504|48.842934
+s_b078e7b546|Raková|Slovakia|18.736860|49.447823
+s_a1440f4b14|Raslavice|Slovakia|21.314316|49.150320
+s_c7c936887b|Reca|Slovakia|17.454779|48.220177
+s_30db0415e9|Remäta|Slovakia|18.784962|48.735596
+s_6e116dbe9a|Richnava|Slovakia|20.926016|48.923570
+s_1aef6c158b|Rimavská Baňa|Slovakia|19.944645|48.510820
+s_64c2fec9d8|Rimavská Píla|Slovakia|19.947588|48.650986
+s_6aed485f1d|Rimavská Sobota|Slovakia|20.028608|48.386086
+s_8ad35a1d07|Rimavské Brezovo|Slovakia|19.964375|48.541115
+s_f2505339c5|Rimavské Janovce|Slovakia|20.055986|48.353428
+s_d4f16c492a|Rimavské Janovce obec|Slovakia|20.056877|48.338050
+s_81278e8b17|Rimavské Zalužany|Slovakia|19.940378|48.500946
+s_5f697d62e8|Rišňovce|Slovakia|17.890520|48.373970
+s_ae9eb9c887|Rohatec zast.|Slovakia|17.178465|48.884197
+s_5875afc667|Ropice zast. (Ropica przystanek)|Slovakia|18.626394|49.717540
+s_eb7dd353bf|Rovinka|Slovakia|17.255814|48.108757
+s_86ce88fa1c|Rožkovany|Slovakia|20.993336|49.144110
+s_587f472d80|Rožňava|Slovakia|20.514328|48.636227
+s_4d8430c58e|Rudina|Slovakia|18.758204|49.281853
+s_d8bb5a2387|Rudno n.Hronom|Slovakia|18.681585|48.435990
+s_1a6f96c33b|Ruskov|Slovakia|21.428217|48.673607
+s_c094c03f55|Ruskovce|Slovakia|18.198011|48.748913
+s_0a6858381d|Rusovce|Slovakia|17.150734|48.047688
+s_4428c8e3be|Ružomberok|Slovakia|19.309227|49.084473
+s_02e607e8e6|Ružomberok-Rybárpole|Slovakia|19.281397|49.086975
+s_735fc6ed72|Ružín|Slovakia|21.109280|48.875850
+s_64341e7071|Rybany|Slovakia|18.261536|48.670296
+s_167dcbf8c3|Ráztočno|Slovakia|18.762438|48.769005
+s_fce438b21b|Sabinov|Slovakia|21.088663|49.104134
+s_9ce262e41b|Sarasdorf|Slovakia|16.677479|48.024130
+s_0b32d3a82f|Schönfeld-Lassee|Slovakia|16.807290|48.251995
+s_f17d5445d1|Sedliacka Dubová|Slovakia|19.431795|49.259300
+s_3099955684|Sekule|Slovakia|17.018995|48.608665
+s_73b33add6f|Semmering|Slovakia|15.830562|47.639957
+s_76824d58eb|Senec|Slovakia|17.414083|48.214535
+s_a2d3ba6b43|Senica|Slovakia|17.334310|48.666850
+s_8eba707987|Sereď|Slovakia|17.727057|48.291134
+s_15f6c16296|Sibír|Slovakia|20.210617|49.135610
+s_59914b25db|Siebenbrunn-Leopoldsdorf|Slovakia|16.703577|48.246510
+s_8f517abc37|Skalica na Slovensku|Slovakia|17.218336|48.850883
+s_301d343f53|Skalité p.Poľanou|Slovakia|18.913324|49.495045
+s_a58a6aa2a0|Skalité zast.|Slovakia|18.878784|49.502460
+s_68ede0e0e0|Sklené pri Handlovej|Slovakia|18.842333|48.783688
+s_b1e73d6c8f|Slanec|Slovakia|21.488783|48.644620
+s_8cc714f11f|Slaná Lehota|Slovakia|19.793676|48.456000
+s_dff06edb6c|Slepčany|Slovakia|18.341425|48.317078
+s_a1c0cd1b2a|Sliač kúpele|Slovakia|19.149900|48.615350
+s_021e1d4d50|Slovenská Ľupča|Slovakia|19.275433|48.763374
+s_ca4ec217ee|Slovenská Ľupča-Príboj|Slovakia|19.237532|48.747467
+s_1846152e88|Slovenské Nové Mesto|Slovakia|21.667444|48.403645
+s_41cb732ab1|Sládkovičovo|Slovakia|17.629610|48.196568
+s_ba423165e6|Smižany|Slovakia|20.523040|48.954180
+s_c1c85e7f13|Smolenice|Slovakia|17.455296|48.521385
+s_9675d99c3e|Snina|Slovakia|22.173191|48.984720
+s_073733be90|Snina mesto|Slovakia|22.156685|48.990818
+s_ef4defc0fa|Snina predm.|Slovakia|22.135624|48.991608
+s_25d1842ea2|Soblahov|Slovakia|18.062342|48.853874
+s_4ad26e055d|Somotor|Slovakia|21.809587|48.390530
+s_f48d387a04|Soľ|Slovakia|21.600578|48.932830
+s_7397beb906|Spital am Semmering|Slovakia|15.749094|47.617764
+s_ea2abf3d97|Spišská Belá zast.|Slovakia|20.471598|49.185394
+s_5174aa6be4|Spišská Nová Ves|Slovakia|20.560810|48.951310
+s_a4b7b1fed1|Spišské Tomášovce|Slovakia|20.473860|48.965675
+s_67de9b3371|Spišské Vlachy|Slovakia|20.803751|48.936405
+s_c324011a83|Spišský Štiavnik|Slovakia|20.378006|49.007416
+s_03a7eae1a3|Stakčín|Slovakia|22.217863|48.996986
+s_394140b00d|Stankovany|Slovakia|19.172886|49.145313
+s_0dbaf2e6e9|Stanča|Slovakia|21.658386|48.566505
+s_edd14d7c2c|Stará Lesná|Slovakia|20.271060|49.155872
+s_8b2152afd4|Stará Turá|Slovakia|17.700058|48.774130
+s_054d85668f|Stará Voda|Slovakia|20.671633|48.812725
+s_d49ae699fd|Staré Město u Uh.Hrad.|Slovakia|17.422953|49.077316
+s_337e6d9f08|Starý Smokovec|Slovakia|20.222990|49.140083
+s_a4a2a2f7a6|Staškov|Slovakia|18.690136|49.424473
+s_00ab1014c5|Staškov zast.|Slovakia|18.707056|49.433636
+s_f1c0f4311d|Stožok|Slovakia|19.358295|48.539124
+s_670f163364|Stratená|Slovakia|20.341196|48.870530
+s_b79123ce50|Streda n.Bodrogom|Slovakia|21.757576|48.391262
+s_6c72ccec5f|Strekov|Slovakia|18.399462|47.900833
+s_7f08d5beaf|Strelenka|Slovakia|18.144527|49.184810
+s_0d69188df4|Strážky zast.|Slovakia|20.461845|49.174150
+s_ec4b85e7d6|Strážske|Slovakia|21.824950|48.868400
+s_34e45524c9|Suchdol n.Odrou|Slovakia|17.938513|49.643010
+s_041041a236|Sudoměřice n.Moravou|Slovakia|17.243172|48.872707
+s_a722772bac|Sukov|Slovakia|21.887243|49.205970
+s_4fb36b0211|Sučany|Slovakia|18.987831|49.104760
+s_bcabf7e563|Svinná|Slovakia|18.172483|48.781944
+s_fdc4166345|Svit|Slovakia|20.198332|49.061820
+s_a833c24e07|Svrčinovec|Slovakia|18.793732|49.481487
+s_9603a4cf1d|Svrčinovec zast.|Slovakia|18.789011|49.480778
+s_624b0888ee|Svätý Jur|Slovakia|17.217330|48.248215
+s_2a8c776598|Sykavka|Slovakia|20.470686|48.846960
+s_3f28a7d7f9|Szikszo-Vasarter|Slovakia|20.934801|48.193935
+s_aac0e65aaa|Tatranská Lesná|Slovakia|20.257252|49.150880
+s_6d9a823f34|Tatranská Lomnica|Slovakia|20.279625|49.165700
+s_442ea66ec2|Tatranská Lomnica z.|Slovakia|20.322449|49.146057
+s_7632d7ba38|Tatranská Polianka|Slovakia|20.186455|49.123653
+s_be248a8bfa|Tatranské Zruby|Slovakia|20.199694|49.131340
+s_e6fd0f05c0|Tatranský Lieskovec|Slovakia|20.067383|49.093685
+s_1ea7c8ae93|Tekovská Breznica|Slovakia|18.604458|48.383350
+s_edef1fd54f|Tekovské Lužany|Slovakia|18.563505|48.100872
+s_973a6f0b22|Tekovský Hrádok|Slovakia|18.554909|48.159760
+s_1336904b1d|Telgárt|Slovakia|20.186540|48.840847
+s_773fe418b4|Telgárt penzión|Slovakia|20.199492|48.852695
+s_d90ee158b0|Teplička n.Hornádom|Slovakia|20.583519|48.919586
+s_dbc6521172|Tesárske Mlyňany|Slovakia|18.359428|48.343975
+s_651433319b|Tisovec|Slovakia|19.935572|48.691500
+s_31f32ab3f1|Tisovec mesto|Slovakia|19.947247|48.681140
+s_b15f211275|Tisovec závody|Slovakia|19.946028|48.670387
+s_763b546e16|Tisovec-Bánovo|Slovakia|19.867863|48.716583
+s_71d5241ccd|Tlmače|Slovakia|18.541096|48.290867
+s_c9e9042ef8|Tomášovce|Slovakia|19.626890|48.370144
+s_f6e35c0155|Toporec|Slovakia|20.509031|49.247140
+s_e0bafc8e76|Topoľnica|Slovakia|17.795094|48.167420
+s_958b16f44f|Topoľčany|Slovakia|18.169584|48.563477
+s_ccb347daad|Tornaľa|Slovakia|20.330877|48.423580
+s_9047e50b00|Trautmannsdorf an der Leitha|Slovakia|16.643671|48.025116
+s_6cb4dad193|Trebejov|Slovakia|21.218496|48.836514
+s_6cf217b4e1|Trebišov|Slovakia|21.712002|48.633987
+s_1501f106ed|Trenčianska Teplá|Slovakia|18.113688|48.938854
+s_f2667a0cb7|Trenčianska Turná|Slovakia|18.019667|48.859703
+s_e22ae3afde|Trenčianske Bohuslav.|Slovakia|17.874056|48.802605
+s_08027fa4c2|Trenčianske Jastrabie|Slovakia|18.119114|48.801804
+s_04e29977da|Trenčín|Slovakia|18.051773|48.897648
+s_4673b48586|Trenčín predm.|Slovakia|18.028444|48.888794
+s_0b70a3b8dc|Trenčín-Opatová|Slovakia|18.088146|48.911040
+s_4a6a3506e8|Trenčín-Zlatovce|Slovakia|18.022465|48.901585
+s_70fc39e09f|Tretí Hámor|Slovakia|20.582874|48.817640
+s_6462e60404|Trnava|Slovakia|17.585197|48.370710
+s_de70254f8f|Trnava predm.|Slovakia|17.566813|48.390564
+s_a0b799d64e|Trnavá Hora|Slovakia|18.948494|48.592728
+s_93f39fed2c|Trnovec n.Váhom|Slovakia|17.929203|48.153584
+s_53206ae451|Trstená|Slovakia|19.619272|49.361750
+s_1840afef7d|Tulčík|Slovakia|21.306774|49.089283
+s_bb58095de3|Turany|Slovakia|19.037403|49.110397
+s_b3c7668dea|Turzovka|Slovakia|18.628120|49.404540
+s_da7780354a|Turzovka zast.|Slovakia|18.620380|49.397488
+s_bc38fc11f0|Turček|Slovakia|18.917498|48.760323
+s_c0c9958ad5|Turčianske Teplice|Slovakia|18.853830|48.863636
+s_2c6e5b7f41|Turňa n.Bodvou|Slovakia|20.888895|48.598553
+s_3adce0146d|Tvrdošovce|Slovakia|18.041052|48.093334
+s_f84d2a4fac|Tvrdošín|Slovakia|19.562880|49.337917
+s_d3c8c481a1|Třinec (Trzyniec)|Slovakia|18.661873|49.688200
+s_2b00091a31|Třinec centrum (Trzyniec centrum)|Slovakia|18.680004|49.672607
+s_f38fb43900|Třinec-Konská (Trzyniec-Konska)|Slovakia|18.641407|49.702785
+s_eed1ebd772|Udavské|Slovakia|21.947071|48.966484
+s_815f42db7f|Utekáč|Slovakia|19.805206|48.604320
+s_a57e8168fe|Valaliky|Slovakia|21.287693|48.647880
+s_33fc448c5b|Valaliky terminál|Slovakia|21.294352|48.633793
+s_6cea51cceb|Valaská|Slovakia|19.573372|48.812680
+s_8d97ee1da9|Vaniškovce|Slovakia|21.288357|49.170710
+s_2ac1fd770d|Varín|Slovakia|18.847204|49.202667
+s_4de1b60034|Vaďovce|Slovakia|17.725195|48.733276
+s_584dee806d|Vaľkovňa|Slovakia|20.066870|48.834800
+s_1a1e2e2190|Važec|Slovakia|19.987915|49.067790
+s_a359a88a33|Veličná|Slovakia|19.253504|49.203434
+s_8840583b37|Velká n.Veličkou|Slovakia|17.510714|48.879654
+s_6859550ef9|Vendryně (Wedrynia)|Slovakia|18.696047|49.657370
+s_7eb16fe595|Veselí n.Mor.-Zarazice|Slovakia|17.361414|48.938168
+s_555b5f05f7|Veselí n.Moravou|Slovakia|17.382479|48.949696
+s_0373bcfbf6|Veľaty|Slovakia|21.654232|48.530037
+s_aad63c9049|Veľká Ida|Slovakia|21.171856|48.592060
+s_5b214dcab0|Veľká Lodina|Slovakia|21.155210|48.857643
+s_514fcd19e6|Veľká Lomnica-Golf|Slovakia|20.337456|49.137430
+s_43ffe684a2|Veľká Lúka|Slovakia|19.154419|48.631690
+s_fc538badf1|Veľká Paka|Slovakia|17.403673|48.039417
+s_cfb640cf0f|Veľká Ves|Slovakia|19.686874|48.381960
+s_67c4f2645d|Veľké Bielice|Slovakia|18.349567|48.625576
+s_d262056a19|Veľké Blahovo|Slovakia|17.576736|48.007160
+s_ecc7c66a42|Veľké Kozmálovce|Slovakia|18.549206|48.281475
+s_95cf2348d1|Veľké Leváre|Slovakia|17.018663|48.510140
+s_7ee517d111|Veľké Teriakovce|Slovakia|19.973291|48.438274
+s_34aecd87c5|Veľké Uherce|Slovakia|18.425300|48.626556
+s_5e91913b35|Veľký Biel|Slovakia|17.362007|48.206974
+s_27e28dd33a|Veľký Horeš|Slovakia|21.913807|48.391230
+s_b24596084d|Veľký Kýr|Slovakia|18.150940|48.184277
+s_d0f36ef73d|Veľký Meder|Slovakia|17.781698|47.862520
+s_b504a83b61|Veľký Slavkov|Slovakia|20.277640|49.092186
+s_d6e0f069b1|Veľký Šariš|Slovakia|21.202938|49.045570
+s_1cc6d2968f|Višňové|Slovakia|17.752304|48.726048
+s_9bef20a9be|Vlkanová|Slovakia|19.149683|48.670506
+s_3de37e152d|Volica|Slovakia|21.912859|49.155820
+s_6a2bc470a0|Voznica|Slovakia|18.691706|48.461445
+s_0fda2f1f87|Vranov n.Topľou|Slovakia|21.673800|48.891094
+s_c40be827fc|Vranovské Dlhé|Slovakia|21.705166|48.870365
+s_42614648be|Vrbovce zast.|Slovakia|17.528517|48.806030
+s_314373ebc7|Vráble|Slovakia|18.300701|48.255470
+s_4bfc57abdf|Vrútky|Slovakia|18.924496|49.115990
+s_e8100a4ad4|Vrútky nákl.st.|Slovakia|18.946447|49.109960
+s_895b7f5332|Vydrník|Slovakia|20.408127|48.995495
+s_239b4951f5|Vysoká n.Kysucou|Slovakia|18.548845|49.380455
+s_a2b37a3160|Vyškovce n.Ipľom|Slovakia|18.857439|48.055650
+s_520cb58049|Vyšná Myšľa|Slovakia|21.381977|48.637400
+s_cb37040a87|Vyšné Hágy|Slovakia|20.123735|49.119620
+s_a755849edf|Vyšné Čabiny|Slovakia|21.897116|49.188644
+s_7037571e60|Vígľaš|Slovakia|19.283045|48.555150
+s_6be8675f4d|Vítkovce|Slovakia|20.717312|48.926430
+s_3767ea1c4a|Východná|Slovakia|19.916471|49.051037
+s_38ab46f51f|Výčapy-Opatovce|Slovakia|18.080122|48.413925
+s_d38118a342|Wilfleinsdorf|Slovakia|16.717875|48.022976
+s_9a272da126|Wulkaprodersdorf|Slovakia|16.490700|47.789955
+s_0a84314261|Zalaba|Slovakia|18.700357|47.968395
+s_b0314c064e|Zariečie|Slovakia|18.253490|49.177677
+s_26dd4f4f8e|Zbehy|Slovakia|18.000130|48.382996
+s_ac6525a743|Zbehy obec|Slovakia|18.013510|48.367912
+s_922ec089b6|Zbojská|Slovakia|19.840172|48.748127
+s_51b9fb5a48|Zbudské Dlhé|Slovakia|21.954954|49.073760
+s_b98d8b1fad|Zbyňov|Slovakia|18.655869|49.118300
+s_486eef3e7c|Zelené|Slovakia|19.767895|48.429290
+s_6e640e2993|Zemianska Olča|Slovakia|17.851875|47.809006
+s_976dfa842e|Zemianske Kostoľany|Slovakia|18.519236|48.685440
+s_78ce4ecc9d|Zlatno|Slovakia|19.816574|48.514294
+s_e336d63520|Zlatná na Ostrove|Slovakia|17.976902|47.776020
+s_96f53a184c|Zlaté Moravce|Slovakia|18.376503|48.386910
+s_3a856ac1f3|Zohor|Slovakia|16.991419|48.326584
+s_541b76d2e4|Zvolen mesto|Slovakia|19.132450|48.578120
+s_9eb2ac6d22|Zvolen nákl.st.|Slovakia|19.144444|48.573750
+s_56e305a23f|Zvolen osob.st.|Slovakia|19.120562|48.570460
+s_7493d76adc|Zvolenská Slatina|Slovakia|19.260893|48.559850
+s_c96e37242f|Zwardon(PL)|Slovakia|18.977360|49.505314
+s_9f9e45a889|Závadka n.Hronom obec|Slovakia|19.913834|48.849052
+s_5fe1f11ead|Závod|Slovakia|17.007702|48.539967
+s_918f5a3e62|Úpor|Slovakia|21.671677|48.578020
+s_cd562ecd1b|Ústí n.L.hl.n.|Slovakia|14.044457|50.660330
+s_e6a3d78fa6|Ústí n.Orlicí|Slovakia|16.377726|49.972480
+s_8f7ab2acce|Úľany n.Žitavou|Slovakia|18.233150|48.098810
+s_36522cc665|Čachtice|Slovakia|17.798534|48.722336
+s_306757292e|Čadca mesto|Slovakia|18.794014|49.437477
+s_adfad7c033|Čadca zast.|Slovakia|18.774560|49.440273
+s_88a9349ac2|Čakajovce|Slovakia|18.036139|48.373444
+s_dfcee1e52f|Čamovce|Slovakia|19.889280|48.251560
+s_fd90c57e73|Čata|Slovakia|18.648647|47.957090
+s_af5a50b588|Čaňa|Slovakia|21.309694|48.610577
+s_844243f836|Čerenčany|Slovakia|19.989860|48.412987
+s_2ef79f38f4|Čerhov|Slovakia|21.644620|48.461716
+s_f883c0df93|Červenica|Slovakia|21.024454|49.133700
+s_eb636ec996|Červená Skala|Slovakia|20.131560|48.823980
+s_e69c0e78eb|České Brezovo|Slovakia|19.801632|48.477905
+s_2063ed208f|Český Těšín (Czeski Cieszyn)|Slovakia|18.622528|49.744600
+s_8641ec8a92|Čečejovce|Slovakia|21.068575|48.587383
+s_2e63168b59|Čeľovce|Slovakia|21.629847|48.613735
+s_fb69fa1a63|Čierna n.Tisou|Slovakia|22.087310|48.420685
+s_732edfd163|Čierna n.Tisou z.|Slovakia|22.071207|48.417496
+s_71e4b9893d|Čierne n.Topľou|Slovakia|21.569412|48.990800
+s_f9302bdd97|Čierne pri Čadci|Slovakia|18.819136|49.495895
+s_703da6a32c|Čierne pri Čadci z.|Slovakia|18.845670|49.510610
+s_093f83b195|Čierne-Polesie|Slovakia|18.860350|49.512676
+s_9387502e77|Číž kúpele|Slovakia|20.278027|48.306072
+s_d4d758bb6d|Ďurková|Slovakia|20.876146|49.246025
+s_0673002456|Ľubiša|Slovakia|21.943945|49.004116
+s_aa6588a9be|Ľubochňa|Slovakia|19.172140|49.127970
+s_1ac812b8b2|Ľubotín|Slovakia|20.873380|49.263317
+s_23ac4ab204|Ľudovítov|Slovakia|18.114008|48.035954
+s_b56bfbb30c|Šahy|Slovakia|18.956757|48.060192
+s_6ecec8eb43|Šajdíkove Humence|Slovakia|17.262587|48.660873
+s_b3b089bff6|Šalková|Slovakia|19.217910|48.742190
+s_65a33bd4c8|Šarišské Lúky|Slovakia|21.267069|49.017063
+s_a9231632ac|Šarišské Michaľany|Slovakia|21.139750|49.066196
+s_a2b7655d48|Šaľa|Slovakia|17.862030|48.147964
+s_53d8bd69b9|Šaštín-Stráže|Slovakia|17.142118|48.634937
+s_80b64978c5|Šelpice|Slovakia|17.537410|48.428764
+s_8cc929b105|Šenkvice|Slovakia|17.346094|48.302715
+s_724166e1b5|Šiba|Slovakia|21.242416|49.234158
+s_cf129d9b3a|Štrba|Slovakia|20.066603|49.084023
+s_d37ae37381|Štrba zast.|Slovakia|20.082527|49.063490
+s_52728c7cb1|Štrbské Pleso|Slovakia|20.063720|49.119030
+s_8494ded653|Šurany|Slovakia|18.172905|48.086033
+s_bdd17788b6|Šurany zast.|Slovakia|18.197605|48.091637
+s_557a3e4ee3|Švedlár|Slovakia|20.723248|48.806458
+s_d53ab8bb0d|Švošov|Slovakia|19.194818|49.123530
+s_246b90f375|Šášovské Podhradie|Slovakia|18.907148|48.589382
+s_80d66d5ccb|Šíd|Slovakia|19.877386|48.268097
+s_4c348b8949|Šútovo-Ratkovo|Slovakia|19.090845|49.143900
+s_f25bced7ee|Ťahanovce|Slovakia|21.253263|48.756863
+s_ca766d564d|Žabokreky n.Nitrou|Slovakia|18.299510|48.618412
+s_cad9021992|Žakarovce|Slovakia|20.963766|48.870243
+s_46e78b113e|Žarnovica|Slovakia|18.728012|48.486810
+s_6b9c6b28cb|Želiezovce|Slovakia|18.645737|48.045180
+s_5918dd1f5e|Žiar n.Hronom|Slovakia|18.870490|48.579514
+s_d5eb8de753|Žiar n.Hronom zast.|Slovakia|18.810486|48.548290
+s_7d5e956ab8|Žilina|Slovakia|18.746634|49.227913
+s_0687c17119|Žilina predmestie|Slovakia|18.714330|49.233006
+s_682d1af865|Žilina-Solinky|Slovakia|18.733063|49.199660
+s_9cd0b15a8c|Žilina-zariečie|Slovakia|18.731087|49.219334

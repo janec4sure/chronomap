@@ -289,6 +289,16 @@
       "redistribution": true,
       "valid_from": "2026-12-29",
       "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Slovak national railway ZSR (Transitous snapshot)",
+      "country": "Slovakia",
+      "path": "data/feeds/sk_zsr.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/sk_zsr.gtfs.zip",
+      "license": "CC-BY-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
     }
   ]
 }

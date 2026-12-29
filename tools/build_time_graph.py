@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "tools" / "feeds.json"
 OUTPUT = ROOT / "composeApp/src/commonMain/composeResources/files"
 ALLOWED_LICENSES = {
-    "CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0", "ODbL-1.0",
+    "CC0-1.0", "CC-BY-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0", "ODbL-1.0",
     # The UK national rail feed is redistributed by gb-transit under the
     # upstream RSP/DfT/National Rail terms documented in its manifest.
     "RSP-DATA-LICENCE+OGL-3.0",

@@ -34,6 +34,11 @@ private val Green = Color(0xFF226B52)
 private val Mint = Color(0xFFBCE6C9)
 private val Paper = Color(0xFFF5F6F0)
 
+private const val MAP_MIN_LON = -25.0
+private const val MAP_MAX_LON = 45.0
+private const val MAP_MIN_LAT = 35.0
+private const val MAP_MAX_LAT = 72.0
+
 @Composable
 fun ChronoMapApp() {
     var graph by remember { mutableStateOf<RailGraph?>(null) }
@@ -186,8 +191,8 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
         val left = size.width * .055f; val right = size.width * .965f
         val top = size.height * .07f; val bottom = size.height * .91f
         fun point(station: Station): Offset {
-            val x = left + ((station.lon + 11.0) / 36.0).toFloat() * (right - left)
-            val y = top + ((62.0 - station.lat) / 27.0).toFloat() * (bottom - top)
+            val x = left + ((station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)).toFloat() * (right - left)
+            val y = top + ((MAP_MAX_LAT - station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat() * (bottom - top)
             return Offset(x, y)
         }
         // Soft graticule and quiet coastline hints give the offline plot geographic context.
@@ -210,8 +215,8 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
         land.forEach { coords ->
             val p = Path().apply {
                 coords.forEachIndexed { index, pair ->
-                    val x = left + ((pair.first + 11.0) / 36.0).toFloat() * (right - left)
-                    val y = top + ((62.0 - pair.second) / 27.0).toFloat() * (bottom - top)
+                    val x = left + ((pair.first - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)).toFloat() * (right - left)
+                    val y = top + ((MAP_MAX_LAT - pair.second) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat() * (bottom - top)
                     if (index == 0) moveTo(x, y) else lineTo(x, y)
                 }
                 close()
@@ -243,8 +248,8 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
       }
       val labelNames = listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm")
       labelNames.mapNotNull { graph.findStation(it) }.filter { it.id == origin.id || it.id in reachIds }.forEach { station ->
-          val x = maxWidth * (.055f + ((station.lon + 11.0) / 36.0).toFloat() * .91f)
-          val y = maxHeight * (.07f + ((62.0 - station.lat) / 27.0).toFloat() * .84f)
+          val x = maxWidth * (.055f + ((station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)).toFloat() * .91f)
+          val y = maxHeight * (.07f + ((MAP_MAX_LAT - station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat() * .84f)
           Text(station.name, Modifier.offset(x = x + 5.dp, y = y - 8.dp).clip(RoundedCornerShape(4.dp)).background(Color.White.copy(alpha = .8f)).padding(horizontal = 3.dp, vertical = 1.dp),
               color = if (station.id == origin.id) Green else Color(0xFF415348), fontSize = 8.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Clip)
       }
@@ -261,8 +266,8 @@ private fun buildHeatmap(reachable: List<Reachable>): List<HeatCell> {
     val maxMinutes = reachable.maxOf { it.minutes }.coerceAtLeast(1)
     val buckets = mutableMapOf<Pair<Int, Int>, Float>()
     reachable.forEach { item ->
-        val x = (((item.station.lon + 11.0) / 36.0) * HEAT_COLUMNS).toInt().coerceIn(0, HEAT_COLUMNS - 1)
-        val y = (((62.0 - item.station.lat) / 27.0) * HEAT_ROWS).toInt().coerceIn(0, HEAT_ROWS - 1)
+        val x = (((item.station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)) * HEAT_COLUMNS).toInt().coerceIn(0, HEAT_COLUMNS - 1)
+        val y = (((MAP_MAX_LAT - item.station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)) * HEAT_ROWS).toInt().coerceIn(0, HEAT_ROWS - 1)
         val timeWeight = 0.35f + 0.65f * (1f - item.minutes.toFloat() / maxMinutes)
         val key = x to y
         buckets[key] = (buckets[key] ?: 0f) + timeWeight

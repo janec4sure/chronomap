@@ -125,9 +125,16 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
 
     private fun nearestCityCandidate(candidates: List<Station>, query: String): Station? {
         if (candidates.isEmpty()) return null
-        val hint = cityHints[query] ?: return candidates.first()
+        val hint = cityHintFor(query) ?: return candidates.first()
         return candidates.minByOrNull { (it.lat - hint.first) * (it.lat - hint.first) + (it.lon - hint.second) * (it.lon - hint.second) }
     }
+
+    // Queries such as "berlin h" still belong to Berlin. Matching the longest
+    // city prefix prevents identically named stops in other countries winning.
+    private fun cityHintFor(query: String): Pair<Double, Double>? = cityHints.entries
+        .filter { query == it.key || query.startsWith("${it.key} ") }
+        .maxByOrNull { it.key.length }
+        ?.value
 
     fun findStation(text: String): Station? {
         val query = normalized(text)
@@ -148,7 +155,7 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
     fun searchStations(text: String, limit: Int = 8): List<Station> {
         val query = normalized(text)
         if (query.isBlank()) return emptyList()
-        val hint = cityHints[query]
+        val hint = cityHintFor(query)
         return searchRows.asSequence()
             .filter { (_, name) -> name.contains(query) }
             .sortedWith(compareBy<Pair<Station, String>> { (_, name) ->

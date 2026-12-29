@@ -20,6 +20,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
@@ -31,6 +32,8 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
+import eu.chronomap.app.generated.resources.Res
+import org.jetbrains.compose.resources.ExperimentalResourceApi
 import kotlin.math.roundToInt
 
 private val Ink = Color(0xFF15251F)
@@ -47,15 +50,21 @@ private const val MAP_MAX_LAT = 72.0
 @Composable
 fun ChronoMapApp() {
     var graph by remember { mutableStateOf<RailGraph?>(null) }
-    LaunchedEffect(Unit) { graph = withContext(Dispatchers.Default) { RailGraph.bundled() } }
+    var baseMap by remember { mutableStateOf<List<BasePolygon>>(emptyList()) }
+    LaunchedEffect(Unit) {
+        withContext(Dispatchers.Default) {
+            graph = RailGraph.bundled()
+            baseMap = loadBaseMap()
+        }
+    }
     MaterialTheme(colorScheme = lightColorScheme(primary = Green, background = Paper, surface = Color.White)) {
         if (graph == null) Box(Modifier.fillMaxSize().background(Paper), Alignment.Center) { CircularProgressIndicator(color = Green) }
-        else MainScreen(graph!!)
+        else MainScreen(graph!!, baseMap)
     }
 }
 
 @Composable
-private fun MainScreen(graph: RailGraph) {
+private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
     var origin by remember { mutableStateOf(graph.findStation("Paris") ?: graph.stations.first()) }
     var search by remember { mutableStateOf(origin.name) }
     var mode by remember { mutableStateOf(TravelMode.ALL) }
@@ -133,7 +142,7 @@ private fun MainScreen(graph: RailGraph) {
         }
 
         Box(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 12.dp, vertical = 10.dp).clip(RoundedCornerShape(22.dp)).background(Color(0xFFEAF0E8))) {
-            EuropeMap(graph, origin, results, (hours * 60).roundToInt(), Modifier.fillMaxSize())
+            EuropeMap(graph, origin, results, (hours * 60).roundToInt(), baseMap, Modifier.fillMaxSize())
             Column(Modifier.align(Alignment.TopStart).padding(13.dp).clip(RoundedCornerShape(13.dp)).background(Color.White.copy(alpha = .94f)).padding(horizontal = 12.dp, vertical = 9.dp)) {
                 Text("REACHABLE IN", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
                 Text("${hours.roundToInt()} hours", color = Ink, fontSize = 16.sp, fontWeight = FontWeight.Bold)
@@ -144,9 +153,16 @@ private fun MainScreen(graph: RailGraph) {
                 Spacer(Modifier.width(10.dp)); Box(Modifier.width(22.dp).height(1.dp).background(Color(0xFF9BBBA5))); Spacer(Modifier.width(6.dp))
                 Text("transit network", color = Muted, fontSize = 10.sp)
             }
+            // Compact controls float over the map, leaving it the dominant surface.
+            Row(Modifier.align(Alignment.BottomEnd).padding(12.dp).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = .96f)).padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text("${results.size} places", color = Green, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.width(6.dp))
+                Slider(value = hours, onValueChange = { hours = it }, valueRange = 1f..12f, steps = 10,
+                    colors = SliderDefaults.colors(thumbColor = Green, activeTrackColor = Green, inactiveTrackColor = Color(0xFFE5EBE5)), modifier = Modifier.width(115.dp).height(30.dp))
+            }
         }
 
-        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp)).background(Color.White).padding(horizontal = 20.dp, vertical = 14.dp)) {
+        if (false) Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp)).background(Color.White).padding(horizontal = 20.dp, vertical = 14.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Your rail radius", color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Bold)
@@ -193,13 +209,28 @@ private fun MainScreen(graph: RailGraph) {
     }
 }
 
+private data class BasePolygon(val name: String, val points: List<Pair<Double, Double>>)
+
+@OptIn(ExperimentalResourceApi::class)
+private suspend fun loadBaseMap(): List<BasePolygon> = withContext(Dispatchers.Default) {
+    Res.readBytes("files/base_map.csv").decodeToString().lineSequence().mapNotNull { line ->
+        val parts = line.split('|', limit = 2)
+        if (parts.size != 2) return@mapNotNull null
+        val points = parts[1].split(';').mapNotNull { token ->
+            val xy = token.split(',', limit = 2)
+            if (xy.size != 2) null else xy[0].toDoubleOrNull()?.let { x -> xy[1].toDoubleOrNull()?.let { y -> x to y } }
+        }
+        if (points.size < 4) null else BasePolygon(parts[0], points)
+    }.toList()
+}
+
 private fun formatTime(minutes: Int): String {
     val minutePart = (minutes % 60).toString().padStart(2, '0')
     return "${minutes / 60}h $minutePart"
 }
 
 @Composable
-private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, modifier: Modifier = Modifier) {
+private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
     val reachIds = remember(reachable) { reachable.map { it.station.id }.toSet() }
     // Aggregate stops into a fixed geographic grid once per route calculation.
     // The Canvas then draws ~1,500 translucent cells instead of tens of thousands
@@ -240,17 +271,10 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
             val y = top + (bottom - top) * i / 5f
             drawLine(Color(0xFFDDE6DC), Offset(left, y), Offset(right, y), 1.dp.toPx())
         }
-        // Minimal land silhouettes, deliberately muted so reachable places remain legible.
-        val land = listOf(
-            listOf(-9.5 to 58.7, -5.4 to 59.0, -2.0 to 57.8, 0.0 to 55.0, -1.2 to 51.0, -5.5 to 50.0, -7.8 to 52.0),
-            listOf(-6.0 to 50.8, -2.4 to 50.0, 1.3 to 49.5, 2.0 to 46.0, -1.3 to 43.0, -8.8 to 42.0, -9.5 to 44.0),
-            listOf(-1.0 to 51.7, 3.5 to 51.0, 7.8 to 49.0, 12.0 to 47.0, 17.0 to 48.0, 23.5 to 53.0, 24.0 to 59.8, 15.0 to 60.0, 9.0 to 57.0, 5.0 to 54.0),
-            listOf(6.5 to 46.4, 9.0 to 46.0, 12.8 to 45.5, 13.8 to 42.0, 15.0 to 39.5, 12.5 to 37.8, 10.5 to 41.0, 8.2 to 44.0),
-            listOf(-9.5 to 43.8, -6.0 to 42.0, -1.5 to 43.0, 3.2 to 42.4, 3.4 to 40.0, 0.0 to 37.0, -7.5 to 36.5)
-        )
-        land.forEach { coords ->
+        // Offline Natural Earth country geometry; no network tiles are needed.
+        baseMap.forEach { polygon ->
             val p = Path().apply {
-                coords.forEachIndexed { index, pair ->
+                polygon.points.forEachIndexed { index, pair ->
                     val x = left + ((pair.first - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)).toFloat() * (right - left)
                     val y = top + ((MAP_MAX_LAT - pair.second) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat() * (bottom - top)
                     if (index == 0) moveTo(x, y) else lineTo(x, y)
@@ -258,7 +282,7 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
                 close()
             }
             drawPath(p, Color(0xFFE1EADF))
-            drawPath(p, Color(0xFFD1DED1), style = Stroke(width = 1.dp.toPx()))
+            drawPath(p, Color(0xFFB9C9BA), style = Stroke(width = .65.dp.toPx()))
         }
         // Reachable footprint: convex envelope over reached stations.
         val reachablePoints = reachable.take(6000).map { point(it.station) }
@@ -273,9 +297,9 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
         val cellWidth = (right - left) / HEAT_COLUMNS
         val cellHeight = (bottom - top) / HEAT_ROWS
         heat.forEach { cell ->
-            val center = Offset(left + (cell.x + .5f) * cellWidth, top + (cell.y + .5f) * cellHeight)
-            val radius = maxOf(cellWidth, cellHeight) * 1.35f
-            drawCircle(heatColor(cell.intensity), radius, center)
+            // A rasterized grid is a true continuous heat surface at this scale,
+            // and caps drawing at 2,052 rectangles regardless of station count.
+            drawRect(heatColor(cell.intensity), Offset(left + cell.x * cellWidth, top + cell.y * cellHeight), Size(cellWidth + 1f, cellHeight + 1f))
         }
         val originPoint = point(origin)
         drawCircle(Color(0xFF277B59).copy(alpha = .18f), 13.dp.toPx(), originPoint)

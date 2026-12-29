@@ -95,8 +95,8 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
 
     // Keep every control clear of status/navigation bars on Android and iOS.
     Box(Modifier.fillMaxSize().safeDrawingPadding().background(Paper)) {
-        Column(Modifier.fillMaxWidth().zIndex(2f).background(Color(0xFF10231C).copy(alpha = .96f)).padding(horizontal = 20.dp, vertical = 14.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.fillMaxWidth().zIndex(2f).padding(horizontal = 16.dp, vertical = 12.dp)) {
+            if (false) Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(35.dp).clip(RoundedCornerShape(12.dp)).background(Mint), Alignment.Center) {
                     Text("↗", color = Green, fontSize = 22.sp, fontWeight = FontWeight.Bold)
                 }
@@ -108,9 +108,9 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
                 Text("OFFLINE MAP", color = Mint, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp,
                     modifier = Modifier.border(1.dp, Color(0xFF426456), CircleShape).padding(horizontal = 10.dp, vertical = 6.dp))
             }
-            Spacer(Modifier.height(15.dp))
-            Text("Where can you get to?", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.SemiBold)
-            Spacer(Modifier.height(10.dp))
+            if (false) Spacer(Modifier.height(15.dp))
+            if (false) Text("Where can you get to?", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.SemiBold)
+            if (false) Spacer(Modifier.height(10.dp))
             Box {
                 Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White).padding(horizontal = 13.dp, vertical = 11.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text("FROM", fontSize = 9.sp, color = Muted, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
@@ -133,7 +133,7 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
                     }
                 }
             }
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(8.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 TravelMode.entries.forEach { item ->
                     val selected = item == mode
@@ -233,10 +233,14 @@ private fun formatTime(minutes: Int): String {
 
 @Composable
 private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
-    // The native bounded renderer is the reliable offline path. MapLibre is
-    // kept as a platform capability for a later opt-in online basemap, but it
-    // must never block startup, keyboard input, or route calculations.
-    EuropeMapCanvas(graph, origin, reachable, limit, baseMap, modifier)
+    val html = remember(origin.id, reachable) { mapLibreHtml(origin, reachable) }
+    Box(modifier.clip(RoundedCornerShape(22.dp)).background(Color(0xFFE8EFE9))) {
+        EmbeddedMap(html)
+        Column(Modifier.align(Alignment.TopStart).padding(13.dp).clip(RoundedCornerShape(13.dp)).background(Color.White.copy(alpha = .94f)).padding(horizontal = 12.dp, vertical = 9.dp)) {
+            Text("${limit / 60}h reachable", color = Ink, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+            Text("${reachable.size} stations", color = Muted, fontSize = 10.sp)
+        }
+    }
 }
 
 private fun mapJsonString(value: String): String = "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", " ") + "\""

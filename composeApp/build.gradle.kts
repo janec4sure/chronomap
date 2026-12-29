@@ -26,7 +26,7 @@ kotlin {
 android {
     namespace = "eu.chronomap.app"
     compileSdk = 35
-    defaultConfig { applicationId = "eu.chronomap.app"; minSdk = 26; targetSdk = 35; versionCode = 3; versionName = "0.2.1" }
+    defaultConfig { applicationId = "eu.chronomap.app"; minSdk = 26; targetSdk = 35; versionCode = 4; versionName = "0.2.2" }
 
     // Keep debug APK signatures stable across local builds and GitHub Actions.
     // This is intentionally a public debug key, not a production release key.

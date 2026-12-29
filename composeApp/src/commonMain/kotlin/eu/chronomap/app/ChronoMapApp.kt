@@ -97,8 +97,8 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
     val filtered = remember(results) { results.take(10) }
 
     // Keep every control clear of status/navigation bars on Android and iOS.
-    Box(Modifier.fillMaxSize().safeDrawingPadding().background(Paper)) {
-        Column(Modifier.fillMaxWidth().zIndex(2f).padding(horizontal = 16.dp, vertical = 12.dp)) {
+    Box(Modifier.fillMaxSize().background(Paper)) {
+        Column(Modifier.fillMaxWidth().zIndex(2f).statusBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp)) {
             if (false) Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(35.dp).clip(RoundedCornerShape(12.dp)).background(Mint), Alignment.Center) {
                     Text("↗", color = Green, fontSize = 22.sp, fontWeight = FontWeight.Bold)
@@ -146,16 +146,16 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
             }
         }
 
-        Box(Modifier.fillMaxSize().zIndex(0f).padding(horizontal = 12.dp, vertical = 10.dp).clip(RoundedCornerShape(22.dp)).background(Color(0xFFEAF0E8))) {
+        Box(Modifier.fillMaxSize().zIndex(0f).background(Color(0xFFEAF0E8))) {
             EuropeMap(graph, origin, results, (hours * 60).roundToInt(), baseMap, Modifier.fillMaxSize())
-            Row(Modifier.align(Alignment.BottomStart).padding(12.dp).clip(RoundedCornerShape(10.dp)).background(Color.White.copy(alpha = .95f)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.align(Alignment.BottomStart).navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(10.dp)).background(Color.White.copy(alpha = .95f)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(8.dp).clip(CircleShape).background(Green)); Spacer(Modifier.width(6.dp))
                 Text("${results.size} destinations", color = Ink, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
                 Spacer(Modifier.width(10.dp)); Box(Modifier.width(22.dp).height(1.dp).background(Color(0xFF9BBBA5))); Spacer(Modifier.width(6.dp))
                 Text("transit network", color = Muted, fontSize = 10.sp)
             }
             // Compact controls float over the map, leaving it the dominant surface.
-            Row(Modifier.align(Alignment.BottomEnd).padding(12.dp).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = .96f)).padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.align(Alignment.BottomEnd).navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = .96f)).padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("${results.size} places", color = Green, fontSize = 11.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.width(6.dp))
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -366,7 +366,7 @@ private fun mapLibreHtml(origin: Station, reachable: List<Reachable>, precompute
     val originFeature = "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${origin.lon},${origin.lat}]},\"properties\":{\"name\":${mapJsonString(origin.name)}}}"
     return """<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-<style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
+<style>html,body,#map{width:100%;height:100%;margin:0;overflow:hidden;background:transparent;touch-action:none}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
 const isochronesRaw=${precomputedIsochrones.ifBlank { "{\"type\":\"FeatureCollection\",\"features\":[]}" }};

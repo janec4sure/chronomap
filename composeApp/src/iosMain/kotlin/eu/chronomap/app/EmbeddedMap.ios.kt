@@ -19,6 +19,10 @@ actual fun EmbeddedMap(html: String) {
     val current = remember { arrayOf("") }
     UIKitView(modifier = Modifier.fillMaxSize(), factory = {
         WKWebView(CGRectMake(0.0, 0.0, 0.0, 0.0), WKWebViewConfiguration()).apply {
+            scrollView.scrollEnabled = false
+            scrollView.bounces = false
+            scrollView.showsVerticalScrollIndicator = false
+            scrollView.showsHorizontalScrollIndicator = false
             current[0] = html
             loadHTMLString(html, NSURL.URLWithString("https://maplibre.org/"))
         }

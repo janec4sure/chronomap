@@ -123,10 +123,31 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
         "copenhagen" to (55.6761 to 12.5683), "stockholm" to (59.3293 to 18.0686),
     )
 
+    private val cityCountries = mapOf(
+        "paris" to "France", "london" to "United Kingdom", "berlin" to "Germany",
+        "madrid" to "Spain", "amsterdam" to "Netherlands", "brussels" to "Belgium",
+        "vienna" to "Austria", "rome" to "Italy", "milan" to "Italy", "lisbon" to "Portugal",
+        "prague" to "Czechia", "zurich" to "Switzerland", "copenhagen" to "Denmark", "stockholm" to "Sweden",
+    )
+
+    private fun stationScore(station: Station, query: String, hint: Pair<Double, Double>?): Double {
+        val city = cityHintFor(query)
+        val cityKey = cityCountries.keys.firstOrNull { query == it || query.startsWith("$it ") }
+        val countryPenalty = if (cityKey != null && station.country.equals(cityCountries[cityKey], true)) 0.0 else 1_000_000.0
+        val name = station.name.lowercase()
+        val intercityBonus = when {
+            cityKey == "london" && name.contains("st pancras") -> -100_000.0
+            cityKey == "paris" && name.contains("gare du nord") -> -100_000.0
+            else -> 0.0
+        }
+        val distance = hint?.let { (station.lat - it.first) * (station.lat - it.first) + (station.lon - it.second) * (station.lon - it.second) } ?: 0.0
+        return countryPenalty + intercityBonus + distance
+    }
+
     private fun nearestCityCandidate(candidates: List<Station>, query: String): Station? {
         if (candidates.isEmpty()) return null
         val hint = cityHintFor(query) ?: return candidates.first()
-        return candidates.minByOrNull { (it.lat - hint.first) * (it.lat - hint.first) + (it.lon - hint.second) * (it.lon - hint.second) }
+        return candidates.minWithOrNull(compareBy<Station> { stationScore(it, query, hint) }.thenBy { it.name })
     }
 
     // Queries such as "berlin h" still belong to Berlin. Matching the longest
@@ -164,10 +185,8 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
                     name.startsWith(query) -> 1
                     else -> 2
                 }
-            }.thenBy {
-                val station = it.first
-                if (hint == null) 0.0 else (station.lat - hint.first) * (station.lat - hint.first) + (station.lon - hint.second) * (station.lon - hint.second)
-            }.thenBy { it.first.name })
+            }.thenBy { stationScore(it.first, query, hint) }
+            .thenBy { it.first.name })
             .map { it.first }
             .take(limit)
             .toList()

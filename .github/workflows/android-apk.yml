@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-apk:
@@ -31,9 +31,18 @@ jobs:
       - name: Build debug APK
         run: ./gradlew :composeApp:assembleDebug --stacktrace
 
+      - name: Name APK for distribution
+        run: cp composeApp/build/outputs/apk/debug/composeApp-debug.apk "ChronoMap-${GITHUB_REF_NAME}.apk"
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: chronomap-debug-apk-${{ github.sha }}
-          path: composeApp/build/outputs/apk/debug/composeApp-debug.apk
+          path: ChronoMap-${{ github.ref_name }}.apk
           if-no-files-found: error
+
+      - name: Publish APK to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${GITHUB_REF_NAME}" "ChronoMap-${GITHUB_REF_NAME}.apk" --repo "$GITHUB_REPOSITORY" --title "ChronoMap ${GITHUB_REF_NAME}" --generate-notes

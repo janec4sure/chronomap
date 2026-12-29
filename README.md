@@ -42,6 +42,17 @@ The repository includes the Gradle wrapper. With a JDK 17+ and Android SDK insta
 ./gradlew :composeApp:assembleDebug
 ```
 
+### APK signing and Releases
+
+Debug APKs use the repository's stable debug certificate (`signing/chronomap-debug.keystore`) so local builds and CI builds can update the same installed app. It is intentionally a public debug key and must not be used for a production Play/App Store release. APKs are published to a GitHub Release whenever a version tag is pushed:
+
+```bash
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+The existing APK from before stable signing used GitHub's ephemeral debug key; uninstall that one once before installing the stable-signed build.
+
 Open `iosApp/iosApp.xcodeproj` in Xcode for the iOS application. The Kotlin iOS simulator target is compiled with:
 
 ```bash

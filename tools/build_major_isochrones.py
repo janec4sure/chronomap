@@ -14,6 +14,7 @@ import math
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from shapely.affinity import scale
 from shapely.geometry import Point, mapping
 from shapely.ops import unary_union
 
@@ -23,7 +24,6 @@ OUT = FILES / "isochrones"
 MAX_MINUTES = 12 * 60
 SPEED_KM_PER_MINUTE = 0.15
 INTERCHANGE = 20
-LON_KM = 71.0
 LAT_KM = 111.0
 HINTS = {
     "london", "paris", "berlin", "madrid", "amsterdam", "brussels", "vienna", "rome", "milan",
@@ -47,10 +47,15 @@ def read_graph():
     for line in (FILES / "rail_edges.csv").open(encoding="utf-8"):
         if not line.strip() or line.startswith("#"):
             continue
-        source, target, minutes, *_ = line.rstrip().split("|")
+        source, target, minutes, _night, _mode, bidirectional = line.rstrip().split("|")
         minutes = int(minutes)
         links[source].append((target, minutes))
         degree[source] += 1
+        # Keep the offline solver identical to RailGraph: bidirectional rail
+        # edges are traversable in both directions.
+        if bidirectional == "1":
+            links[target].append((source, minutes))
+            degree[target] += 1
     return stations, links, degree
 
 
@@ -70,12 +75,17 @@ def reachable(origin, links):
 
 
 def circle(lon, lat, km):
-    # Europe-wide bounds are small enough that this local projection keeps the
-    # bundled polygons visually faithful while remaining dependency-light.
-    return Point(lon, lat).buffer(km / LON_KM, resolution=12)
+    # Build the buffer in a local, latitude-corrected equirectangular frame.
+    # A constant longitude scale (the old implementation) stretched circles
+    # north/south and made the contours look radial and detached from the map.
+    cos_lat = max(0.55, math.cos(math.radians(lat)))
+    local = Point(lon * cos_lat, lat).buffer(km / LAT_KM, resolution=16)
+    # Scale around the global origin so the local point (lon*cos(lat), lat)
+    # maps back to the original geographic coordinate (lon, lat).
+    return scale(local, xfact=1.0 / cos_lat, yfact=1.0, origin=(0.0, 0.0))
 
 
-def compute(origin, stations, links):
+def compute(origin, stations, links, hub_ids):
     times = reachable(origin, links)
     origin_point = Point(stations[origin][1], stations[origin][2])
     geometry = circle(stations[origin][1], stations[origin][2], 3.0)
@@ -83,7 +93,10 @@ def compute(origin, stations, links):
     for hour in range(1, 13):
         # Matches ChronoTrains: expand the prior envelope, then union the
         # station buffers that enter this hour band.
-        geometry = geometry.buffer(9.0 / LON_KM, resolution=12)
+        # ChronoTrains' hourly frontier includes a small transfer/walking
+        # expansion. Keep it in latitude units; station buffers below carry
+        # the latitude-corrected longitude scale.
+        geometry = geometry.buffer(9.0 / LAT_KM, resolution=16)
         pieces = [geometry]
         lower = (hour - 1) * 60
         upper = hour * 60
@@ -92,13 +105,17 @@ def compute(origin, stations, links):
                 continue
             _, lon, lat = stations[station_id]
             pieces.append(circle(lon, lat, max(upper - minutes, INTERCHANGE) * SPEED_KM_PER_MINUTE))
-        geometry = unary_union(pieces).simplify(0.01, preserve_topology=True)
-        # Keep the connected envelope containing the origin. Tiny disconnected
-        # islands remain visible through the heatmap, but outlining every one
-        # makes the mobile map look like noise rather than an isochrone.
+        geometry = unary_union(pieces).simplify(0.02, preserve_topology=True)
+        # Keep the main reachable regions, including disconnected countries
+        # reached through ferries/tunnels, but omit tiny single-station islands
+        # that turn the contour layer into hundreds of polygon sprites. The
+        # threshold is ~60 km² at European latitudes and preserves the Paris
+        # component in the London–Paris example.
         if geometry.geom_type == "MultiPolygon":
-            containing = [part for part in geometry.geoms if part.contains(origin_point)]
-            geometry = containing[0] if containing else max(geometry.geoms, key=lambda part: part.area)
+            hub_points = [Point(stations[hub_id][1], stations[hub_id][2]) for hub_id in hub_ids if hub_id in stations and hub_id in times and times[hub_id] <= upper]
+            meaningful = [part for part in geometry.geoms if part.area >= 0.015 or any(part.contains(point) for point in hub_points)]
+            if meaningful:
+                geometry = unary_union(meaningful)
         features.append({"type": "Feature", "properties": {"hour": hour}, "geometry": mapping(geometry)})
     return {"type": "FeatureCollection", "features": features}
 
@@ -119,7 +136,7 @@ def main():
     for index, station_id in enumerate(selected, 1):
         target = OUT / f"{station_id}.json"
         if not target.exists():
-            target.write_text(json.dumps(compute(station_id, stations, links), separators=(",", ":")), encoding="utf-8")
+            target.write_text(json.dumps(compute(station_id, stations, links, selected), separators=(",", ":")), encoding="utf-8")
         manifest.append(station_id)
         if index % 10 == 0:
             print(f"{index}/{len(selected)}")

@@ -71,17 +71,16 @@ fun ChronoMapApp() {
 private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
     var origin by remember { mutableStateOf(graph.findStation("Paris") ?: graph.stations.first()) }
     var search by remember { mutableStateOf(origin.name) }
-    var mode by remember { mutableStateOf(TravelMode.ALL) }
     var hours by remember { mutableFloatStateOf(6f) }
     var showPicker by remember { mutableStateOf(false) }
     var showAll by remember { mutableStateOf(false) }
     var results by remember(origin) { mutableStateOf(emptyList<Reachable>()) }
     var suggestions by remember { mutableStateOf(emptyList<Station>()) }
-    LaunchedEffect(origin, mode, hours) {
+    LaunchedEffect(origin, hours) {
         // Slider drags can emit many values per second. Let the latest value
         // win instead of starting a full graph traversal for every tick.
         delay(160)
-        results = withContext(Dispatchers.Default) { graph.search(origin, (hours * 60).roundToInt(), mode) }
+        results = withContext(Dispatchers.Default) { graph.search(origin, (hours * 60).roundToInt(), TravelMode.ALL) }
     }
     // Never scan and normalize the full station set during text-field
     // recomposition. Debounce keystrokes and run the bounded search on the
@@ -137,13 +136,6 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
                 }
             }
             Spacer(Modifier.height(8.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                TravelMode.entries.forEach { item ->
-                    val selected = item == mode
-                    Text(item.label, Modifier.clip(CircleShape).background(if (selected) Mint else Color(0xFF223A30)).clickable { mode = item }.padding(horizontal = 15.dp, vertical = 8.dp),
-                        color = if (selected) Ink else Color(0xFFC4D1C9), fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-                }
-            }
         }
 
         Box(Modifier.fillMaxSize().zIndex(0f).background(Color(0xFFEAF0E8))) {
@@ -192,7 +184,7 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
             }
             Spacer(Modifier.height(6.dp))
             if (filtered.isEmpty()) {
-                Text(if (mode == TravelMode.NIGHT) "No bundled night service from ${origin.name} in this time window." else "No destinations in range. Try a longer journey.", color = Muted, fontSize = 12.sp, modifier = Modifier.padding(vertical = 10.dp))
+                Text("No destinations in range. Try a longer journey.", color = Muted, fontSize = 12.sp, modifier = Modifier.padding(vertical = 10.dp))
             } else {
                 LazyColumn(Modifier.heightIn(max = 148.dp)) {
                     items(if (showAll) results else filtered) { item ->
@@ -500,7 +492,7 @@ private fun EuropeMapCanvas(graph: RailGraph, origin: Station, reachable: List<R
         drawCircle(Color.White, 2.5.dp.toPx(), originPoint)
       }
       val labelStations = remember(graph) {
-          listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm")
+          listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm", "brussels", "frankfurt", "munich", "hamburg", "cologne", "warsaw", "budapest", "lyon", "marseille", "barcelona")
               .mapNotNull { graph.findStation(it) }
       }
       labelStations.filter { it.id == origin.id || it.id in reachIds }.forEach { station ->

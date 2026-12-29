@@ -16,6 +16,13 @@ data class RailEdge(
 )
 data class Reachable(val station: Station, val minutes: Int, val changes: Int)
 
+private val cityAliases = mapOf(
+    "vienna" to "wien", "brussels" to "bruxelles", "frankfurt" to "frankfurt",
+    "munich" to "munchen", "hamburg" to "hamburg", "cologne" to "koln",
+    "warsaw" to "warszawa", "budapest" to "budapest", "lyon" to "lyon",
+    "marseille" to "marseille", "barcelona" to "barcelona",
+)
+
 private data class QueueEntry(val stationId: String, val minutes: Int)
 
 private data class CountryPolygon(
@@ -144,7 +151,11 @@ private class GraphBinaryReader(private val bytes: ByteArray) {
     }
 }
 
-class RailGraph private constructor(val stations: List<Station>, private val edges: List<RailEdge>) {
+class RailGraph private constructor(
+    val stations: List<Station>,
+    private val edges: List<RailEdge>,
+    private val precomputedOrigins: Set<String>,
+) {
     private val byId = stations.associateBy { it.id }
     // Normalization is relatively expensive (case folding, punctuation and
     // whitespace cleanup). Compute it once while the graph is loaded instead
@@ -160,6 +171,7 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
     }
 
     private fun normalized(value: String): String = value.trim().lowercase()
+        .replace("ä", "a").replace("ö", "o").replace("ü", "u")
         .replace("ß", "ss")
         .filter { it.isLetterOrDigit() || it.isWhitespace() }
         .replace(Regex("\\s+"), " ")
@@ -172,6 +184,12 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
         "milan" to (45.4642 to 9.1900), "lisbon" to (38.7223 to -9.1393),
         "prague" to (50.0755 to 14.4378), "zurich" to (47.3769 to 8.5417),
         "copenhagen" to (55.6761 to 12.5683), "stockholm" to (59.3293 to 18.0686),
+        "wien" to (48.2082 to 16.3738), "bruxelles" to (50.8503 to 4.3517),
+        "frankfurt" to (50.1109 to 8.6821), "munchen" to (48.1351 to 11.5820),
+        "hamburg" to (53.5511 to 9.9937), "koln" to (50.9375 to 6.9603),
+        "warszawa" to (52.2297 to 21.0122), "budapest" to (47.4979 to 19.0402),
+        "lyon" to (45.7640 to 4.8357), "marseille" to (43.2965 to 5.3698),
+        "barcelona" to (41.3874 to 2.1686),
     )
 
     private val cityCountries = mapOf(
@@ -179,6 +197,9 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
         "madrid" to "Spain", "amsterdam" to "Netherlands", "brussels" to "Belgium",
         "vienna" to "Austria", "rome" to "Italy", "milan" to "Italy", "lisbon" to "Portugal",
         "prague" to "Czechia", "zurich" to "Switzerland", "copenhagen" to "Denmark", "stockholm" to "Sweden",
+        "wien" to "Austria", "bruxelles" to "Belgium", "frankfurt" to "Germany", "munchen" to "Germany",
+        "hamburg" to "Germany", "koln" to "Germany", "warszawa" to "Poland", "budapest" to "Hungary",
+        "lyon" to "France", "marseille" to "France", "barcelona" to "Spain",
     )
 
     private fun stationScore(station: Station, query: String, hint: Pair<Double, Double>?): Double {
@@ -209,7 +230,7 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
         ?.value
 
     fun findStation(text: String): Station? {
-        val query = normalized(text)
+        val query = cityAliases[normalized(text)] ?: normalized(text)
         if (query.isBlank()) return null
         val idMatch = byId.entries.firstOrNull { it.key.equals(text.trim(), true) }?.value
         return idMatch
@@ -225,7 +246,7 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
 
     /** Bounded search keeps the picker responsive even with the complete European stop set. */
     fun searchStations(text: String, limit: Int = 8): List<Station> {
-        val query = normalized(text)
+        val query = cityAliases[normalized(text)] ?: normalized(text)
         if (query.isBlank()) return emptyList()
         val hint = cityHintFor(query)
         return searchRows.asSequence()
@@ -237,6 +258,11 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
                     else -> 2
                 }
             }.thenBy { stationScore(it.first, query, hint) }
+            // Prefer origins with bundled hourly polygons. Selecting one of
+            // these keeps the first map render instant and avoids doing the
+            // expensive contour solve on the phone.
+            .thenBy { if (it.first.id in precomputedOrigins) 0 else 1 }
+            .thenBy { if (it.first.name.lowercase().contains("hbf") || it.first.name.lowercase().contains("hauptbahnhof") || it.first.name.lowercase().contains("central") || it.first.name.lowercase().contains("gare")) 0 else 1 }
             .thenBy { it.first.name })
             .map { it.first }
             .take(limit)
@@ -314,7 +340,13 @@ class RailGraph private constructor(val stations: List<Station>, private val edg
                 val bidirectional = edgeReader.byte() != 0
                 edges += RailEdge(from, to, minutes, night, mode, bidirectional)
             }
-            return RailGraph(stations, edges)
+            val precomputedOrigins = runCatching {
+                Regex("\\\"(s_[a-z0-9]+)\\\"")
+                    .findAll(Res.readBytes("files/isochrones/index.json").decodeToString())
+                    .map { it.groupValues[1] }
+                    .toSet()
+            }.getOrDefault(emptySet())
+            return RailGraph(stations, edges, precomputedOrigins)
         }
     }
 }

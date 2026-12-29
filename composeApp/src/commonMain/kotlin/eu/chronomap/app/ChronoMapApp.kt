@@ -36,6 +36,8 @@ import kotlinx.coroutines.withContext
 import eu.chronomap.app.generated.resources.Res
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 import kotlin.math.roundToInt
+import kotlin.math.cos
+import kotlin.math.PI
 
 private val Ink = Color(0xFF15251F)
 private val Muted = Color(0xFF78847D)
@@ -258,7 +260,7 @@ private fun mapLibreHtml(origin: Station, reachable: List<Reachable>): String {
     val originFeature = "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${origin.lon},${origin.lat}]},\"properties\":{\"name\":${mapJsonString(origin.name)}}}"
     return """<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-<style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;inset:0;display:grid;place-items:center;font:13px sans-serif;color:#315447;background:rgba(232,239,233,.86)}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
+<style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
 const basemap={version:8,sources:{osm:{type:'raster',tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,attribution:'© OpenStreetMap contributors'}},layers:[{id:'osm',type:'raster',source:'osm'}]};
@@ -295,8 +297,15 @@ private fun EuropeMapCanvas(graph: RailGraph, origin: Station, reachable: List<R
             }
     ) {
       Canvas(Modifier.fillMaxSize()) {
-        val left = size.width * .055f; val right = size.width * .965f
-        val top = size.height * .07f; val bottom = size.height * .91f
+        // Preserve geographic proportions when the map is resized by portrait
+        // fullscreen or the software keyboard. Longitude degrees shrink by
+        // cos(latitude), so fit a letterboxed Europe viewport instead of
+        // stretching the country geometry to the whole Compose bounds.
+        val geographicAspect = ((MAP_MAX_LON - MAP_MIN_LON) * cos(53.0 * PI / 180.0) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat()
+        val mapWidth = minOf(size.width * .96f, size.height * .88f * geographicAspect)
+        val mapHeight = mapWidth / geographicAspect
+        val left = (size.width - mapWidth) / 2f; val right = left + mapWidth
+        val top = (size.height - mapHeight) / 2f; val bottom = top + mapHeight
         fun point(station: Station): Offset {
             val x = left + ((station.lon - MAP_MIN_LON) / (MAP_MAX_LON - MAP_MIN_LON)).toFloat() * (right - left)
             val y = top + ((MAP_MAX_LAT - station.lat) / (MAP_MAX_LAT - MAP_MIN_LAT)).toFloat() * (bottom - top)

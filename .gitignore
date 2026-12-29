@@ -1,0 +1,11 @@
+# Large upstream GTFS archives are reproducible inputs, not mobile resources.
+data/feeds/
+__pycache__/
+*.pyc
+
+# Generated native build output.
+.gradle/
+build/
+composeApp/build/
+iosApp/DerivedData/
+local.properties

@@ -1,0 +1,44 @@
+# ChronoMap
+
+ChronoMap is a Kotlin Multiplatform / Compose Multiplatform starter for exploring European public-transport reachability. Android and iOS share the same UI and offline route engine. Search and route calculations do not need a network connection.
+
+## Run
+
+- Install Gradle 8.14 and JDK 17 or newer. Run `gradle :composeApp:assembleDebug` for Android, or open `iosApp/iosApp.xcodeproj` on macOS with Xcode to build the iOS app. The iOS target embeds the `ComposeApp` framework from Gradle.
+
+This checkout environment did not include a Java runtime or full Xcode, so the native targets could not be compiled here.
+
+## Bundled graph
+
+`composeApp/src/commonMain/composeResources/files/` contains the graph shipped in the app:
+
+- `stations.csv`: station id, display name, country, longitude, latitude
+- `rail_edges.csv`: from/to ids, estimated minutes, night-service flag, transit mode, and whether a curated edge is bidirectional
+
+The bundled snapshot is compiled from thirteen public GTFS sources covering Germany, Finland, Ireland, the Netherlands, Sweden, the Czech Republic, Belgium, Poland, Spain, and the Europe-wide FlixBus/FlixTrain network. The mobile graph ships rail, ferry, and cable transit: **23,879 stations and 111,622 deduplicated directed edges** for the 2026-12-29 snapshot. This rail-first bundle keeps the app usable on phones while the raw source archives remain available for future regional bus bundles. The graph is embedded in `composeResources/files`, so the app works without network access. Multi-leg search adds a 20 minute interchange allowance; Direct mode restricts results to one edge; Night mode uses links marked as overnight services.
+
+## Build a bundled graph from GTFS
+
+`tools/build_time_graph.py` compiles local GTFS Schedule archives into the same app resources. It merges platform stops into parent stations, filters out inactive service calendars for each feed's declared validity window, derives adjacent-stop travel times from scheduled trips, and writes deduplicated directional station-to-station edges. It excludes flights and non-transit route types. GTFS route type mapping follows the [GTFS extended route types](https://developers.google.com/transit/gtfs/reference/extended-route-types). The app then runs reachability entirely from these packaged files.
+
+To refresh the data, download approved GTFS archives under `data/feeds`, record each provider, local path, source URL, SPDX license, explicit redistribution permission, and validity dates in `tools/feeds.json`, then run `python3 tools/build_time_graph.py`. The generator accepts `CC0-1.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-SA-3.0`, and `ODbL-1.0`; source-specific attribution is emitted to the bundled `DATA_SOURCES.md`.
+
+## Build
+
+The repository includes the Gradle wrapper. With a JDK 17+ and Android SDK installed:
+
+```bash
+./gradlew :composeApp:assembleDebug
+```
+
+Open `iosApp/iosApp.xcodeproj` in Xcode for the iOS application. The Kotlin iOS simulator target is compiled with:
+
+```bash
+./gradlew :composeApp:compileKotlinIosSimulatorArm64
+```
+
+The generated graph stores the minimum scheduled duration for each adjacent station pair over the feed validity window. It is an offline reachability estimate, not a date-and-departure-time journey planner; every transfer adds a 20 minute allowance. A complete Europe-wide graph still requires assembling and licensing feeds for all desired countries and operators, then regenerating and shipping those output files with the app.
+
+## Data sourcing
+
+The Chronotrains reference says its graph uses Deutsche Bahn data through Direkt Bahn Guru and prohibits redistribution and automated extraction ([about page](https://www.chronotrains.com/uk/about), [project README](https://github.com/benjamintd/chronotrains)). ChronoMap does not copy that graph. The available [European feed catalog](https://eu.data.public-transport.earth/) lists national and regional GTFS sources, but it has coverage gaps and reports unknown licenses for some feeds. A full Europe-wide offline graph therefore depends on supplying a complete feed set whose terms explicitly permit this app to bundle the derived database.

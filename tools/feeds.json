@@ -1,0 +1,136 @@
+{
+  "snapshot_date": "2026-12-29",
+  "bundle_modes": ["rail", "ferry", "cable"],
+  "feeds": [
+    {
+      "provider": "DELFI Germany (Transitous snapshot)",
+      "country": "Germany",
+      "path": "data/feeds/de_DELFI.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/de_DELFI.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Fintraffic Finland (Transitous snapshot)",
+      "country": "Finland",
+      "path": "data/feeds/fi_fintraffic.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/fi_fintraffic.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Transport for Ireland (Transitous snapshot)",
+      "country": "Ireland",
+      "path": "data/feeds/ie_transport-for-ireland.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/ie_transport-for-ireland.gtfs.zip",
+      "license": "CC-BY-SA-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "OpenOV Netherlands (Transitous snapshot)",
+      "country": "Netherlands",
+      "path": "data/feeds/nl_OpenOV.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/nl_OpenOV.gtfs.zip",
+      "license": "CC0-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Trafiklab Sweden (registry-listed snapshot)",
+      "country": "Sweden",
+      "path": "data/feeds/se_Trafiklab.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/se_Trafiklab.gtfs.zip",
+      "license": "CC0-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "FlixBus and FlixTrain Europe (Transitous snapshot)",
+      "country": "Europe",
+      "path": "data/feeds/eu_flixbus.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/eu_flixbus.gtfs.zip",
+      "license": "ODbL-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Czech national timetable (CZPTT)",
+      "country": "Czechia",
+      "path": "data/feeds/cz_CZPTT.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/cz_CZPTT.gtfs.zip",
+      "license": "CC0-1.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "STIB Brussels (Transitous snapshot)",
+      "country": "Belgium",
+      "path": "data/feeds/be_stib.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/be_stib.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "De Lijn Belgium (Transitous snapshot)",
+      "country": "Belgium",
+      "path": "data/feeds/be_delijn.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/be_delijn.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "TEC Wallonia Belgium (Transitous snapshot)",
+      "country": "Belgium",
+      "path": "data/feeds/be_tec.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/be_tec.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "Polish national trains (Transitous snapshot)",
+      "country": "Poland",
+      "path": "data/feeds/pl_Polish-Trains.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/pl_Polish-Trains.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "RENFE long distance and AVE (Transitous snapshot)",
+      "country": "Spain",
+      "path": "data/feeds/es_RENFE-Larga-Distancia-y-AVE.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/es_RENFE-Larga-Distancia-y-AVE.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    },
+    {
+      "provider": "RENFE Cercanías (Transitous snapshot)",
+      "country": "Spain",
+      "path": "data/feeds/es_Cercan%C3%ADas-Renfe.gtfs.zip",
+      "source_url": "https://api.transitous.org/gtfs/es_Cercan%C3%ADas-Renfe.gtfs.zip",
+      "license": "CC-BY-4.0",
+      "redistribution": true,
+      "valid_from": "2026-12-29",
+      "valid_to": "2027-06-30"
+    }
+  ]
+}

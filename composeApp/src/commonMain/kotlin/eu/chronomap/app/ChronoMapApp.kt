@@ -1,0 +1,257 @@
+package eu.chronomap.app
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlin.math.roundToInt
+
+private val Ink = Color(0xFF15251F)
+private val Muted = Color(0xFF78847D)
+private val Green = Color(0xFF226B52)
+private val Mint = Color(0xFFBCE6C9)
+private val Paper = Color(0xFFF5F6F0)
+
+@Composable
+fun ChronoMapApp() {
+    var graph by remember { mutableStateOf<RailGraph?>(null) }
+    LaunchedEffect(Unit) { graph = withContext(Dispatchers.Default) { RailGraph.bundled() } }
+    MaterialTheme(colorScheme = lightColorScheme(primary = Green, background = Paper, surface = Color.White)) {
+        if (graph == null) Box(Modifier.fillMaxSize().background(Paper), Alignment.Center) { CircularProgressIndicator(color = Green) }
+        else MainScreen(graph!!)
+    }
+}
+
+@Composable
+private fun MainScreen(graph: RailGraph) {
+    var origin by remember { mutableStateOf(graph.findStation("Paris") ?: graph.stations.first()) }
+    var search by remember { mutableStateOf(origin.name) }
+    var mode by remember { mutableStateOf(TravelMode.ALL) }
+    var hours by remember { mutableFloatStateOf(6f) }
+    var showPicker by remember { mutableStateOf(false) }
+    var showAll by remember { mutableStateOf(false) }
+    var results by remember(origin) { mutableStateOf(emptyList<Reachable>()) }
+    LaunchedEffect(origin, mode, hours) {
+        results = withContext(Dispatchers.Default) { graph.search(origin, (hours * 60).roundToInt(), mode) }
+    }
+    val filtered = remember(results) { results.take(10) }
+
+    Column(Modifier.fillMaxSize().background(Paper)) {
+        Column(Modifier.fillMaxWidth().background(Color(0xFF10231C)).padding(horizontal = 20.dp, vertical = 14.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(35.dp).clip(RoundedCornerShape(12.dp)).background(Mint), Alignment.Center) {
+                    Text("↗", color = Green, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                }
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("CHRONOMAP", color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.Bold, letterSpacing = 2.sp)
+                    Text("EUROPE BY PUBLIC TRANSPORT", color = Color(0xFF9DB6A8), fontSize = 9.sp, letterSpacing = 1.1.sp)
+                }
+                Text("OFFLINE MAP", color = Mint, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp,
+                    modifier = Modifier.border(1.dp, Color(0xFF426456), CircleShape).padding(horizontal = 10.dp, vertical = 6.dp))
+            }
+            Spacer(Modifier.height(15.dp))
+            Text("Where can you get to?", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.SemiBold)
+            Spacer(Modifier.height(10.dp))
+            Box {
+                Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White).padding(horizontal = 13.dp, vertical = 11.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text("FROM", fontSize = 9.sp, color = Muted, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+                    Spacer(Modifier.width(12.dp))
+                    BasicTextField(value = search, onValueChange = { search = it; showPicker = true }, singleLine = true,
+                        textStyle = androidx.compose.ui.text.TextStyle(color = Ink, fontSize = 15.sp, fontWeight = FontWeight.Medium),
+                        modifier = Modifier.weight(1f), decorationBox = { inner ->
+                            Box { if (search.isEmpty()) Text("Search a city or station", color = Muted, fontSize = 14.sp); inner() }
+                        })
+                    Text("⌕", color = Green, fontSize = 21.sp, modifier = Modifier.clickable { showPicker = true })
+                }
+                val suggestions = graph.searchStations(search, 5)
+                if (showPicker && suggestions.isNotEmpty()) {
+                    Column(Modifier.fillMaxWidth().padding(top = 52.dp).clip(RoundedCornerShape(12.dp)).background(Color.White).border(1.dp, Color(0xFFE0E7E0), RoundedCornerShape(12.dp))) {
+                        suggestions.forEach { station ->
+                            Row(Modifier.fillMaxWidth().clickable { origin = station; search = station.name; showPicker = false }.padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Text(station.name, Modifier.weight(1f), color = Ink, fontSize = 14.sp)
+                                Text(station.country, color = Muted, fontSize = 11.sp)
+                            }
+                        }
+                    }
+                }
+            }
+            Spacer(Modifier.height(12.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                TravelMode.entries.forEach { item ->
+                    val selected = item == mode
+                    Text(item.label, Modifier.clip(CircleShape).background(if (selected) Mint else Color(0xFF223A30)).clickable { mode = item }.padding(horizontal = 15.dp, vertical = 8.dp),
+                        color = if (selected) Ink else Color(0xFFC4D1C9), fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+                }
+            }
+        }
+
+        Box(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 12.dp, vertical = 10.dp).clip(RoundedCornerShape(22.dp)).background(Color(0xFFEAF0E8))) {
+            EuropeMap(graph, origin, results, (hours * 60).roundToInt(), Modifier.fillMaxSize())
+            Column(Modifier.align(Alignment.TopStart).padding(13.dp).clip(RoundedCornerShape(13.dp)).background(Color.White.copy(alpha = .94f)).padding(horizontal = 12.dp, vertical = 9.dp)) {
+                Text("REACHABLE IN", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+                Text("${hours.roundToInt()} hours", color = Ink, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+            }
+            Row(Modifier.align(Alignment.BottomStart).padding(12.dp).clip(RoundedCornerShape(10.dp)).background(Color.White.copy(alpha = .95f)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(8.dp).clip(CircleShape).background(Green)); Spacer(Modifier.width(6.dp))
+                Text("${results.size} destinations", color = Ink, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.width(10.dp)); Box(Modifier.width(22.dp).height(1.dp).background(Color(0xFF9BBBA5))); Spacer(Modifier.width(6.dp))
+                Text("transit network", color = Muted, fontSize = 10.sp)
+            }
+        }
+
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp)).background(Color.White).padding(horizontal = 20.dp, vertical = 14.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("Your rail radius", color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                    Text("Fastest estimated connections from ${origin.name}", color = Muted, fontSize = 11.sp)
+                }
+                Text("${results.size}", color = Green, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                Text(" places", color = Muted, fontSize = 11.sp)
+            }
+            Slider(value = hours, onValueChange = { hours = it }, valueRange = 1f..12f, steps = 10,
+                colors = SliderDefaults.colors(thumbColor = Green, activeTrackColor = Green, inactiveTrackColor = Color(0xFFE5EBE5)), modifier = Modifier.height(34.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                Text("1h", color = Muted, fontSize = 10.sp); Text("6h", color = Muted, fontSize = 10.sp); Text("12h", color = Muted, fontSize = 10.sp)
+            }
+            Spacer(Modifier.height(7.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("NEAREST", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.2.sp, modifier = Modifier.weight(1f))
+                Text(if (showAll) "SHOW LESS  ↑" else "VIEW ALL  →", color = Green, fontSize = 9.sp, fontWeight = FontWeight.Bold, letterSpacing = .7.sp,
+                    modifier = Modifier.clickable { showAll = !showAll })
+            }
+            Spacer(Modifier.height(6.dp))
+            if (filtered.isEmpty()) {
+                Text(if (mode == TravelMode.NIGHT) "No bundled night service from ${origin.name} in this time window." else "No destinations in range. Try a longer journey.", color = Muted, fontSize = 12.sp, modifier = Modifier.padding(vertical = 10.dp))
+            } else {
+                LazyColumn(Modifier.heightIn(max = 148.dp)) {
+                    items(if (showAll) results else filtered) { item ->
+                        Row(Modifier.fillMaxWidth().clickable { }.padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Box(Modifier.size(29.dp).clip(CircleShape).background(if (item.minutes < 120) Color(0xFFE1F1E4) else Color(0xFFF0F3ED)), Alignment.Center) {
+                                Text(item.station.name.take(1), color = Green, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                            }
+                            Spacer(Modifier.width(10.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text(item.station.name, color = Ink, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                                Text(if (item.changes == 0) "Direct service" else "${item.changes} change${if (item.changes == 1) "" else "s"} · estimated", color = Muted, fontSize = 10.sp)
+                            }
+                            Text(formatTime(item.minutes), color = Ink, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                            Spacer(Modifier.width(5.dp)); Text("↗", color = Green, fontSize = 14.sp)
+                        }
+                    }
+                }
+            }
+            Spacer(Modifier.height(3.dp))
+            Text("Offline estimates · check operators for current timetables", color = Color(0xFF929C95), fontSize = 9.sp)
+        }
+    }
+}
+
+private fun formatTime(minutes: Int): String {
+    val minutePart = (minutes % 60).toString().padStart(2, '0')
+    return "${minutes / 60}h $minutePart"
+}
+
+@Composable
+private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, modifier: Modifier = Modifier) {
+    val reachIds = remember(reachable) { reachable.map { it.station.id }.toSet() }
+    BoxWithConstraints(modifier) {
+      Canvas(Modifier.fillMaxSize()) {
+        val left = size.width * .055f; val right = size.width * .965f
+        val top = size.height * .07f; val bottom = size.height * .91f
+        fun point(station: Station): Offset {
+            val x = left + ((station.lon + 11.0) / 36.0).toFloat() * (right - left)
+            val y = top + ((62.0 - station.lat) / 27.0).toFloat() * (bottom - top)
+            return Offset(x, y)
+        }
+        // Soft graticule and quiet coastline hints give the offline plot geographic context.
+        for (i in 1..5) {
+            val x = left + (right - left) * i / 6f
+            drawLine(Color(0xFFDDE6DC), Offset(x, top), Offset(x, bottom), 1.dp.toPx())
+        }
+        for (i in 1..4) {
+            val y = top + (bottom - top) * i / 5f
+            drawLine(Color(0xFFDDE6DC), Offset(left, y), Offset(right, y), 1.dp.toPx())
+        }
+        // Minimal land silhouettes, deliberately muted so reachable places remain legible.
+        val land = listOf(
+            listOf(-9.5 to 58.7, -5.4 to 59.0, -2.0 to 57.8, 0.0 to 55.0, -1.2 to 51.0, -5.5 to 50.0, -7.8 to 52.0),
+            listOf(-6.0 to 50.8, -2.4 to 50.0, 1.3 to 49.5, 2.0 to 46.0, -1.3 to 43.0, -8.8 to 42.0, -9.5 to 44.0),
+            listOf(-1.0 to 51.7, 3.5 to 51.0, 7.8 to 49.0, 12.0 to 47.0, 17.0 to 48.0, 23.5 to 53.0, 24.0 to 59.8, 15.0 to 60.0, 9.0 to 57.0, 5.0 to 54.0),
+            listOf(6.5 to 46.4, 9.0 to 46.0, 12.8 to 45.5, 13.8 to 42.0, 15.0 to 39.5, 12.5 to 37.8, 10.5 to 41.0, 8.2 to 44.0),
+            listOf(-9.5 to 43.8, -6.0 to 42.0, -1.5 to 43.0, 3.2 to 42.4, 3.4 to 40.0, 0.0 to 37.0, -7.5 to 36.5)
+        )
+        land.forEach { coords ->
+            val p = Path().apply {
+                coords.forEachIndexed { index, pair ->
+                    val x = left + ((pair.first + 11.0) / 36.0).toFloat() * (right - left)
+                    val y = top + ((62.0 - pair.second) / 27.0).toFloat() * (bottom - top)
+                    if (index == 0) moveTo(x, y) else lineTo(x, y)
+                }
+                close()
+            }
+            drawPath(p, Color(0xFFE1EADF))
+            drawPath(p, Color(0xFFD1DED1), style = Stroke(width = 1.dp.toPx()))
+        }
+        // Reachable footprint: convex envelope over reached stations.
+        val reachablePoints = reachable.take(6000).map { point(it.station) }
+        val hull = convexHull(reachablePoints)
+        if (hull.size > 2) {
+            val p = Path().apply { moveTo(hull.first().x, hull.first().y); hull.drop(1).forEach { lineTo(it.x, it.y) }; close() }
+            drawPath(p, Color(0xFF88C99B).copy(alpha = .22f))
+            drawPath(p, Color(0xFF4B9D6B).copy(alpha = .55f), style = Stroke(width = 1.2.dp.toPx()))
+        }
+        // Plot only the computed isochrone. Drawing every raw stop would make a
+        // 379k-station European bundle unusable on a phone.
+        reachable.take(6000).forEach { item ->
+            val station = item.station
+            val p = point(station)
+            val isOrigin = station.id == origin.id
+            val r = if (isOrigin) 6.dp.toPx() else 2.5.dp.toPx()
+            if (isOrigin) drawCircle(Color(0xFF277B59).copy(alpha = .16f), r * 2.2f, p)
+            drawCircle(if (isOrigin) Green else Color(0xFF3A8E63), r, p)
+            if (isOrigin) drawCircle(Color.White, r * .44f, p)
+        }
+      }
+      val labelNames = listOf("london", "paris", "amsterdam", "berlin", "milan", "madrid", "vienna", "prague", "copenhagen", "rome", "lisbon", "zurich", "stockholm")
+      labelNames.mapNotNull { graph.findStation(it) }.filter { it.id == origin.id || it.id in reachIds }.forEach { station ->
+          val x = maxWidth * (.055f + ((station.lon + 11.0) / 36.0).toFloat() * .91f)
+          val y = maxHeight * (.07f + ((62.0 - station.lat) / 27.0).toFloat() * .84f)
+          Text(station.name, Modifier.offset(x = x + 5.dp, y = y - 8.dp).clip(RoundedCornerShape(4.dp)).background(Color.White.copy(alpha = .8f)).padding(horizontal = 3.dp, vertical = 1.dp),
+              color = if (station.id == origin.id) Green else Color(0xFF415348), fontSize = 8.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Clip)
+      }
+    }
+}
+
+private fun convexHull(points: List<Offset>): List<Offset> {
+    if (points.size < 3) return points
+    val sorted = points.distinct().sortedWith(compareBy<Offset> { it.x }.thenBy { it.y })
+    fun cross(o: Offset, a: Offset, b: Offset) = (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x)
+    val lower = mutableListOf<Offset>()
+    sorted.forEach { p -> while (lower.size >= 2 && cross(lower[lower.lastIndex - 1], lower.last(), p) <= 0) lower.removeAt(lower.lastIndex); lower += p }
+    val upper = mutableListOf<Offset>()
+    sorted.asReversed().forEach { p -> while (upper.size >= 2 && cross(upper[upper.lastIndex - 1], upper.last(), p) <= 0) upper.removeAt(upper.lastIndex); upper += p }
+    return lower.dropLast(1) + upper.dropLast(1)
+}

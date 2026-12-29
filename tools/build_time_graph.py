@@ -274,6 +274,33 @@ def main() -> int:
     # hundreds of thousands of urban bus stops into a phone's heap. The source
     # archives remain available for producing separate regional bus bundles.
     edge_minutes = {key: value for key, value in edge_minutes.items() if key[2] in bundle_modes}
+
+    used_station_ids = {endpoint for a, b, _, _ in edge_minutes for endpoint in (a, b)}
+    station_index.rows = [row for row in station_index.rows if row["id"] in used_station_ids]
+
+    # Timetable feeds use different IDs for the same interchange and often do
+    # not model the short urban transfer between operators. Add a sparse,
+    # bidirectional walking transfer graph only after unused raw stops have
+    # been discarded. Each stop gets at most three nearby partners within 5 km.
+    transfer_grid: dict[tuple[int, int], list[dict[str, object]]] = defaultdict(list)
+    for station in station_index.rows:
+        lat, lon = float(station["lat"]), float(station["lon"])
+        transfer_grid[(int(lat * 20), int(lon * 20))].append(station)
+    for station in station_index.rows:
+        lat, lon = float(station["lat"]), float(station["lon"])
+        candidates: list[tuple[float, dict[str, object]]] = []
+        gx, gy = int(lat * 20), int(lon * 20)
+        for dx in range(-2, 3):
+            for dy in range(-2, 3):
+                for other in transfer_grid.get((gx + dx, gy + dy), []):
+                    if other["id"] == station["id"]: continue
+                    distance = distance_km((lat, lon), (float(other["lat"]), float(other["lon"])))
+                    if 0.02 <= distance <= 5.0: candidates.append((distance, other))
+        for distance, other in sorted(candidates, key=lambda item: item[0])[:3]:
+            minutes = max(5, min(30, round(distance * 12)))
+            a, b = str(station["id"]), str(other["id"])
+            edge_minutes[(a, b, "rail", False)] = min(minutes * 60, edge_minutes.get((a, b, "rail", False), 10**9))
+            edge_minutes[(b, a, "rail", False)] = min(minutes * 60, edge_minutes.get((b, a, "rail", False), 10**9))
     used_station_ids = {endpoint for a, b, _, _ in edge_minutes for endpoint in (a, b)}
     station_index.rows = [row for row in station_index.rows if row["id"] in used_station_ids]
 

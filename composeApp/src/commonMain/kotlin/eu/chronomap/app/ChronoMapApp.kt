@@ -245,7 +245,7 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
             runCatching { Res.readBytes("files/isochrones/${origin.id}.json").decodeToString() }.getOrDefault("")
         }
     }
-    val html = remember(origin.id, reachable, precomputed) { mapLibreHtml(origin, reachable, precomputed) }
+    val html = remember(origin.id, reachable, precomputed, limit) { mapLibreHtml(origin, reachable, precomputed, limit) }
     Box(modifier.clip(RoundedCornerShape(22.dp)).background(Color(0xFFE8EFE9))) {
         // Always keep the bundled renderer underneath as an offline fallback;
         // a failed tile network must never turn the map into a blank panel.
@@ -359,7 +359,7 @@ private fun bufferedIsochroneGeoJson(reachable: List<Reachable>): String {
 /** MapLibre's native heatmap layer performs kernel accumulation on the GPU.
  * We send at most 8k reachable stops; the map engine clusters/tiles the visual
  * layer, so the UI never draws one Compose node per station. */
-private fun mapLibreHtml(origin: Station, reachable: List<Reachable>, precomputedIsochrones: String): String {
+private fun mapLibreHtml(origin: Station, reachable: List<Reachable>, precomputedIsochrones: String, cutoffMinutes: Int): String {
     val features = reachable.take(8000).joinToString(",") { item ->
         "{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[${item.station.lon},${item.station.lat}]},\"properties\":{\"minutes\":${item.minutes}}}"
     }
@@ -369,7 +369,8 @@ private fun mapLibreHtml(origin: Station, reachable: List<Reachable>, precompute
 <style>html,body,#map{width:100%;height:100%;margin:0;background:transparent}#status{position:absolute;left:50%;top:12px;transform:translateX(-50%);font:13px sans-serif;color:#315447;background:rgba(255,255,255,.82);padding:7px 10px;border-radius:9px;pointer-events:none}#status.ok{display:none}.maplibregl-ctrl-group{border-radius:12px;overflow:hidden}</style></head><body><div id="map"></div><div id="status">Loading map…</div><script>
 const heat={"type":"FeatureCollection","features":[$features]};
 const origin={"type":"FeatureCollection","features":[$originFeature]};
-const isochrones=${precomputedIsochrones.ifBlank { "{\"type\":\"FeatureCollection\",\"features\":[]}" }};
+const isochronesRaw=${precomputedIsochrones.ifBlank { "{\"type\":\"FeatureCollection\",\"features\":[]}" }};
+const cutoffHour=Math.floor(${cutoffMinutes}/60);const isochrones={type:'FeatureCollection',features:isochronesRaw.features.filter(f=>f.properties.hour<=cutoffHour)};
 function sizeMap(){const el=document.getElementById('map');el.style.width=window.innerWidth+'px';el.style.height=window.innerHeight+'px';}
 sizeMap();window.addEventListener('resize',sizeMap);
 function start(){sizeMap();const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{

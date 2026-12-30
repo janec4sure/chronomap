@@ -270,6 +270,23 @@ class RailGraph private constructor(
             .toList()
     }
 
+    /** Resolve any station in a city to the nearest origin with bundled
+     * isochrone geometry. This keeps Waterloo/Victoria/etc. on the fast,
+     * city-level geometry instead of solving a new field on the phone. */
+    fun precomputedOriginId(origin: Station): String? {
+        if (origin.id in precomputedOrigins) return origin.id
+        val city = cityHints.values.minByOrNull { (lat, lon) ->
+            (origin.lat - lat) * (origin.lat - lat) + (origin.lon - lon) * (origin.lon - lon)
+        } ?: return null
+        val cityDistance = (origin.lat - city.first) * (origin.lat - city.first) + (origin.lon - city.second) * (origin.lon - city.second)
+        if (cityDistance > 1.5 * 1.5) return null
+        return stations.asSequence()
+            .filter { it.id in precomputedOrigins }
+            .filter { (it.lat - city.first) * (it.lat - city.first) + (it.lon - city.second) * (it.lon - city.second) <= 1.5 * 1.5 }
+            .minByOrNull { (it.lat - origin.lat) * (it.lat - origin.lat) + (it.lon - origin.lon) * (it.lon - origin.lon) }
+            ?.id
+    }
+
     suspend fun search(origin: Station, limit: Int, mode: TravelMode): List<Reachable> {
         val best = mutableMapOf(origin.id to 0)
         val changes = mutableMapOf(origin.id to 0)

@@ -30,6 +30,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.platform.LocalDensity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
@@ -39,6 +40,9 @@ import kotlin.math.roundToInt
 import kotlin.math.cos
 import kotlin.math.PI
 import kotlin.math.hypot
+import kotlin.math.ln
+import kotlin.math.tan
+import kotlin.math.pow
 
 private val Ink = Color(0xFF15251F)
 private val Muted = Color(0xFF78847D)
@@ -139,7 +143,11 @@ private fun MainScreen(graph: RailGraph, baseMap: List<BasePolygon>) {
         }
 
         Box(Modifier.fillMaxSize().zIndex(0f).background(Color(0xFFEAF0E8))) {
-            EuropeMap(graph, origin, results, (hours * 60).roundToInt(), baseMap, Modifier.fillMaxSize())
+            EuropeMap(graph, origin, results, (hours * 60).roundToInt(), baseMap, Modifier.fillMaxSize()) { station ->
+                origin = station
+                search = station.name
+                showPicker = false
+            }
             Row(Modifier.align(Alignment.BottomStart).navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(10.dp)).background(Color.White.copy(alpha = .95f)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(8.dp).clip(CircleShape).background(Green)); Spacer(Modifier.width(6.dp))
                 Text("${results.size} destinations", color = Ink, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
@@ -230,11 +238,12 @@ private fun formatTime(minutes: Int): String {
 }
 
 @Composable
-private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier) {
-    var precomputedBands by remember(origin.id) { mutableStateOf("") }
-    LaunchedEffect(origin.id) {
+private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachable>, limit: Int, baseMap: List<BasePolygon>, modifier: Modifier = Modifier, onCitySelected: (Station) -> Unit) {
+    val geometryOriginId = remember(origin.id) { graph.precomputedOriginId(origin) }
+    var precomputedBands by remember(origin.id, geometryOriginId) { mutableStateOf("") }
+    LaunchedEffect(origin.id, geometryOriginId) {
         precomputedBands = withContext(Dispatchers.Default) {
-            runCatching { Res.readBytes("files/isochrones/${origin.id}.json").decodeToString() }.getOrDefault("")
+            geometryOriginId?.let { runCatching { Res.readBytes("files/isochrones/$it.json").decodeToString() }.getOrDefault("") }.orEmpty()
         }
     }
     val isochrones = remember(origin.id, reachable, limit) {
@@ -246,6 +255,34 @@ private fun EuropeMap(graph: RailGraph, origin: Station, reachable: List<Reachab
         // a failed tile network must never turn the map into a blank panel.
         EuropeMapCanvas(graph, origin, reachable, limit, baseMap, Modifier.fillMaxSize())
         EmbeddedMap(html)
+        CityTapOverlay(graph, origin, onCitySelected)
+    }
+}
+
+@Composable
+private fun CityTapOverlay(graph: RailGraph, origin: Station, onCitySelected: (Station) -> Unit) {
+    val cities = remember(graph) {
+        listOf("London" to "london", "Paris" to "paris", "Amsterdam" to "amsterdam", "Berlin" to "berlin", "Milan" to "milan", "Madrid" to "madrid", "Vienna" to "vienna", "Prague" to "prague", "Copenhagen" to "copenhagen", "Rome" to "rome", "Lisbon" to "lisbon", "Zurich" to "zurich", "Stockholm" to "stockholm", "Brussels" to "brussels", "Frankfurt" to "frankfurt", "Munich" to "munich", "Hamburg" to "hamburg", "Cologne" to "cologne", "Warsaw" to "warsaw", "Budapest" to "budapest", "Lyon" to "lyon", "Marseille" to "marseille", "Barcelona" to "barcelona")
+            .mapNotNull { (label, query) -> graph.findStation(query)?.let { label to it } }
+    }
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val density = LocalDensity.current
+        val widthPx = with(density) { maxWidth.toPx() }
+        val heightPx = with(density) { maxHeight.toPx() }
+        val world = 512.0 * 2.0.pow(5.7)
+        fun mercatorY(lat: Double): Double = (1.0 - ln(tan(lat * PI / 360.0 + PI / 4.0)) / PI) / 2.0 * world
+        fun mercatorX(lon: Double): Double = (lon + 180.0) / 360.0 * world
+        val centerX = mercatorX(origin.lon)
+        val centerY = mercatorY(origin.lat)
+        cities.forEach { (label, station) ->
+            val x = widthPx / 2.0 + mercatorX(station.lon) - centerX
+            val y = heightPx / 2.0 + mercatorY(station.lat) - centerY
+            if (station.id != origin.id && x >= -90.0 && x <= widthPx && y >= -30.0 && y <= heightPx) {
+                val xDp = with(density) { x.toFloat().toDp() }
+                val yDp = with(density) { y.toFloat().toDp() }
+                Text(label, Modifier.offset(xDp, yDp).clip(RoundedCornerShape(5.dp)).background(Color.White.copy(alpha = .72f)).clickable { onCitySelected(station) }.padding(horizontal = 4.dp, vertical = 2.dp), color = Ink, fontSize = 9.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+            }
+        }
     }
 }
 

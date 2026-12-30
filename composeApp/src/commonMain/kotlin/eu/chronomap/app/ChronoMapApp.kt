@@ -420,7 +420,10 @@ const bandsRaw=${bandsGeoJson.ifBlank { "{\"type\":\"FeatureCollection\",\"featu
 const bands={type:'FeatureCollection',features:bandsRaw.features.filter(f=>f.properties.hour<=Math.floor(${cutoffMinutes}/60))};
 function sizeMap(){const el=document.getElementById('map');el.style.width=window.innerWidth+'px';el.style.height=window.innerHeight+'px';}
 sizeMap();window.addEventListener('resize',sizeMap);
-function start(){sizeMap();const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/liberty',center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{
+function grayColor(v){if(typeof v!=='string')return v;let r,g,b,a='';const h=v.match(/^#([0-9a-f]{6})([0-9a-f]{2})?$/i);const q=v.match(/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)(?:\s*,\s*([\d.]+))?\s*\)$/i);const s=v.match(/^hsla?\(\s*[-\d.]+\s*,\s*[\d.]+%\s*,\s*([\d.]+)%\s*(?:,\s*([\d.]+))?\s*\)$/i);if(s)return 'hsla(0,0%,'+s[1]+'%,'+(s[2]||'1')+')';if(h){const n=parseInt(h[1],16);r=(n>>16)&255;g=(n>>8)&255;b=n&255;a=h[2]||'';}else if(q){r=+q[1];g=+q[2];b=+q[3];a=q[4]?(','+q[4]):'';}else return v;const y=Math.round(.299*r+.587*g+.114*b);return h?'#'+[y,y,y].map(x=>x.toString(16).padStart(2,'0')).join('')+a:'rgba('+y+','+y+','+y+a+')';}
+function grayValue(v){if(Array.isArray(v))return v.map(grayValue);return grayColor(v);}
+function grayStyle(style){const walk=v=>{if(Array.isArray(v))return v.map(walk);if(v&&typeof v==='object'){Object.keys(v).forEach(k=>v[k]=walk(v[k]));return v;}return grayColor(v);};return walk(style);}
+async function start(){sizeMap();const style=grayStyle(await fetch('https://tiles.openfreemap.org/styles/liberty').then(r=>r.json()));const map=new maplibregl.Map({container:'map',style,center:[${origin.lon},${origin.lat}],zoom:5.7,attributionControl:true});map.addControl(new maplibregl.NavigationControl({showCompass:true}),'top-right');map.on('load',()=>{
 // One reversed color step per travel hour. The same 12-step palette is used
 // by every isochrone line and its corresponding travel-time band.
 const hourColors=['#c92d38','#c92d38','#ed793b','#ed793b','#f1d14b','#f1d14b','#77c65b','#77c65b','#38b7ae','#38b7ae','#4b9bd1','#4b9bd1'];

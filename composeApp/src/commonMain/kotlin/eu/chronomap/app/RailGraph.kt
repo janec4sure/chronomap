@@ -257,11 +257,12 @@ class RailGraph private constructor(
                     name.startsWith(query) -> 1
                     else -> 2
                 }
-            }.thenBy { stationScore(it.first, query, hint) }
+            }
             // Prefer origins with bundled hourly polygons. Selecting one of
             // these keeps the first map render instant and avoids doing the
             // expensive contour solve on the phone.
             .thenBy { if (it.first.id in precomputedOrigins) 0 else 1 }
+            .thenBy { stationScore(it.first, query, hint) }
             .thenBy { if (it.first.name.lowercase().contains("hbf") || it.first.name.lowercase().contains("hauptbahnhof") || it.first.name.lowercase().contains("central") || it.first.name.lowercase().contains("gare")) 0 else 1 }
             .thenBy { it.first.name })
             .map { it.first }
